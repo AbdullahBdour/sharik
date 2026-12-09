@@ -5,7 +5,7 @@ X-WR-CALNAME:شارك — ai
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:Bridging Ecosystem Enablers &amp\; SME Perspectives
+SUMMARY:Bridging Ecosystem Enablers & SME Perspectives
 DTSTART;TZID="UTC+03:00":20261209T103000
 DTEND;TZID="UTC+03:00":20261209T230000
 UID:bf1f2e9a70ab@sharik
