@@ -38,7 +38,8 @@ jobs:
       - name: Collect events
         working-directory: pipeline
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}        # free tier: aistudio.google.com
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # optional, paid
           TZ: Asia/Amman
         run: python -m sharik --site-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
 
