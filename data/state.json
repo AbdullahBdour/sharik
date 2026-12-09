@@ -1,5 +1,83 @@
 {
  "events": {
+  "64915e1cbd3b": {
+   "id": "64915e1cbd3b",
+   "title": "youtube-summarizer",
+   "description": "YouTube Summarizer is a web application that generates concise summaries from YouTube videos, helping users quickly understand key concepts and insights without watching the entire video. It leverages the Gemini API and Google Gen AI SDK to efficiently extract and summarize video content.",
+   "start": "2026-06-19T19:00:00+03:00",
+   "end": "2026-06-19T20:15:00+03:00",
+   "all_day": false,
+   "city": "online",
+   "venue": null,
+   "online": true,
+   "organizer": "GDG Aqaba",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "ai"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_rSYZzP4.png",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-aqaba",
+     "name": "GDG Aqaba",
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "6339de2455c6": {
+   "id": "6339de2455c6",
+   "title": "Vibe Coding with Antigravity: From Idea to App",
+   "description": "Explore how Vibe Coding is changing software development by turning ideas and prompts into functional applications in minutes. In this hands-on session, discover how Antigravity helps developers and creators prototype, build, and iterate faster with AI.",
+   "start": "2026-06-26T20:00:00+03:00",
+   "end": "2026-06-26T21:00:00+03:00",
+   "all_day": false,
+   "city": "aqaba",
+   "venue": null,
+   "online": true,
+   "organizer": "GDG Aqaba",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "ai"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_4yjGrFm.png",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-aqaba",
+     "name": "GDG Aqaba",
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
   "1b2b9a7d65c6": {
    "id": "1b2b9a7d65c6",
    "title": "Build with AI Arabia",
@@ -36,8 +114,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "e731cc8f3333": {
@@ -76,8 +154,46 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "93b4ac36df47": {
+   "id": "93b4ac36df47",
+   "title": "Change Your Mind with Google",
+   "description": "Join us for \"Change Your Mind with Google\" at the Al Hussein Cultural Center on August 13, 2026, from 8:30 AM to 3:00 PM...",
+   "start": "2026-08-13T08:30:00+03:00",
+   "end": "2026-08-13T15:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Al-Hussein Cultural Center",
+   "online": false,
+   "organizer": "GDG on Campus Zarqa University",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VMSIwEx",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zu",
+     "name": "GDG on Campus — Zarqa University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "56750497075e": {
@@ -96,6 +212,7 @@
    "price": "unknown",
    "event_type": "meetup",
    "fields": [
+    "business",
     "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/",
@@ -114,8 +231,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "182270f8b3e3": {
@@ -154,8 +271,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "0e2f91486431": {
@@ -197,6 +314,160 @@
    "last_checked": "2026-12-09T19:07:16.050703+03:00",
    "misses": 0
   },
+  "518f25f9c5ac": {
+   "id": "518f25f9c5ac",
+   "title": "Speak Up: Your Journey to Confident Public Speaking",
+   "description": "\"Speak Up: Your Journey to Confident Public Speaking\" offers a dynamic three-session workshop to enhance public speaking skills. Through interactive activities, participants gain confidence and communication techniques. Ideal for students from diverse backgrounds eager to express ideas powerfully. Sign up to elevate your speaking prowess.",
+   "start": "2026-10-08T09:00:00+03:00",
+   "end": "2026-10-08T15:00:00+03:00",
+   "all_day": false,
+   "city": "zarqa",
+   "venue": "Zarqa University",
+   "online": false,
+   "organizer": "GDG on Campus Zarqa University",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zu",
+     "name": "GDG on Campus — Zarqa University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "941150e83992": {
+   "id": "941150e83992",
+   "title": "Core Team Onboarding",
+   "description": "Googling 2026 marks the first Core Team Onboarding & Gathering for GDG on Campus Hashemite University. Designed for GDG on Campus HU and AIPR Club Core Team members, the event introduces teams, outlines yearly plans, and familiarizes members with their roles. Enjoy fun activities and networking as they kick off the new year together.",
+   "start": "2026-10-17T11:00:00+03:00",
+   "end": "2026-10-17T14:30:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Amman",
+   "online": false,
+   "organizer": "الجامعة الهاشمية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "meetup",
+   "fields": [
+    "tech",
+    "design"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-hu",
+     "name": "GDG on Campus — Hashemite University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "fab6b4c8f257": {
+   "id": "fab6b4c8f257",
+   "title": "The Art Of Sound Design",
+   "description": "PSUT students are invited to a hands-on Sound Design Workshop with Motaz Dababseh from Mouje Studio. Participants will create the sound design for a favorite game. Join on Saturday, October 17 from 11 AM to 2 PM in the Graphics Lab, IT302. Limited seats available, so register early.",
+   "start": "2026-10-17T11:00:00+03:00",
+   "end": "2026-10-17T14:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Princess Sumaya University for Technology",
+   "online": false,
+   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "tech",
+    "design"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_8xaALHs",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-psut",
+     "name": "GDG on Campus — PSUT",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "fa2a61686b68": {
+   "id": "fa2a61686b68",
+   "title": "Orientation Day",
+   "description": "University Orientation Day offers students a vibrant showcase of campus clubs and communities. At the GDG on Campus GJU booth, students learn about GDG activities, enjoy fun games, and explore joining the community. It's an ideal occasion to discover new interests, meet people, and dive into campus life.",
+   "start": "2026-10-18T09:00:00+03:00",
+   "end": "2026-10-18T14:30:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "German Jordanian University",
+   "online": false,
+   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-gju",
+     "name": "GDG on Campus — German Jordanian University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
   "420cbf84e326": {
    "id": "420cbf84e326",
    "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
@@ -216,6 +487,7 @@
     "ai",
     "business",
     "education",
+    "finance",
     "tech"
    ],
    "registration_url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/",
@@ -234,8 +506,46 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "067d6a472c54": {
+   "id": "067d6a472c54",
+   "title": "🚀 Flutter Bootcamp: Learn App Development",
+   "description": "PSUT students are invited to an exciting Flutter Bootcamp to learn app development fundamentals using Flutter and Dart. Running on three consecutive Saturdays from 9 AM to 5 PM, this is a chance to take your first steps in building your own apps. Register through the link provided. Don't miss the opportunity to learn, build, and grow!",
+   "start": "2026-10-24T09:00:00+03:00",
+   "end": "2026-11-07T17:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Princess Sumaya University for Technology",
+   "online": false,
+   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "paid",
+   "event_type": "bootcamp",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-psut",
+     "name": "GDG on Campus — PSUT",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "8d0c6c76e6db": {
@@ -273,8 +583,279 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "50b27adb0abd": {
+   "id": "50b27adb0abd",
+   "title": "Unlock Your Potential: Practical Tools for Success",
+   "description": "Unlock Your Potential: Practical Tools for Success is a session by Hiba Sharief, a global leader with experience across 60+ countries. She shares insights on leadership, resilience, and energy management, offering practical tools to help attendees build confidence, stay adaptable, and take control of their success.",
+   "start": "2026-10-24T17:15:00+03:00",
+   "end": "2026-10-25T19:00:00+03:00",
+   "all_day": false,
+   "city": "aqaba",
+   "venue": null,
+   "online": true,
+   "organizer": "GDG Aqaba",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "business",
+    "energy"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/IMG-20250314-WA0007_aT2dkje.jpg",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-aqaba",
+     "name": "GDG Aqaba",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "7d13cd101b44": {
+   "id": "7d13cd101b44",
+   "title": "SOFEX 2026",
+   "description": "معرض ومؤتمر متخصص في قطاع الدفاع والأمن والعمليات الخاصة، موجه للمهتمين والمختصين في هذا المجال.",
+   "start": "2026-10-27T09:00:00+03:00",
+   "end": "2026-10-27T17:00:00+03:00",
+   "all_day": false,
+   "city": "aqaba",
+   "venue": null,
+   "online": false,
+   "organizer": "SOFEX",
+   "organizer_type": "government",
+   "is_government": true,
+   "price": "unknown",
+   "event_type": "exhibition",
+   "fields": [
+    "engineering"
+   ],
+   "registration_url": "https://www.intaj.net/media-center/events/other/sofex2026",
+   "registration_deadline": null,
+   "url": "https://www.intaj.net/media-center/events/other/sofex2026",
+   "image": "https://www.intaj.net/sites/default/files/2026-08/sofex-2026-amman-logo-scaled.jpeg",
+   "language": null,
+   "sources": [
+    {
+     "id": "intaj-events",
+     "name": "Int@j — IT Association of Jordan",
+     "url": "https://www.intaj.net/media-center/events/other/sofex2026"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.9,
+   "method": "ai",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "dcfa90d915a9": {
+   "id": "dcfa90d915a9",
+   "title": "GDGoc Kick-off event",
+   "description": "Join the GDG on Campus GJU Kick-Off event to explore the dynamic world of Google Developer Groups. New students can network, learn, and enhance their tech skills. It's a chance to engage with a vibrant community and make an impact. Bring your creativity and team spirit to this exciting opportunity. Register now!",
+   "start": "2026-10-28T11:30:00+03:00",
+   "end": "2026-10-28T13:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "German Jordanian University - Auditorium C",
+   "online": false,
+   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-gju",
+     "name": "GDG on Campus — German Jordanian University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "86afa21f49da": {
+   "id": "86afa21f49da",
+   "title": "Mastering Research Papers: How to Read Them Effectively",
+   "description": "Join the AIPR Club's interactive training session to enhance your research skills. Learn smart reading strategies, debunk myths, and explore AI-powered tools for effective academic paper analysis. Ideal for those working on graduation projects or exploring new technologies. RSVP to receive the Google Meet link and stay updated via our GDG Sessions WhatsApp group.",
+   "start": "2026-10-28T19:00:00+03:00",
+   "end": "2026-10-28T20:00:00+03:00",
+   "all_day": false,
+   "city": "zarqa",
+   "venue": null,
+   "online": true,
+   "organizer": "الجامعة الهاشمية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "tech",
+    "ai",
+    "science"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-hu",
+     "name": "GDG on Campus — Hashemite University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "4d587bc12d02": {
+   "id": "4d587bc12d02",
+   "title": "🚀 Flutter Bootcamp: Learn App Development",
+   "description": "PSUT students are invited to an exciting Flutter Bootcamp to learn the fundamentals of app development with Flutter and Dart. This workshop series runs on three consecutive Saturdays, starting October 24th. It’s a perfect chance to begin building your own apps. Register now and don't miss this opportunity to learn, build, and grow!",
+   "start": "2026-10-31T09:00:00+03:00",
+   "end": "2026-11-14T17:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Princess Sumaya University for Technology",
+   "online": false,
+   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "bootcamp",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-psut",
+     "name": "GDG on Campus — PSUT",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "d4b85f65eed5": {
+   "id": "d4b85f65eed5",
+   "title": "Connecting AI to Real-world Action",
+   "description": "Explore the next frontier of AI in a live demo showcasing how AI connects with real-world tools, transforming simple prompts into impactful actions. Discover the hidden capabilities of smarter, more capable AI on Saturday, October 31 at 7:30 pm. Ideal for anyone curious about cutting-edge AI innovations and their practical applications.",
+   "start": "2026-10-31T19:30:00+03:00",
+   "end": "2026-10-31T20:30:00+03:00",
+   "all_day": false,
+   "city": "salt",
+   "venue": null,
+   "online": true,
+   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "ai"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_7ZEZ1Ij",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-bau",
+     "name": "GDG on Campus — Al-Balqa Applied University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "437938641ccb": {
+   "id": "437938641ccb",
+   "title": "GDG on Campus Info Session",
+   "description": "Ready to explore what's next in tech? 🚀 Meet the community, get inspired, and discover what's waiting for you at GDG on Campus – ASU!",
+   "start": "2026-11-02T10:00:00+03:00",
+   "end": "2026-11-02T12:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Applied Science Private University",
+   "online": false,
+   "organizer": "جامعة العلوم التطبيقية الخاصة",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "meetup",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_XRj1mU8",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-asu",
+     "name": "GDG on Campus — Applied Science University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "7e90b09c44fc": {
@@ -313,8 +894,125 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "1c6c7997b863": {
+   "id": "1c6c7997b863",
+   "title": "Feature Engineering and Dataset Quality for ML",
+   "description": "Discover how feature engineering and dataset quality enhance machine learning model performance. This engaging session combines theory with practice, offering code walkthroughs and a hands-on exercise. Ideal for data enthusiasts eager to learn how better data leads to smarter models. Join us to evaluate model metrics and apply your knowledge effectively.",
+   "start": "2026-11-06T19:30:00+03:00",
+   "end": "2026-11-06T20:30:00+03:00",
+   "all_day": false,
+   "city": "salt",
+   "venue": null,
+   "online": true,
+   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "ai",
+    "engineering"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VXTAnRY",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-bau",
+     "name": "GDG on Campus — Al-Balqa Applied University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "ae1bb47049f8": {
+   "id": "ae1bb47049f8",
+   "title": "🚀 Flutter Bootcamp: Learn App Development",
+   "description": "Join the Flutter Bootcamp to dive into app development with Flutter and Dart. PSUT students can enhance their skills and start building their own apps in this hands-on workshop. Dates are October 24, 31, and November 7, from 9 AM to 5 PM. Register via the link in the bio and don't miss this chance to learn and grow.",
+   "start": "2026-11-07T09:00:00+03:00",
+   "end": "2026-11-21T17:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Princess Sumaya University for Technology",
+   "online": false,
+   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "bootcamp",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-psut",
+     "name": "GDG on Campus — PSUT",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "57fce4b07b05": {
+   "id": "57fce4b07b05",
+   "title": "Hands-On Workshop: Architecting a Voice-Enabled AI Assistant (Project J.A.R.V.I.S.)",
+   "description": "Join the online workshop on November 7, 2026, at 7:30 PM to build your own AI voice assistant using Python, Google AI Studio, and Local LLMs. Learn the full voice pipeline from speech-to-text, to AI integration, to text-to-speech conversion. Perfect for tech enthusiasts eager to dive into voice-enabled AI development.",
+   "start": "2026-11-07T19:30:00+03:00",
+   "end": "2026-11-07T20:30:00+03:00",
+   "all_day": false,
+   "city": "salt",
+   "venue": null,
+   "online": true,
+   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "tech",
+    "ai"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_v31Ydz4",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-bau",
+     "name": "GDG on Campus — Al-Balqa Applied University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "22e71c26ffb5": {
@@ -352,8 +1050,241 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "915d924930e2": {
+   "id": "915d924930e2",
+   "title": "Reverse Engineering Workshop",
+   "description": "Discover the secrets of software at \"Unveiling Code: Reverse Engineering Workshop\" at GDG on Campus Zarqa University. Explore Static and Dynamic Analysis, learn tools like Ghidra and GDB, and engage in CTF challenges. Ideal for beginners and experts, this event is perfect for those eager to enhance their coding skills and collaborate with fellow tech enthusiasts. Register now!",
+   "start": "2026-11-15T23:00:00+03:00",
+   "end": "2026-11-19T01:00:00+03:00",
+   "all_day": false,
+   "city": "zarqa",
+   "venue": "Zarqa University",
+   "online": false,
+   "organizer": "GDG on Campus Zarqa University",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "competition",
+   "fields": [
+    "tech",
+    "cyber",
+    "engineering"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zu",
+     "name": "GDG on Campus — Zarqa University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "cee48a5655bf": {
+   "id": "cee48a5655bf",
+   "title": "Business Systems and Cybersecurity Workshop",
+   "description": "Join an engaging workshop on 'Business Systems in Law: Business Systems in Cybersecurity' at Zarqa University. Explore data flow, ERP and CRM systems, and cybersecurity essentials like phishing and malware. Participate in case study discussions and hands-on hacking practices. Ideal for novices and tech enthusiasts eager to expand skills and network. Sign up now to join our community!",
+   "start": "2026-11-17T01:00:00+03:00",
+   "end": "2026-11-17T03:00:00+03:00",
+   "all_day": false,
+   "city": "zarqa",
+   "venue": "Zarqa University",
+   "online": false,
+   "organizer": "GDG on Campus Zarqa University",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "tech",
+    "cyber",
+    "business",
+    "law"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zu",
+     "name": "GDG on Campus — Zarqa University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "c96924244140": {
+   "id": "c96924244140",
+   "title": "What’s in an IT student’s laptop?",
+   "description": "Discover useful tools and apps every IT student should know 💻",
+   "start": "2026-11-18T11:00:25+03:00",
+   "end": "2026-11-18T12:00:25+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Applied Science Private University",
+   "online": false,
+   "organizer": "جامعة العلوم التطبيقية الخاصة",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_r4pEK08",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-asu",
+     "name": "GDG on Campus — Applied Science University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "bb192e2f541a": {
+   "id": "bb192e2f541a",
+   "title": "Understanding how cloud works with google cloud",
+   "description": "Discover the inner workings of cloud computing and learn to deploy your app using Google Cloud. Perfect for developers and tech enthusiasts looking to expand their skills in modern technology.",
+   "start": "2026-11-21T19:30:00+03:00",
+   "end": "2026-11-21T20:30:00+03:00",
+   "all_day": false,
+   "city": "salt",
+   "venue": null,
+   "online": true,
+   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Nv59vhS",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-bau",
+     "name": "GDG on Campus — Al-Balqa Applied University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "7ab99c3b4695": {
+   "id": "7ab99c3b4695",
+   "title": "GDG on Campus Booth Day",
+   "description": "New to campus? Come say hi! 💙 Join GDG on Campus Hashemite University at our welcome booth to meet the team, explore our tech community, and enjoy some fun interactive activities!",
+   "start": "2026-11-24T09:30:00+03:00",
+   "end": "2026-11-24T23:00:00+03:00",
+   "all_day": false,
+   "city": "zarqa",
+   "venue": "The Hashemite University",
+   "online": false,
+   "organizer": "الجامعة الهاشمية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-hu",
+     "name": "GDG on Campus — Hashemite University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "4cffeb6d836c": {
+   "id": "4cffeb6d836c",
+   "title": "CS116 Study session",
+   "description": "The study session offers first-year students an opportunity to prepare for their computing fundamentals midterm exam. Attendees can review key concepts and ask questions to clarify their understanding.",
+   "start": "2026-11-24T19:00:00+03:00",
+   "end": "2026-11-24T20:30:00+03:00",
+   "all_day": false,
+   "city": "madaba",
+   "venue": null,
+   "online": true,
+   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-gju",
+     "name": "GDG on Campus — German Jordanian University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "a65f62778acc": {
@@ -372,6 +1303,7 @@
    "price": "free",
    "event_type": "other",
    "fields": [
+    "ai",
     "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/",
@@ -390,8 +1322,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "d173d67d1b76": {
@@ -430,8 +1362,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "62a2db23b279": {
@@ -469,8 +1401,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "bf1f2e9a70ab": {
@@ -509,8 +1441,242 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:07:16.050703+03:00",
-   "last_checked": "2026-12-09T19:07:16.050703+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "8eeec3632162": {
+   "id": "8eeec3632162",
+   "title": "Breaking Into Tech in the AI Era with Adel Ghabboun",
+   "description": "Join GDG PSUT as Adel Ghabboun discusses landing a first tech role in the AI era. Discover key skills and market demands. Open to PSUT students with ID. Includes Q&A and community service hour. Register on PSUT portal. Free entry at Friendship Auditorium, December 13, 2026.",
+   "start": "2026-12-13T13:00:00+03:00",
+   "end": "2026-12-13T14:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Princess Sumaya University for Technology",
+   "online": false,
+   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "ai"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_AuTQDxQ",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-psut",
+     "name": "GDG on Campus — PSUT",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "3fbca1303704": {
+   "id": "3fbca1303704",
+   "title": "Backend Engineering in the AI era workshop",
+   "description": "Join ENG. Sohaib M. Alqasem to explore the integration of backend systems, covering APIs, databases, Docker, and production environments. Perfect for developers seeking to deepen their understanding beyond AI-assisted coding.",
+   "start": "2026-12-14T10:30:00+03:00",
+   "end": "2026-12-14T12:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "German Jordanian University",
+   "online": false,
+   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer_type": "academic",
+   "is_government": true,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "tech",
+    "ai",
+    "engineering",
+    "energy"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IumutoB",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-gju",
+     "name": "GDG on Campus — German Jordanian University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "befac0765538": {
+   "id": "befac0765538",
+   "title": "GDG Aqaba - devfest 2026",
+   "description": "Join GDG Aqaba DevFest 2026 to explore the latest technologies, discover new ideas, and connect with developers and tech enthusiasts. Learn, share, and grow with our community!",
+   "start": "2026-12-19T12:00:00+03:00",
+   "end": "2026-12-19T15:00:00+03:00",
+   "all_day": false,
+   "city": "aqaba",
+   "venue": "Al-Hammamat Al-Tunisiyah Street",
+   "online": false,
+   "organizer": "GDG Aqaba",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "conference",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_r3pazdr3pazdr3pa_dDF6LOj.jfif",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-aqaba",
+     "name": "GDG Aqaba",
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "58256048f950": {
+   "id": "58256048f950",
+   "title": "Internship Panel: Your Passport to Your First Internship",
+   "description": "PSUT students looking for internship advice can join the Internship Panel on December 20, 2026. Hear from six fellow students who have interned at top companies like Amazon and Huawei. Learn their tips and experiences, then ask questions in a live Q&A. Open to all majors, attendees earn a community service hour. Free entry with university ID at Friendship Auditorium.",
+   "start": "2026-12-20T14:00:00+03:00",
+   "end": "2026-12-20T16:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Princess Sumaya University for Technology",
+   "online": false,
+   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "meetup",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_wQeHwwk",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-psut",
+     "name": "GDG on Campus — PSUT",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "811428638e16": {
+   "id": "811428638e16",
+   "title": "From Awareness to Impact: Emotional Intelligence is the Key",
+   "description": "Discover how Emotional Intelligence (EQ) can transform your personal and professional life. In this session, Hiba Sharief delves into the four key domains of EQ and shares practical strategies to strengthen them for greater impact.",
+   "start": "2027-01-23T00:00:00+03:00",
+   "end": "2027-01-23T00:45:00+03:00",
+   "all_day": false,
+   "city": "aqaba",
+   "venue": null,
+   "online": true,
+   "organizer": "GDG Aqaba",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/IMG-20250314-WA0006_fxfBxMF.jpg",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-aqaba",
+     "name": "GDG Aqaba",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
+  },
+  "48a4fa06fa9d": {
+   "id": "48a4fa06fa9d",
+   "title": "Jordan Information Technology Exhibition (JITEX)",
+   "description": "معرض متخصص لدعم قطاع التكنولوجيا في الأردن وجمع المطورين والمهنيين مع مقدمي الخدمات والشركات التقنية.",
+   "start": "2027-01-25T15:00:00+03:00",
+   "end": "2027-01-25T21:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Landmark Hotel & Conference Center",
+   "online": false,
+   "organizer": "Talia Communications",
+   "organizer_type": "private",
+   "is_government": false,
+   "price": "unknown",
+   "event_type": "exhibition",
+   "fields": [
+    "tech",
+    "ai",
+    "engineering"
+   ],
+   "registration_url": "https://www.intaj.net/media-center/events/other/jitex2027",
+   "registration_deadline": null,
+   "url": "https://www.intaj.net/media-center/events/other/jitex2027",
+   "image": "https://www.intaj.net/sites/default/files/2026-09/jitex_logo_final-01_545x400.png",
+   "language": null,
+   "sources": [
+    {
+     "id": "intaj-events",
+     "name": "Int@j — IT Association of Jordan",
+     "url": "https://www.intaj.net/media-center/events/other/jitex2027"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "ai",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
    "misses": 0
   },
   "3ef266db1f4d": {
@@ -544,19 +1710,58 @@
      "url": "https://www.eventbrite.com/e/entrepreneurship-startup-growth-summit-2027-range-event-manage-tickets-1986890207095?aff=ebdssbcategorybrowse"
     }
    ],
-   "status": "upcoming",
+   "status": "needs_check",
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:55:47.509140+03:00",
    "last_seen": "2026-12-09T18:55:47.509140+03:00",
    "last_checked": "2026-12-09T18:55:47.509140+03:00",
-   "misses": 1
+   "misses": 2
+  },
+  "b308cb7c4158": {
+   "id": "b308cb7c4158",
+   "title": "Stand Out & Connect: the Power of Personal Branding",
+   "description": "Learn how to shape your professional and personal identity with authenticity and clarity. In this session, Hiba Sharief explores the key elements of personal branding and how to align them with your goals for lasting impact.",
+   "start": "2027-03-25T00:00:00+03:00",
+   "end": "2027-03-25T01:45:00+03:00",
+   "all_day": false,
+   "city": "aqaba",
+   "venue": null,
+   "online": true,
+   "organizer": "GDG Aqaba",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "marketing"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/IMG-20250314-WA0014_Xzms7Xv.jpg",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-aqaba",
+     "name": "GDG Aqaba",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T19:37:24.931445+03:00",
+   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "misses": 0
   }
  },
  "pages": {
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/": {
-   "hash": "beff0ebbef6f343d",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "a2de3071e96c13c7",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "DevFest Amman 2026",
@@ -580,8 +1785,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/": {
-   "hash": "88e438b07a71fe88",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "10d292060b1c8fd1",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
@@ -605,8 +1810,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/": {
-   "hash": "de1e67fbab20cb6f",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "71f1957e7c6af926",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
@@ -630,8 +1835,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman": {
-   "hash": "d7b531d6262ed441",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "946ee338e5dbaab1",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Build with AI Arabia",
@@ -655,8 +1860,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/": {
-   "hash": "d46a8e0a6b4455c4",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "f785ce2b65c3432e",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Data Analysis",
@@ -680,8 +1885,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/": {
-   "hash": "7b3ba0dc5ba47dba",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "6f9b8930578eb29e",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "GDG on Campus: ZUJ 3rd Anniversary & Tech Career Fair 2026",
@@ -705,8 +1910,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/": {
-   "hash": "2f4239da3994c8cf",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "f74c6f6c2326491b",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "GDG Jordan Campus Ecosystem Meetup 2026: Annual Leadership Assembly",
@@ -730,8 +1935,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/": {
-   "hash": "f5ab7e7606f4b1b8",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "9e6e07c87db69442",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "From Code to Career: Anti-Gravity Virtual Tech Summit & Challenge Finale",
@@ -755,8 +1960,8 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/": {
-   "hash": "bd719f0605a393cb",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "63a0d607166a571c",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Bridging Ecosystem Enablers & SME Perspectives",
@@ -780,8 +1985,8 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/": {
-   "hash": "af8f5aa8f4ee9cb9",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "ed3e44223749578f",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Powering Original Thinkers | BECO Capital x Startup Grind Amman (hosted by HTU)",
@@ -805,8 +2010,8 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/": {
-   "hash": "bf71b855f10c9349",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "07be11568f7d85cf",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Founders Day - Amman",
@@ -830,8 +2035,8 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/": {
-   "hash": "00d1109ed894f66d",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "a0e47f3a7c943832",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
@@ -855,8 +2060,8 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/": {
-   "hash": "c2ad60d7a9f6f97c",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "5cf81324006464c4",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": [
     {
      "title": "AN EVENING UNDER ONE SKY",
@@ -910,50 +2115,1055 @@
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Title_Winners_of_the_5th_Crown_Prince_Award_for_Best_Government_Services_App_Announced_6th_Edition_Launched": {
-   "hash": "d67054c4600a9869",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "94f14472ba76d6b8",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Digital_Economy_and_Awqaf_Ministers_Discuss_Launching_Digitalization_of_23_Government_Services": {
-   "hash": "d67054c4600a9869",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "94f14472ba76d6b8",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Norvia_Tech_Semiconductors_Opens_New_Branch_in_Amman": {
-   "hash": "d67054c4600a9869",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "94f14472ba76d6b8",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Jordan_Launches_First_AI_Computing_Platform": {
-   "hash": "d67054c4600a9869",
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "hash": "94f14472ba76d6b8",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/": {
+   "hash": "fe34e41e81debb8f",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "GDG Aqaba - devfest 2026",
+     "start": "2026-12-19T12:00:00+03:00",
+     "end": "2026-12-19T15:00:00+03:00",
+     "all_day": false,
+     "location": "Al-Hammamat Al-Tunisiyah Street Al-Hammamat Al-Tunisiyah Street Aqaba 82941 Aqaba Governorate US",
+     "venue": "Al-Hammamat Al-Tunisiyah Street",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/",
+     "description": "Join GDG Aqaba DevFest 2026 to explore the latest technologies, discover new ideas, and connect with developers and tech enthusiasts. Learn, share, and grow with our community!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_r3pazdr3pazdr3pa_dDF6LOj.jfif",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba": {
+   "hash": "25ab3b6060ad30fc",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "From Awareness to Impact: Emotional Intelligence is the Key",
+     "start": "2027-01-23T00:00:00+03:00",
+     "end": "2027-01-23T00:45:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba",
+     "description": "Discover how Emotional Intelligence (EQ) can transform your personal and professional life. In this session, Hiba Sharief delves into the four key domains of EQ and shares practical strategies to strengthen them for greater impact.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/IMG-20250314-WA0006_fxfBxMF.jpg",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba": {
+   "hash": "9934423d8d0860bf",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Stand Out & Connect: the Power of Personal Branding",
+     "start": "2027-03-25T00:00:00+03:00",
+     "end": "2027-03-25T01:45:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba",
+     "description": "Learn how to shape your professional and personal identity with authenticity and clarity. In this session, Hiba Sharief explores the key elements of personal branding and how to align them with your goals for lasting impact.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/IMG-20250314-WA0014_Xzms7Xv.jpg",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba": {
+   "hash": "9c159c9c4a11dee9",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Unlock Your Potential: Practical Tools for Success",
+     "start": "2026-10-24T17:15:00+03:00",
+     "end": "2026-10-25T19:00:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba",
+     "description": "Unlock Your Potential: Practical Tools for Success is a session by Hiba Sharief, a global leader with experience across 60+ countries. She shares insights on leadership, resilience, and energy management, offering practical tools to help attendees build confidence, stay adaptable, and take control of their success.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/IMG-20250314-WA0007_aT2dkje.jpg",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/": {
+   "hash": "28865bbc7b8e5e63",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Vibe Coding with Antigravity: From Idea to App",
+     "start": "2026-06-26T20:00:00+03:00",
+     "end": "2026-06-26T21:00:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/",
+     "description": "Explore how Vibe Coding is changing software development by turning ideas and prompts into functional applications in minutes. In this hands-on session, discover how Antigravity helps developers and creators prototype, build, and iterate faster with AI.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_4yjGrFm.png",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/": {
+   "hash": "6946ec92e5055fad",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "youtube-summarizer",
+     "start": "2026-06-19T19:00:00+03:00",
+     "end": "2026-06-19T20:15:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/",
+     "description": "YouTube Summarizer is a web application that generates concise summaries from YouTube videos, helping users quickly understand key concepts and insights without watching the entire video. It leverages the Gemini API and Google Gen AI SDK to efficiently extract and summarize video content.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_rSYZzP4.png",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/": {
+   "hash": "bce9b20cc405f95e",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Deewan Session: Next-Generation Content Creation with Omni",
+     "start": "2026-05-31T19:00:00+03:00",
+     "end": "2026-05-31T20:00:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/",
+     "description": "Next-Generation Content Creation with Omni explores how AI-powered tools can generate creative, engaging, and personalized content across multiple formats such as text, images, and media.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_QaKxLmS.png",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/": {
+   "hash": "a43ed29729f01a21",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "GDG on Campus Booth Day",
+     "start": "2026-11-24T09:30:00+03:00",
+     "end": "2026-11-24T23:00:00+03:00",
+     "all_day": false,
+     "location": "The Hashemite University Damascus Highway Az-Zarqa 452P+3R3 Zarqa Governorate JO",
+     "venue": "The Hashemite University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/",
+     "description": "New to campus? Come say hi! 💙 Join GDG on Campus Hashemite University at our welcome booth to meet the team, explore our tech community, and enjoy some fun interactive activities!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/": {
+   "hash": "e7612018bea98ee2",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Mastering Research Papers: How to Read Them Effectively",
+     "start": "2026-10-28T19:00:00+03:00",
+     "end": "2026-10-28T20:00:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/",
+     "description": "Join the AIPR Club's interactive training session to enhance your research skills. Learn smart reading strategies, debunk myths, and explore AI-powered tools for effective academic paper analysis. Ideal for those working on graduation projects or exploring new technologies. RSVP to receive the Google Meet link and stay updated via our GDG Sessions WhatsApp group.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/": {
+   "hash": "16e26dc292754e42",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Core Team Onboarding",
+     "start": "2026-10-17T11:00:00+03:00",
+     "end": "2026-10-17T14:30:00+03:00",
+     "all_day": false,
+     "location": "Amman Ziad Hamza Al-Samadi Amman WW4C+CH, Amman Amman Governorate JO",
+     "venue": "Amman",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/",
+     "description": "Googling 2026 marks the first Core Team Onboarding & Gathering for GDG on Campus Hashemite University. Designed for GDG on Campus HU and AIPR Club Core Team members, the event introduces teams, outlines yearly plans, and familiarizes members with their roles. Enjoy fun activities and networking as they kick off the new year together.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/": {
+   "hash": "baf35c7c56d5b3af",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Build with AI 2026: Booths Day",
+     "start": "2026-05-12T10:30:00+03:00",
+     "end": "2026-05-12T14:30:00+03:00",
+     "all_day": false,
+     "location": "The Hashemite University Damascus Highway Az-Zarqa 121300 Zarqa Governorate JO",
+     "venue": "The Hashemite University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/",
+     "description": "Join us for the \"Build with AI 2026: Booths Day\" at the College of IT! Dive into a vibrant day filled with exploration a...",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_BlGKeFi",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/": {
+   "hash": "f896f715e39dbe69",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Backend Engineering in the AI era workshop",
+     "start": "2026-12-14T10:30:00+03:00",
+     "end": "2026-12-14T12:00:00+03:00",
+     "all_day": false,
+     "location": "German Jordanian University Madaba Street Madaba 17117 Amman Governorate JO",
+     "venue": "German Jordanian University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/",
+     "description": "Join ENG. Sohaib M. Alqasem to explore the integration of backend systems, covering APIs, databases, Docker, and production environments. Perfect for developers seeking to deepen their understanding beyond AI-assisted coding.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_IumutoB",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/": {
+   "hash": "90501bd602394a88",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "CS116 Study session",
+     "start": "2026-11-24T19:00:00+03:00",
+     "end": "2026-11-24T20:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/",
+     "description": "The study session offers first-year students an opportunity to prepare for their computing fundamentals midterm exam. Attendees can review key concepts and ask questions to clarify their understanding.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/": {
+   "hash": "917aa66a30fe8b8f",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "GDGoc Kick-off event",
+     "start": "2026-10-28T11:30:00+03:00",
+     "end": "2026-10-28T13:00:00+03:00",
+     "all_day": false,
+     "location": "German Jordanian University - Auditorium C Madaba Street Madaba 11100 Amman Governorate JO",
+     "venue": "German Jordanian University - Auditorium C",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/",
+     "description": "Join the GDG on Campus GJU Kick-Off event to explore the dynamic world of Google Developer Groups. New students can network, learn, and enhance their tech skills. It's a chance to engage with a vibrant community and make an impact. Bring your creativity and team spirit to this exciting opportunity. Register now!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/": {
+   "hash": "3b054a674cccd664",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Orientation Day",
+     "start": "2026-10-18T09:00:00+03:00",
+     "end": "2026-10-18T14:30:00+03:00",
+     "all_day": false,
+     "location": "German Jordanian University Madaba Street Madaba 17117 Amman Governorate JO",
+     "venue": "German Jordanian University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/",
+     "description": "University Orientation Day offers students a vibrant showcase of campus clubs and communities. At the GDG on Campus GJU booth, students learn about GDG activities, enjoy fun games, and explore joining the community. It's an ideal occasion to discover new interests, meet people, and dive into campus life.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-build-with-ai/cohost-gdg-on-campus-german-jordanian-university-madaba-jordan": {
+   "hash": "c65727f2ca6bf0a2",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Build with AI",
+     "start": "2026-05-11T09:00:00+03:00",
+     "end": "2026-05-11T16:00:00+03:00",
+     "all_day": false,
+     "location": "German Jordanian University Madaba Street Madaba 11180 Amman Governorate JO",
+     "venue": "German Jordanian University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-build-with-ai/cohost-gdg-on-campus-german-jordanian-university-madaba-jordan",
+     "description": "German Jordanian University, Madaba Street, Madaba, 11180 GDG on Campus German Jordanian University - Madaba, Jordan GDG GJU × GDG HTU × GDG ZU is a joint university tech event hosted at German-Jordanian University on 11 May. The event brings together students, tech communities, sponsors, and companies for sessions on AI, LLMs, Google Cloud, vibe coding, interactive activities, booths, and netw",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_9DUyIdH",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-build-with-ai/cohost-gdg-on-campus-german-jordanian-university-madaba-jordan"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/": {
+   "hash": "c5bddc15a70ad048",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "What’s in an IT student’s laptop?",
+     "start": "2026-11-18T11:00:25+03:00",
+     "end": "2026-11-18T12:00:25+03:00",
+     "all_day": false,
+     "location": "Applied Science Private University 21 Al-Arab Street Amman 11110 Amman Governorate JO",
+     "venue": "Applied Science Private University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/",
+     "description": "Discover useful tools and apps every IT student should know 💻",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_r4pEK08",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/": {
+   "hash": "f716b24edeb453f6",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "GDG on Campus Info Session",
+     "start": "2026-11-02T10:00:00+03:00",
+     "end": "2026-11-02T12:00:00+03:00",
+     "all_day": false,
+     "location": "Applied Science Private University 21 Al-Arab Street Amman 11110 Amman Governorate JO",
+     "venue": "Applied Science Private University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/",
+     "description": "Ready to explore what's next in tech? 🚀 Meet the community, get inspired, and discover what's waiting for you at GDG on Campus – ASU!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_XRj1mU8",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-uiux-study-jam-1/": {
+   "hash": "ca63e5b40540243b",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "UI/UX Study-Jam",
+     "start": "2026-06-07T13:00:04+03:00",
+     "end": "2026-06-09T15:00:04+03:00",
+     "all_day": false,
+     "location": "Applied Science Private University 21 Al-Arab Street Amman 11934 Amman Governorate JO",
+     "venue": "Applied Science Private University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-uiux-study-jam-1/",
+     "description": "We asked if designing is hard… now we’re showing Designing is hard? Not anymore. 🔥We’re bringing you the UI/UX Study-jam...",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_XfBfLGr",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-uiux-study-jam-1/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/": {
+   "hash": "d39cdeed19f551a7",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "LLM Workshop",
+     "start": "2026-04-23T20:30:00+03:00",
+     "end": "2026-04-23T21:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/",
+     "description": "Curious about Artificial Intelligence and its applications? Join us for an introductory session tailored for those new t...",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_2dmXDVA",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/": {
+   "hash": "15cbda811bf17b76",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Business Systems and Cybersecurity Workshop",
+     "start": "2026-11-17T01:00:00+03:00",
+     "end": "2026-11-17T03:00:00+03:00",
+     "all_day": false,
+     "location": "Zarqa University Mafraq Street Az-Zarqa 1332 Zarqa Governorate JO",
+     "venue": "Zarqa University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/",
+     "description": "Join an engaging workshop on 'Business Systems in Law: Business Systems in Cybersecurity' at Zarqa University. Explore data flow, ERP and CRM systems, and cybersecurity essentials like phishing and malware. Participate in case study discussions and hands-on hacking practices. Ideal for novices and tech enthusiasts eager to expand skills and network. Sign up now to join our community!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/": {
+   "hash": "9b0fd3d4dea9ae20",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Reverse Engineering Workshop",
+     "start": "2026-11-15T23:00:00+03:00",
+     "end": "2026-11-19T01:00:00+03:00",
+     "all_day": false,
+     "location": "Zarqa University Mafraq Street Az-Zarqa 1332 Zarqa Governorate JO",
+     "venue": "Zarqa University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/",
+     "description": "Discover the secrets of software at \"Unveiling Code: Reverse Engineering Workshop\" at GDG on Campus Zarqa University. Explore Static and Dynamic Analysis, learn tools like Ghidra and GDB, and engage in CTF challenges. Ideal for beginners and experts, this event is perfect for those eager to enhance their coding skills and collaborate with fellow tech enthusiasts. Register now!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/": {
+   "hash": "0bfd702b56155adb",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Speak Up: Your Journey to Confident Public Speaking",
+     "start": "2026-10-08T09:00:00+03:00",
+     "end": "2026-10-08T15:00:00+03:00",
+     "all_day": false,
+     "location": "Zarqa University Mafraq Street Az-Zarqa 1332 Zarqa Governorate JO",
+     "venue": "Zarqa University",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/",
+     "description": "\"Speak Up: Your Journey to Confident Public Speaking\" offers a dynamic three-session workshop to enhance public speaking skills. Through interactive activities, participants gain confidence and communication techniques. Ideal for students from diverse backgrounds eager to express ideas powerfully. Sign up to elevate your speaking prowess.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/": {
+   "hash": "c5636a3dd229b00c",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Change Your Mind with Google",
+     "start": "2026-08-13T08:30:00+03:00",
+     "end": "2026-08-13T15:00:00+03:00",
+     "all_day": false,
+     "location": "Al-Hussein Cultural Center aman aman 13332 Amman Governorate JO",
+     "venue": "Al-Hussein Cultural Center",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/",
+     "description": "Join us for \"Change Your Mind with Google\" at the Al Hussein Cultural Center on August 13, 2026, from 8:30 AM to 3:00 PM...",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VMSIwEx",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/": {
+   "hash": "aec50857ac7f1536",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Understanding how cloud works with google cloud",
+     "start": "2026-11-21T19:30:00+03:00",
+     "end": "2026-11-21T20:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/",
+     "description": "Discover the inner workings of cloud computing and learn to deploy your app using Google Cloud. Perfect for developers and tech enthusiasts looking to expand their skills in modern technology.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_Nv59vhS",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/": {
+   "hash": "22b4b53decdbca5e",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Hands-On Workshop: Architecting a Voice-Enabled AI Assistant (Project J.A.R.V.I.S.)",
+     "start": "2026-11-07T19:30:00+03:00",
+     "end": "2026-11-07T20:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/",
+     "description": "Join the online workshop on November 7, 2026, at 7:30 PM to build your own AI voice assistant using Python, Google AI Studio, and Local LLMs. Learn the full voice pipeline from speech-to-text, to AI integration, to text-to-speech conversion. Perfect for tech enthusiasts eager to dive into voice-enabled AI development.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_v31Ydz4",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/": {
+   "hash": "5c88205acaf5e997",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Feature Engineering and Dataset Quality for ML",
+     "start": "2026-11-06T19:30:00+03:00",
+     "end": "2026-11-06T20:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/",
+     "description": "Discover how feature engineering and dataset quality enhance machine learning model performance. This engaging session combines theory with practice, offering code walkthroughs and a hands-on exercise. Ideal for data enthusiasts eager to learn how better data leads to smarter models. Join us to evaluate model metrics and apply your knowledge effectively.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_VXTAnRY",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/": {
+   "hash": "713240a88951eece",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Connecting AI to Real-world Action",
+     "start": "2026-10-31T19:30:00+03:00",
+     "end": "2026-10-31T20:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/",
+     "description": "Explore the next frontier of AI in a live demo showcasing how AI connects with real-world tools, transforming simple prompts into impactful actions. Discover the hidden capabilities of smarter, more capable AI on Saturday, October 31 at 7:30 pm. Ideal for anyone curious about cutting-edge AI innovations and their practical applications.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_7ZEZ1Ij",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/": {
+   "hash": "9c834bca64f29155",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Breaking Into Tech in the AI Era with Adel Ghabboun",
+     "start": "2026-12-13T13:00:00+03:00",
+     "end": "2026-12-13T14:00:00+03:00",
+     "all_day": false,
+     "location": "Princess Sumaya University for Technology Khalil Al-Saket St Amman 11111 Amman Governorate JO",
+     "venue": "Princess Sumaya University for Technology",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/",
+     "description": "Join GDG PSUT as Adel Ghabboun discusses landing a first tech role in the AI era. Discover key skills and market demands. Open to PSUT students with ID. Includes Q&A and community service hour. Register on PSUT portal. Free entry at Friendship Auditorium, December 13, 2026.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_AuTQDxQ",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/": {
+   "hash": "7262865bf0386db8",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Internship Panel: Your Passport to Your First Internship",
+     "start": "2026-12-20T14:00:00+03:00",
+     "end": "2026-12-20T16:00:00+03:00",
+     "all_day": false,
+     "location": "Princess Sumaya University for Technology Khalil Al-Saket St Amman 11111 Amman Governorate JO",
+     "venue": "Princess Sumaya University for Technology",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/",
+     "description": "PSUT students looking for internship advice can join the Internship Panel on December 20, 2026. Hear from six fellow students who have interned at top companies like Amazon and Huawei. Learn their tips and experiences, then ask questions in a live Q&A. Open to all majors, attendees earn a community service hour. Free entry with university ID at Friendship Auditorium.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_wQeHwwk",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/": {
+   "hash": "d371102e26fb2ea2",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "🚀 Flutter Bootcamp: Learn App Development",
+     "start": "2026-11-07T09:00:00+03:00",
+     "end": "2026-11-21T17:00:00+03:00",
+     "all_day": false,
+     "location": "Princess Sumaya University for Technology Khalil Al-Saket St Amman 11111 Amman Governorate JO",
+     "venue": "Princess Sumaya University for Technology",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/",
+     "description": "Join the Flutter Bootcamp to dive into app development with Flutter and Dart. PSUT students can enhance their skills and start building their own apps in this hands-on workshop. Dates are October 24, 31, and November 7, from 9 AM to 5 PM. Register via the link in the bio and don't miss this chance to learn and grow.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/": {
+   "hash": "6bc28e0c891718a5",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "🚀 Flutter Bootcamp: Learn App Development",
+     "start": "2026-10-31T09:00:00+03:00",
+     "end": "2026-11-14T17:00:00+03:00",
+     "all_day": false,
+     "location": "Princess Sumaya University for Technology Khalil Al-Saket St Amman 11111 Amman Governorate JO",
+     "venue": "Princess Sumaya University for Technology",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/",
+     "description": "PSUT students are invited to an exciting Flutter Bootcamp to learn the fundamentals of app development with Flutter and Dart. This workshop series runs on three consecutive Saturdays, starting October 24th. It’s a perfect chance to begin building your own apps. Register now and don't miss this opportunity to learn, build, and grow!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/": {
+   "hash": "fb54766af73fd41e",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "🚀 Flutter Bootcamp: Learn App Development",
+     "start": "2026-10-24T09:00:00+03:00",
+     "end": "2026-11-07T17:00:00+03:00",
+     "all_day": false,
+     "location": "Princess Sumaya University for Technology Khalil Al-Saket St Amman 11111 Amman Governorate JO",
+     "venue": "Princess Sumaya University for Technology",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/",
+     "description": "PSUT students are invited to an exciting Flutter Bootcamp to learn app development fundamentals using Flutter and Dart. Running on three consecutive Saturdays from 9 AM to 5 PM, this is a chance to take your first steps in building your own apps. Register through the link provided. Don't miss the opportunity to learn, build, and grow!",
+     "organizer_hint": "Google Developer Groups",
+     "price": "paid",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/": {
+   "hash": "053a9ce173a051fe",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "The Art Of Sound Design",
+     "start": "2026-10-17T11:00:00+03:00",
+     "end": "2026-10-17T14:00:00+03:00",
+     "all_day": false,
+     "location": "Princess Sumaya University for Technology Khalil Al-Saket St Amman 11111 Amman Governorate JO",
+     "venue": "Princess Sumaya University for Technology",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/",
+     "description": "PSUT students are invited to a hands-on Sound Design Workshop with Motaz Dababseh from Mouje Studio. Participants will create the sound design for a favorite game. Join on Saturday, October 17 from 11 AM to 2 PM in the Graphics Lab, IT302. Limited seats available, so register early.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_8xaALHs",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/"
+    }
+   ]
+  },
+  "https://www.intaj.net/media-center/events/intaj/reach2027": {
+   "hash": "a82a6cd32b583160",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "REACH 2027",
+     "professional": true,
+     "description": "مؤتمر تقني إقليمي يجمع رواد الأعمال، المستثمرين، وقادة قطاع التكنولوجيا في العقبة لاستعراض الابتكار والاقتصاد الرقمي.",
+     "start": null,
+     "end": null,
+     "all_day": false,
+     "city": "Aqaba",
+     "venue": "Aqaba International Exhibition & Convention Center (AIEC)",
+     "location": "Aqaba International Exhibition & Convention Center (AIEC)",
+     "online": false,
+     "organizer_hint": "intaj",
+     "organizer_type_hint": "private",
+     "price": "unknown",
+     "event_type": "conference",
+     "fields": [
+      "tech",
+      "business",
+      "ai"
+     ],
+     "registration_url": "https://www.intaj.net/media-center/events/intaj/reach2027",
+     "registration_deadline": null,
+     "cancelled": false,
+     "postponed": false,
+     "evidence": "2027 | Aqaba, Jordan",
+     "url": "https://www.intaj.net/media-center/events/intaj/reach2027",
+     "image": "https://www.intaj.net/sites/default/files/2026-11/reach_996_x_435.jpg",
+     "method": "ai",
+     "confidence": 0.5,
+     "page": "https://www.intaj.net/media-center/events/intaj/reach2027"
+    }
+   ]
+  },
+  "https://www.intaj.net/media-center/events/other/leap-2027": {
+   "hash": "8a3e4decfeda3c22",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/stepdubai2027": {
+   "hash": "67aa401a12b55cfc",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/jitex2027": {
+   "hash": "e5c891c4e9599667",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "Jordan Information Technology Exhibition (JITEX)",
+     "professional": true,
+     "description": "معرض متخصص لدعم قطاع التكنولوجيا في الأردن وجمع المطورين والمهنيين مع مقدمي الخدمات والشركات التقنية.",
+     "start": "2027-01-25T15:00:00+03:00",
+     "end": "2027-01-25T21:00:00+03:00",
+     "all_day": false,
+     "city": "Amman",
+     "venue": "Landmark Hotel & Conference Center",
+     "location": "Landmark Hotel & Conference Center",
+     "online": false,
+     "organizer_hint": "Talia Communications",
+     "organizer_type_hint": "private",
+     "price": "unknown",
+     "event_type": "exhibition",
+     "fields": [
+      "tech",
+      "ai",
+      "engineering"
+     ],
+     "registration_url": "https://www.intaj.net/media-center/events/other/jitex2027",
+     "registration_deadline": null,
+     "cancelled": false,
+     "postponed": false,
+     "evidence": "Monday, January 25, 2027",
+     "url": "https://www.intaj.net/media-center/events/other/jitex2027",
+     "image": "https://www.intaj.net/sites/default/files/2026-09/jitex_logo_final-01_545x400.png",
+     "method": "ai",
+     "confidence": 0.95,
+     "page": "https://www.intaj.net/media-center/events/other/jitex2027"
+    }
+   ]
+  },
+  "https://www.intaj.net/media-center/events/other/gitex-global-2026": {
+   "hash": "7b0d80e3a02f99cf",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/black-hat-mea": {
+   "hash": "5f7f21dce30ed8f0",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/jordan-eu-investment-conference-2026": {
+   "hash": "11d91403bd293a99",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/intaj/seamless-saudi-arabia-2026": {
+   "hash": "bd2a0241b7169841",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/pg-connect-2026": {
+   "hash": "145a34ee3befdeba",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/sofex2026": {
+   "hash": "7a01121f3fd65520",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": [
+    {
+     "title": "SOFEX 2026",
+     "professional": true,
+     "description": "معرض ومؤتمر متخصص في قطاع الدفاع والأمن والعمليات الخاصة، موجه للمهتمين والمختصين في هذا المجال.",
+     "start": "2026-10-27T09:00:00+03:00",
+     "end": "2026-10-27T17:00:00+03:00",
+     "all_day": false,
+     "city": "Aqaba",
+     "venue": null,
+     "location": null,
+     "online": false,
+     "organizer_hint": "SOFEX",
+     "organizer_type_hint": "government",
+     "price": "unknown",
+     "event_type": "exhibition",
+     "fields": [
+      "engineering",
+      "other"
+     ],
+     "registration_url": "https://www.intaj.net/media-center/events/other/sofex2026",
+     "registration_deadline": null,
+     "cancelled": false,
+     "postponed": false,
+     "evidence": "Tuesday, October 27, 2026",
+     "url": "https://www.intaj.net/media-center/events/other/sofex2026",
+     "image": "https://www.intaj.net/sites/default/files/2026-08/sofex-2026-amman-logo-scaled.jpeg",
+     "method": "ai",
+     "confidence": 0.9,
+     "page": "https://www.intaj.net/media-center/events/other/sofex2026"
+    }
+   ]
+  },
+  "https://psut.edu.jo/en/news/psut-cptc-12": {
+   "hash": "44b860ad68fbd8fb",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "raw": []
+  },
+  "https://htu.edu.jo/news/al-hussein-technical-university-and-the-british-council-launch-strategic-collaboration-to-deliver-english-language-training-at-htu": {
+   "hash": "73531862fe48df55",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "raw": []
   }
  },
  "sources": {
   "gdg-amman": {
    "ok": true,
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "found": 4
   },
   "gdg-amman-meetup": {
    "ok": true,
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "found": 0
   },
   "gdg-zaytoonah": {
    "ok": true,
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "found": 4
   },
   "startup-grind-amman": {
    "ok": true,
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "found": 5
   },
   "modee-news": {
    "ok": true,
-   "checked": "2026-12-09T19:07:16.050703+03:00",
+   "checked": "2026-12-09T19:37:24.931445+03:00",
    "found": 0
   },
   "eventbrite-amman-tech": {
@@ -965,22 +3175,106 @@
    "ok": false,
    "checked": "2026-12-09T19:04:39.435478+03:00",
    "error": "HTTP 405"
+  },
+  "gdg-aqaba": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 7
+  },
+  "gdg-hu": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 4
+  },
+  "gdg-just": {
+   "ok": false,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "error": "HTTP 404"
+  },
+  "gdg-gju": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 5
+  },
+  "gdg-asu": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 4
+  },
+  "gdg-zu": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 4
+  },
+  "gdg-bau": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 4
+  },
+  "gdg-psut": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 6
+  },
+  "ieee-jordan": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 0
+  },
+  "ieee-yp-jordan": {
+   "ok": false,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "error": "HTTP 504"
+  },
+  "intaj-events": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 3
+  },
+  "jea-news": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 0
+  },
+  "psut-news": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 0
+  },
+  "htu-news": {
+   "ok": true,
+   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "found": 0
   }
  },
  "last_run": {
-  "at": "2026-12-09T19:07:16.050703+03:00",
+  "at": "2026-12-09T19:37:24.931445+03:00",
   "stats": {
-   "sources_ok": 5,
-   "sources_failed": 0,
-   "pages_fetched": 22,
-   "pages_unchanged": 13,
-   "ai_calls": 9,
-   "candidates": 13,
-   "held": 0,
-   "new": 0,
+   "sources_ok": 17,
+   "sources_failed": 2,
+   "pages_fetched": 66,
+   "pages_unchanged": 0,
+   "ai_calls": 19,
+   "candidates": 50,
+   "held": 2,
+   "new": 36,
    "updated": 0
   },
-  "held": [],
-  "failed_sources": []
+  "held": [
+   {
+    "title": "AN EVENING UNDER ONE SKY",
+    "source": "startup-grind-amman",
+    "reason": "not a professional event (evening)"
+   },
+   {
+    "title": "REACH 2027",
+    "source": "intaj-events",
+    "reason": "missing date"
+   }
+  ],
+  "failed_sources": [
+   "gdg-just",
+   "ieee-yp-jordan"
+  ]
  }
 }

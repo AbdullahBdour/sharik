@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sharik//Jordan events//AR
+X-WR-CALNAME:شارك — energy
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-WR-TIMEZONE:Asia/Amman
+BEGIN:VEVENT
+SUMMARY:Backend Engineering in the AI era workshop
+DTSTART;TZID="UTC+03:00":20261214T103000
+DTEND;TZID="UTC+03:00":20261214T120000
+UID:3fbca1303704@sharik
+DESCRIPTION:Join ENG. Sohaib M. Alqasem to explore the integration of back
+ end systems\, covering APIs\, databases\, Docker\, and production environm
+ ents. Perfect for developers seeking to deepen their understanding beyond 
+ AI-assisted coding.\n\nhttps://AbdullahBdour.github.io/sharik/#/e/3fbca130
+ 3704
+LOCATION:German Jordanian University\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
+ ordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-e
+ ra-workshop/
+END:VEVENT
+END:VCALENDAR

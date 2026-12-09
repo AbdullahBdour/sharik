@@ -17,15 +17,103 @@ URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
  ts-bridging-ecosystem-enablers-amp-sme-perspectives/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Entrepreneurship & Startup Growth Summit 2027 Range Event Manage
-DTSTART;TZID="UTC+03:00":20270222T100000
-DTEND;TZID="UTC+03:00":20270222T170000
-UID:3ef266db1f4d@sharik
-DESCRIPTION:A platform bringing together entrepreneurs and investors to su
- pport startup growth through interactive workshops\, pitch sessions\n\nhtt
- ps://AbdullahBdour.github.io/sharik/#/e/3ef266db1f4d
-LOCATION:Zara Expo & Conferences Center\, amman
-URL:https://www.eventbrite.com/e/entrepreneurship-startup-growth-summit-20
- 27-range-event-manage-tickets-1986890207095
+SUMMARY:Breaking Into Tech in the AI Era with Adel Ghabboun
+DTSTART;TZID="UTC+03:00":20261213T130000
+DTEND;TZID="UTC+03:00":20261213T140000
+UID:8eeec3632162@sharik
+DESCRIPTION:Join GDG PSUT as Adel Ghabboun discusses landing a first tech 
+ role in the AI era. Discover key skills and market demands. Open to PSUT s
+ tudents with ID. Includes Q&A and community service hour. Register on PSUT
+  portal. Free entry at Friendship Auditorium\, December 13\, 2026.\n\nhttp
+ s://AbdullahBdour.github.io/sharik/#/e/8eeec3632162
+LOCATION:Princess Sumaya University for Technology\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
+ -sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech
+ -in-the-ai-era-with-adel-ghabboun/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Backend Engineering in the AI era workshop
+DTSTART;TZID="UTC+03:00":20261214T103000
+DTEND;TZID="UTC+03:00":20261214T120000
+UID:3fbca1303704@sharik
+DESCRIPTION:Join ENG. Sohaib M. Alqasem to explore the integration of back
+ end systems\, covering APIs\, databases\, Docker\, and production environm
+ ents. Perfect for developers seeking to deepen their understanding beyond 
+ AI-assisted coding.\n\nhttps://AbdullahBdour.github.io/sharik/#/e/3fbca130
+ 3704
+LOCATION:German Jordanian University\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
+ ordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-e
+ ra-workshop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GDG Aqaba - devfest 2026
+DTSTART;TZID="UTC+03:00":20261219T120000
+DTEND;TZID="UTC+03:00":20261219T150000
+UID:befac0765538@sharik
+DESCRIPTION:Join GDG Aqaba DevFest 2026 to explore the latest technologies
+ \, discover new ideas\, and connect with developers and tech enthusiasts. 
+ Learn\, share\, and grow with our community!\n\nhttps://AbdullahBdour.gith
+ ub.io/sharik/#/e/befac0765538
+LOCATION:Al-Hammamat Al-Tunisiyah Street\, aqaba
+URL:https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg
+ -aqaba-devfest-2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Internship Panel: Your Passport to Your First Internship
+DTSTART;TZID="UTC+03:00":20261220T140000
+DTEND;TZID="UTC+03:00":20261220T160000
+UID:58256048f950@sharik
+DESCRIPTION:PSUT students looking for internship advice can join the Inter
+ nship Panel on December 20\, 2026. Hear from six fellow students who have 
+ interned at top companies like Amazon and Huawei. Learn their tips and exp
+ eriences\, then ask questions in a live Q&A. Open to all majors\, attendee
+ s earn a community service hour. Free entry with university ID at Friendsh
+ ip Auditorium.\n\nhttps://AbdullahBdour.github.io/sharik/#/e/58256048f950
+LOCATION:Princess Sumaya University for Technology\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
+ -sumaya-university-for-technology-amman-jordan-presents-internship-panel-y
+ our-passport-to-your-first-internship/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:From Awareness to Impact: Emotional Intelligence is the Key
+DTSTART;TZID="UTC+03:00":20270123T000000
+DTEND;TZID="UTC+03:00":20270123T004500
+UID:811428638e16@sharik
+DESCRIPTION:Discover how Emotional Intelligence (EQ) can transform your pe
+ rsonal and professional life. In this session\, Hiba Sharief delves into t
+ he four key domains of EQ and shares practical strategies to strengthen th
+ em for greater impact.\n\nhttps://AbdullahBdour.github.io/sharik/#/e/81142
+ 8638e16
+LOCATION:aqaba
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-un
+ iversity-of-science-technology-khartoum-sudan-presents-from-awareness-to-i
+ mpact-emotional-intelligence-is-the-key/cohost-gdg-aqaba
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jordan Information Technology Exhibition (JITEX)
+DTSTART;TZID="UTC+03:00":20270125T150000
+DTEND;TZID="UTC+03:00":20270125T210000
+UID:48a4fa06fa9d@sharik
+DESCRIPTION:معرض متخصص لدعم قطاع التكنولوجيا 
+ في الأردن وجمع المطورين والمهنيين مع مقد
+ مي الخدمات والشركات التقنية.\n\nhttps://AbdullahBd
+ our.github.io/sharik/#/e/48a4fa06fa9d
+LOCATION:Landmark Hotel & Conference Center\, amman
+URL:https://www.intaj.net/media-center/events/other/jitex2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stand Out & Connect: the Power of Personal Branding
+DTSTART;TZID="UTC+03:00":20270325T000000
+DTEND;TZID="UTC+03:00":20270325T014500
+UID:b308cb7c4158@sharik
+DESCRIPTION:Learn how to shape your professional and personal identity wit
+ h authenticity and clarity. In this session\, Hiba Sharief explores the ke
+ y elements of personal branding and how to align them with your goals for 
+ lasting impact.\n\nhttps://AbdullahBdour.github.io/sharik/#/e/b308cb7c4158
+LOCATION:aqaba
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-un
+ iversity-of-science-technology-khartoum-sudan-presents-stand-out-amp-conne
+ ct-the-power-of-personal-branding/cohost-gdg-aqaba
 END:VEVENT
 END:VCALENDAR

@@ -16,4 +16,46 @@ LOCATION:Amman Rotana\, amman
 URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
  ts-bridging-ecosystem-enablers-amp-sme-perspectives/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Breaking Into Tech in the AI Era with Adel Ghabboun
+DTSTART;TZID="UTC+03:00":20261213T130000
+DTEND;TZID="UTC+03:00":20261213T140000
+UID:8eeec3632162@sharik
+DESCRIPTION:Join GDG PSUT as Adel Ghabboun discusses landing a first tech 
+ role in the AI era. Discover key skills and market demands. Open to PSUT s
+ tudents with ID. Includes Q&A and community service hour. Register on PSUT
+  portal. Free entry at Friendship Auditorium\, December 13\, 2026.\n\nhttp
+ s://AbdullahBdour.github.io/sharik/#/e/8eeec3632162
+LOCATION:Princess Sumaya University for Technology\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
+ -sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech
+ -in-the-ai-era-with-adel-ghabboun/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Backend Engineering in the AI era workshop
+DTSTART;TZID="UTC+03:00":20261214T103000
+DTEND;TZID="UTC+03:00":20261214T120000
+UID:3fbca1303704@sharik
+DESCRIPTION:Join ENG. Sohaib M. Alqasem to explore the integration of back
+ end systems\, covering APIs\, databases\, Docker\, and production environm
+ ents. Perfect for developers seeking to deepen their understanding beyond 
+ AI-assisted coding.\n\nhttps://AbdullahBdour.github.io/sharik/#/e/3fbca130
+ 3704
+LOCATION:German Jordanian University\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
+ ordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-e
+ ra-workshop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jordan Information Technology Exhibition (JITEX)
+DTSTART;TZID="UTC+03:00":20270125T150000
+DTEND;TZID="UTC+03:00":20270125T210000
+UID:48a4fa06fa9d@sharik
+DESCRIPTION:معرض متخصص لدعم قطاع التكنولوجيا 
+ في الأردن وجمع المطورين والمهنيين مع مقد
+ مي الخدمات والشركات التقنية.\n\nhttps://AbdullahBd
+ our.github.io/sharik/#/e/48a4fa06fa9d
+LOCATION:Landmark Hotel & Conference Center\, amman
+URL:https://www.intaj.net/media-center/events/other/jitex2027
+END:VEVENT
 END:VCALENDAR
