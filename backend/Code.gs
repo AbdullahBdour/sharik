@@ -14,7 +14,7 @@
  * Setup (once): see backend/README.md — paste this file, run setup(), deploy as a web app, put its URL in web/src/config.ts.
  */
 
-const SITE = "https://abdullahbdour.github.io/sharik/";
+const SITE = "https://sharik.pages.dev/";
 const TZ = "Asia/Amman";
 const FIELDS = ["tech", "ai", "cyber", "business", "finance", "marketing", "design", "engineering", "energy", "health", "science", "law", "media", "education", "sports"];
 const CITIES = ["amman", "zarqa", "irbid", "aqaba", "salt", "madaba", "karak", "mafraq", "jerash", "ajloun", "maan", "tafilah", "dead_sea", "online"];

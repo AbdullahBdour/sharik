@@ -18,7 +18,8 @@ def main() -> int:
     root = Path(args.root)
     p = Pipeline(root)
     stats = p.run()
-    meta = publish(p, root / "web" / "public" / "data", args.site_url)
+    site_url = p.cfg.get("site_url") or args.site_url  # sources.yaml wins, so moving domains needs no workflow edit
+    meta = publish(p, root / "web" / "public" / "data", site_url)
     print(json.dumps({"stats": p.state["last_run"]["stats"], "counts": meta["counts"], "failed": stats.sources_failed}, ensure_ascii=False))
     return 0
 

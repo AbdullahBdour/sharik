@@ -9,6 +9,11 @@ import "./index.css";
 import App from "./App";
 import { I18nProvider } from "./lib/i18n";
 
+// Sharik moved to sharik.pages.dev: visitors of the old GitHub Pages address are forwarded, keeping filters and event links.
+if (location.hostname.endsWith("github.io")) {
+  location.replace("https://sharik.pages.dev/" + location.pathname.replace(/^\/sharik\/?/, "") + location.search + location.hash);
+}
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <I18nProvider>

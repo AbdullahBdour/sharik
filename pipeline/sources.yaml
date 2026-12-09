@@ -12,6 +12,9 @@
 # Every event must still be professional and tied to a field of study (normalize.professional_check).
 # A source that fails is reported on the site and skipped; it never stops the run.
 
+# The public address of the website (used in calendar feeds, RSS and share links).
+site_url: https://sharik.pages.dev/
+
 sources:
   - id: gdg-amman
     professional: true
