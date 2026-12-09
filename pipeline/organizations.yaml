@@ -57,3 +57,8 @@
 - {name: Startup Grind Amman, type: community}
 - {name: TEDxAmman, type: community}
 - {name: OWASP Amman, type: community}
+
+# --- Added with the expanded source list ---
+- {name: نقابة المهندسين الأردنيين, type: nonprofit, aliases: [Jordan Engineers Association, JEA]}
+- {name: IEEE Young Professionals Jordan, type: community, aliases: [IEEE YP Jordan]}
+- {name: جامعة الحسين التقنية, type: academic, aliases: [Al Hussein Technical University, HTU]}

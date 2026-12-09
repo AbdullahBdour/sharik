@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from datetime import datetime, time
+from functools import lru_cache
 from zoneinfo import ZoneInfo
 
 from dateutil import parser as dateparser
@@ -97,6 +98,33 @@ class OrgRegistry:
         return name, "other", False
 
 
+# ---------------- keyword matching ----------------
+_AR = re.compile(r"[\u0600-\u06FF]")
+_AR_PREFIX = r"(?:و|ف)?(?:ال|بال|لل|ب|ل|ك)?"
+
+
+@lru_cache(maxsize=4096)
+def _word_rx(word: str, loose: bool) -> re.Pattern:
+    """A keyword as a whole word. Arabic may carry a prefix (ال، بال، لل، و...); with loose, also a suffix (ه، ات، يه).
+    Latin words of up to 4 letters must stand alone ("it" never matches "community"); with loose, longer ones may start a word
+    ("technolog" in "technology")."""
+    w = fold(word).strip()
+    if _AR.search(w):
+        suffix = r"(?:ه|ات|يه|ي|ها)?" if loose else ""
+        return re.compile(r"(?<![\w])" + _AR_PREFIX + re.escape(w) + suffix + r"(?![\w])")
+    if loose and len(w) > 4:
+        return re.compile(r"(?<![\w])" + re.escape(w))
+    return re.compile(r"(?<![\w])" + re.escape(w) + r"s?(?![\w])")
+
+
+def has_word(blob: str, words, loose: bool = True) -> str | None:
+    """First keyword of `words` found in an already folded `blob`, or None."""
+    for w in words:
+        if w.strip() and _word_rx(w, loose).search(blob):
+            return w.strip()
+    return None
+
+
 # ---------------- price, type, fields ----------------
 
 def normalize_price(value: str | None, *texts: str | None) -> str:
@@ -112,39 +140,45 @@ def normalize_price(value: str | None, *texts: str | None) -> str:
 
 
 TYPE_WORDS = {
-    "hackathon": ["hackathon", "هاكاثون", "هاكثون", "buildathon", "ideathon", "datathon", "هاكاثون"],
-    "competition": ["competition", "challenge", "contest", "مسابقه", "تحدي", "منافسه", "olympiad"],
+    "hackathon": ["hackathon", "هاكاثون", "هاكثون", "buildathon", "ideathon", "datathon", "modelthon", "codeathon"],
+    "career_fair": ["job fair", "career fair", "career day", "careers day", "employment day", "recruitment day", "يوم وظيفي", "معرض وظائف", "معرض التوظيف", "يوم التوظيف", "يوم مهني"],
+    "competition": ["competition", "challenge", "contest", "olympiad", "pitch", "مسابقه", "تحدي", "منافسه", "اولمبياد"],
     "bootcamp": ["bootcamp", "boot camp", "معسكر"],
-    "conference": ["conference", "summit", "forum", "congress", "devfest", "مؤتمر", "قمه", "منتدى", "ملتقى", "tedx"],
-    "workshop": ["workshop", "training", "course", "ورشه", "ورشة", "دوره", "تدريب"],
+    "conference": ["conference", "summit", "forum", "congress", "symposium", "devfest", "مؤتمر", "قمه", "منتدى", "ملتقى", "tedx"],
+    "workshop": ["workshop", "training", "course", "masterclass", "study jam", "ورشه", "ورشة", "دوره", "تدريب", "برنامج تدريبي"],
     "webinar": ["webinar", "ندوه الكترونيه", "ويبينار", "live on youtube"],
-    "exhibition": ["exhibition", "expo", "fair", "معرض", "يوم وظيفي", "job fair"],
-    "meetup": ["meetup", "meet-up", "mixer", "networking", "watch party", "لقاء", "تواصل", "talk", "panel", "جلسه حواريه"],
+    "exhibition": ["exhibition", "expo", "fair", "معرض"],
+    "meetup": ["meetup", "meet-up", "mixer", "networking", "tech talk", "talk", "panel", "lecture", "seminar", "info session", "لقاء", "محاضره", "ندوه", "جلسه حواريه", "تواصل"],
 }
 
 
 def detect_type(value: str | None, *texts: str | None) -> str:
-    if value in TYPE_WORDS or value == "other":
-        if value != "other":
-            return value
+    if value in TYPE_WORDS:
+        return value
     blob = fold(" ".join(t for t in [value, *texts] if t))
     for kind, words in TYPE_WORDS.items():
-        if any(fold(w) in blob for w in words):
+        if has_word(blob, words):
             return kind
     return "other"
 
 
 FIELD_WORDS = {
-    "ai": ["artificial intelligence", "machine learning", "deep learning", "genai", "llm", "gemini", " ai ", "ai-", "ذكاء اصطناعي", "الذكاء الاصطناعي", "تعلم الاله", "data science", "علم البيانات"],
-    "cyber": ["cyber", "security", "ctf", "أمن سيبراني", "الامن السيبراني", "امن المعلومات"],
-    "tech": ["software", "developer", "coding", "programming", "web", "mobile", "cloud", "devops", "flutter", "firebase", "tech", "ict", "it ", "برمجه", "تكنولوجيا", "تقنيه", "مطور", "رقمي", "digital"],
-    "business": ["startup", "entrepreneur", "investor", "fintech", "business", "ريادة", "رياده", "ريادي", "مستثمر", "اعمال", "شركات ناشئه"],
-    "marketing": ["marketing", "brand", "social media", "seo", "تسويق", "علامه تجاريه"],
-    "design": ["design", "ux", "ui ", "figma", "تصميم"],
-    "engineering": ["engineering", "engineer", "هندسه", "مهندس", "robotics", "روبوت", "drone"],
-    "health": ["health", "medical", "pharma", "صحه", "طبي", "صيدله"],
-    "media": ["media", "journalism", "film", "اعلام", "صحافه"],
-    "education": ["education", "teacher", "تعليم", "معلم"],
+    "ai": ["artificial intelligence", "machine learning", "deep learning", "genai", "generative ai", "llm", "gemini", "ai", "data science", "data analysis", "data analytics", "big data", "ذكاء اصطناعي", "الذكاء الاصطناعي", "تعلم الاله", "علم البيانات", "تحليل البيانات"],
+    "cyber": ["cyber", "security", "ctf", "ethical hacking", "أمن سيبراني", "الامن السيبراني", "امن المعلومات"],
+    "tech": ["software", "developer", "devfest", "google i/o", "study jam", "coding", "programming", "kotlin", "python", "java", "javascript", "typescript", "react", "angular", "android", "ios",
+             "swift", "linux", "git", "github", "api", "database", "sql", "docker", "kubernetes", "open source", "frontend", "backend", "full stack", "web", "mobile app", "cloud", "devops", "flutter", "firebase", "tech", "technolog", "website", "ict", "information technology", "iot", "embedded", "game dev", "gaming", "برمجه", "تكنولوجيا", "تقنيه", "تقنيات", "مطور", "مطورين", "رقمي", "digital", "تطبيقات"],
+    "business": ["startup", "entrepreneur", "investor", "business", "management", "leadership", "sme", "رياده", "ريادي", "مستثمر", "اعمال", "شركات ناشئه", "اداره"],
+    "finance": ["fintech", "finance", "financial", "banking", "accounting", "investment", "insurance", "تكنولوجيا ماليه", "مالي", "ماليه", "محاسبه", "بنوك", "مصرف", "استثمار", "تمويل"],
+    "marketing": ["marketing", "brand", "social media", "seo", "sales", "e-commerce", "تسويق", "علامه تجاريه", "مبيعات", "تجاره الكترونيه"],
+    "design": ["design", "ux", "ui", "figma", "architecture", "interior", "graphic", "تصميم", "عماره", "معماري", "جرافيك"],
+    "engineering": ["engineering", "engineer", "robotics", "drone", "mechanical", "electrical", "civil", "hardware", "هندسه", "مهندس", "روبوت", "ميكانيك", "كهرباء", "مدني"],
+    "energy": ["energy", "renewable", "solar", "environment", "sustainability", "climate", "water", "green", "circular economy", "طاقه", "بيئه", "استدامه", "مناخ", "مياه", "اقتصاد دائري"],
+    "health": ["health", "medical", "medicine", "pharma", "nursing", "dental", "clinical", "biomedical", "صحه", "طبي", "طب", "صيدله", "تمريض", "اسنان"],
+    "science": ["research", "science", "scientific", "physics", "chemistry", "biology", "mathematics", "space science", "astronomy", "بحث علمي", "علوم", "علمي", "فيزياء", "كيمياء", "احياء", "رياضيات", "فضاء"],
+    "law": ["law", "legal", "lawyer", "قانون", "قانوني", "محاماه", "تشريع"],
+    "media": ["media", "journalism", "film making", "filmmaking", "content creation", "podcast", "اعلام", "صحافه", "صناعه المحتوى"],
+    "education": ["education", "teacher", "teaching", "edtech", "تعليم", "معلم", "تربوي"],
+    "sports": ["sports science", "sports medicine", "sport management", "sports management", "physical education", "علوم الرياضه", "الطب الرياضي", "الاداره الرياضيه", "التربيه الرياضيه"],
 }
 
 
@@ -152,13 +186,94 @@ def detect_fields(values: list[str] | None, *texts: str | None) -> list[str]:
     from .model import FIELDS
 
     out = [v for v in (values or []) if v in FIELDS and v != "other"]
-    blob = " " + fold(" ".join(t for t in texts if t)) + " "
+    blob = fold(" ".join(t for t in texts if t))
     for f, words in FIELD_WORDS.items():
-        if f not in out and any(fold(w) in blob for w in words):
+        if f not in out and has_word(blob, words):
             out.append(f)
     if "ai" in out and "tech" not in out:
         out.append("tech")
     return out or ["other"]
+
+
+# ---------------- professional filter ----------------
+# Sharik is for students and professionals: every event must teach, connect or challenge people in a field of study.
+# Matches, concerts, festivals, "nights", ceremonies and celebrations are not listed, whoever organizes them.
+
+NON_PROFESSIONAL_WORDS = [
+    # sport as a game, not as a field of study
+    "match", "vs", "league", "tournament", "championship", "football", "futsal", "basketball game", "marathon", "fun run",
+    "مباراه", "مباريات", "دوري", "بطوله", "كره القدم", "كره السله", "ماراثون",
+    # entertainment and culture nights
+    "concert", "festival", "comedy", "stand up", "stand-up", "screening", "cinema", "movie", "dj",
+    "حفل", "حفله", "مهرجان", "عرض فيلم", "سينما", "كوميدي",
+    # seasonal, national and religious occasions
+    "ramadan", "iftar", "suhoor", "eid", "christmas", "independence day", "flag day",
+    "رمضان", "رمضانيه", "رمضانيات", "افطار", "سحور", "عيد", "يوم العلم", "الاستقلال", "المولد",
+    # internal meetings of clubs and committees
+    "meeting", "excom", "election", "general assembly", "اجتماع", "انتخابات", "هيئه عامه",
+    # ceremonies, trips, sales, charity
+    "graduation ceremony", "tour", "trip", "bazaar", "sale", "discount", "charity", "blood donation", "open day",
+    "حفل تخريج", "تخريج", "جوله", "رحله", "بازار", "خصم", "خيري", "تبرع", "يوم مفتوح", "احتفال", "احتفاليه",
+]
+
+# Words that are fine when the title itself names a field ("Kotlin Night", "Startup Night", "أمسية ريادية"),
+# and not otherwise ("Petra Night", "ليالي رمضان").
+SOFT_WORDS = ["night", "nights", "party", "evening", "ليله", "ليالي", "امسيه", "سهره"]
+
+# Event types that are professional by nature: a hackathon or conference stays even if its title mentions Ramadan.
+STRONG_TYPES = {"hackathon", "conference", "workshop", "bootcamp", "webinar", "career_fair"}
+# Sport only counts as a field of study (sports science, sports medicine): never a game, race or tournament.
+SPORTS_TYPES = {"conference", "workshop", "bootcamp", "webinar"}
+
+
+def non_professional_word(*texts: str | None) -> str | None:
+    blob = fold(" ".join(t for t in texts if t))
+    names_field = any(f != "sports" for f in detect_fields(None, *texts) if f != "other")
+    return has_word(blob, NON_PROFESSIONAL_WORDS + ([] if names_field else SOFT_WORDS), loose=False)
+
+
+def professional_check(title: str, description: str | None, event_type: str, fields: list[str], trusted: bool = False) -> str | None:
+    """-> None if the event belongs on Sharik, else the reason it is held back.
+
+    trusted: the source only ever lists professional events (a GDG chapter, IEEE, Startup Grind),
+    so an event there may keep the generic type "other".
+    """
+    specific = [f for f in fields if f != "other"]
+    if not specific and event_type != "career_fair":  # a general career fair is for every major
+        return "not tied to a field of study"
+    if specific == ["sports"] and event_type not in SPORTS_TYPES:
+        return "sports event, not a professional one"
+    hit = non_professional_word(title)
+    if hit and event_type not in STRONG_TYPES:
+        return f"not a professional event ({hit})"
+    if event_type == "other" and not trusted:
+        return "not a professional event type"
+    return None
+
+
+# Words that make a news headline worth one AI read (it may announce an upcoming event).
+ANNOUNCE_WORDS = [
+    "register", "registration", "apply", "call for", "invite", "invitation", "join us", "upcoming", "announce", "launch", "opens",
+    "سجل", "التسجيل", "تسجيل", "قدم", "دعوه", "تدعو", "يدعو", "تعلن", "يعلن", "اطلاق", "تطلق", "يطلق", "انطلاق", "قريبا", "تنظم", "ينظم", "تستضيف", "يستضيف", "تعقد", "يعقد",
+]
+# Headlines that report the past or are not events at all: skipped without spending an AI call.
+REPORT_WORDS = [
+    "concluded", "concludes", "wraps up", "held", "hosted", "participated", "participates", "visit", "visits", "signs", "signed", "agreement", "memorandum",
+    "mou", "wins", "won", "honors", "honours", "ranking", "ranks", "receives", "graduation", "appoint", "condolence",
+    "اختتام", "اختتمت", "اختتم", "ختام", "عقدت", "عقد ", "نظمت", "نظم ", "شاركت", "شارك", "يشارك", "تشارك", "زياره", "يزور", "تزور", "توقيع", "توقع", "يوقع", "اتفاقيه",
+    "مذكره", "تفاهم", "فوز", "يفوز", "تفوز", "تكريم", "يكرم", "تكرم", "تصنيف", "يستقبل", "تستقبل", "تخريج", "تعيين", "تعزيه", "نعي",
+]
+
+
+def title_looks_like_event(title: str | None) -> bool:
+    """Cheap screen for news listings: is this headline worth an AI read?"""
+    t = fold(title or "")
+    if not t:
+        return True  # no headline to judge: let the page decide
+    if has_word(t, REPORT_WORDS) or non_professional_word(title):
+        return False
+    event_words = [w for ws in TYPE_WORDS.values() for w in ws]
+    return bool(has_word(t, event_words) or has_word(t, ANNOUNCE_WORDS))
 
 
 # ---------------- dates ----------------

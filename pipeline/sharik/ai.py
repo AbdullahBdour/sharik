@@ -26,7 +26,7 @@ log = logging.getLogger(__name__)
 
 GEMINI_MODEL = os.environ.get("SHARIK_GEMINI_MODEL", "gemini-3.5-flash-lite")
 ANTHROPIC_MODEL = os.environ.get("SHARIK_MODEL", "claude-haiku-5-5")
-MAX_CALLS_PER_RUN = int(os.environ.get("SHARIK_MAX_AI_CALLS", "40"))
+MAX_CALLS_PER_RUN = int(os.environ.get("SHARIK_MAX_AI_CALLS", "60"))
 GEMINI_MIN_INTERVAL = 6.5  # seconds between calls: stays under the free tier's per-minute limit
 
 EVENT_SCHEMA = {
@@ -39,6 +39,7 @@ EVENT_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "title": {"type": "string", "description": "Event name as written on the page (keep its language)."},
+                    "is_professional": {"type": "boolean", "description": "True only if the event teaches, trains, connects or challenges students/professionals in a field of study (see rules)."},
                     "summary_ar": {"type": "string", "description": "One or two sentences in Arabic: what it is and who it is for. No marketing language."},
                     "start_date": {"type": ["string", "null"], "description": "YYYY-MM-DD"},
                     "start_time": {"type": ["string", "null"], "description": "HH:MM 24h, local Jordan time"},
@@ -58,22 +59,30 @@ EVENT_SCHEMA = {
                     "evidence": {"type": "string", "description": "Short quote from the page/poster that states the date."},
                     "confidence": {"type": "number", "description": "0-1: how sure you are every non-null field is correct."},
                 },
-                "required": ["title", "summary_ar", "start_date", "online", "organizer_type", "price", "event_type", "fields", "status", "evidence", "confidence"],
+                "required": ["title", "is_professional", "summary_ar", "start_date", "online", "organizer_type", "price", "event_type", "fields", "status", "evidence", "confidence"],
             },
         },
     },
     "required": ["is_announcement", "events"],
 }
 
-SYSTEM = """You extract event listings for Sharik, a directory of professional events in Jordan (hackathons, conferences, workshops, competitions, meetups...).
+SYSTEM = """You extract event listings for Sharik, a directory of PROFESSIONAL events in Jordan for university students and professionals:
+conferences, workshops, trainings, hackathons, bootcamps, competitions in a field (programming, pitching, research...), career fairs, tech talks and webinars.
 Rules:
 - Today is {today} (Asia/Amman). Only report events that start today or later.
 - Report only what the page or poster states. Never guess dates, prices or places. If the year is missing, use the next occurrence after today and lower confidence.
-- A news article describing an event that already took place is NOT an announcement.
+- A news article describing an event that already took place is NOT an announcement. Signing ceremonies, official visits, MoUs, rankings and awards are not events.
 - Events outside Jordan are excluded unless they are online and organized by a Jordanian body.
+- is_professional = false for: sports matches, tournaments, races and marathons; concerts, festivals, cultural or poetry evenings, "nights", film screenings, comedy;
+  national, religious or seasonal celebrations (Ramadan evenings, Eid, Independence Day); graduation ceremonies; trips, tours, bazaars, sales, charity drives;
+  general-public family or entertainment events. Sport counts only as a field of study (sports science/medicine conference or workshop).
 - 'free' only if the text says so (free, مجاني, No admission charge). 'paid' only if a fee is stated.
 - organizer_type: government = ministries, public agencies and authorities; academic = universities and their clubs/student branches; private = companies; nonprofit = NGOs/foundations/international agencies; community = volunteer groups like GDG, IEEE sections, meetups.
-- fields: pick all that apply from the list; 'tech' for general IT/software.
+- fields = the majors the event is for (1 to 3, most relevant first): tech = IT/software/programming; ai = AI and data science; cyber = cybersecurity;
+  business = entrepreneurship/startups/management; finance = finance/banking/accounting/fintech; marketing = marketing/sales/e-commerce;
+  design = UI/UX, graphic, architecture; engineering = all engineering branches and robotics; energy = energy, environment, water, sustainability;
+  health = medicine, pharmacy, nursing, health sciences; science = basic sciences and research; law = law; media = journalism/media/content;
+  education = teaching and education; sports = sports science only; other = none of these (then the event is not for Sharik).
 - confidence: below 0.6 if anything important is unclear."""
 
 EMPTY = {"is_announcement": False, "events": []}

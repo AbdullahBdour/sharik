@@ -165,14 +165,24 @@ def parse_page(html: str, url: str) -> dict:
     return {"structured": structured, "ical_links": list(dict.fromkeys(ical_links)), "text": text[:6000], "title": title, "image": image}
 
 
-def find_links(html: str, base: str, pattern: str, limit: int = 40) -> list[str]:
-    """Links on a listing page whose absolute URL matches `pattern` (regex)."""
+def find_links(html: str, base: str, pattern: str, limit: int = 40, keep=None) -> list[str]:
+    """Links on a listing page whose absolute URL matches `pattern` (regex).
+
+    keep(text) -> bool, if given, screens each link by its visible text (or title attribute);
+    a URL counts as kept if any of its links passes.
+    """
     soup = BeautifulSoup(html, "lxml")
     rx = re.compile(pattern)
-    out = []
+    texts: dict[str, str] = {}
     for a in soup.find_all("a", href=True):
         u = urljoin(base, a["href"]).split("#")[0]
-        if rx.search(u) and u not in out:
+        if not rx.search(u):
+            continue
+        t = _clean(a.get_text(" ") or a.get("title") or "", 300)
+        texts[u] = (texts.get(u, "") + " " + t).strip()
+    out = []
+    for u, t in texts.items():
+        if keep is None or keep(t):
             out.append(u)
         if len(out) >= limit:
             break

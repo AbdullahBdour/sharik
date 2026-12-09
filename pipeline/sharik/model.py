@@ -5,11 +5,14 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
 
-# Event types shown as filters on the site.
-EVENT_TYPES = ["hackathon", "conference", "workshop", "meetup", "competition", "bootcamp", "webinar", "exhibition", "other"]
+# Event types shown as filters on the site. Sharik lists professional events only (see normalize.professional_check).
+EVENT_TYPES = ["hackathon", "conference", "workshop", "bootcamp", "competition", "career_fair", "webinar", "meetup", "exhibition", "other"]
 
-# Fields of specialisation.
-FIELDS = ["tech", "ai", "cyber", "business", "marketing", "design", "engineering", "health", "media", "education", "other"]
+# Fields of study / majors. Every published event must belong to at least one (not "other").
+FIELDS = [
+    "tech", "ai", "cyber", "business", "finance", "marketing", "design", "engineering",
+    "energy", "health", "science", "law", "media", "education", "sports", "other",
+]
 
 
 @dataclass

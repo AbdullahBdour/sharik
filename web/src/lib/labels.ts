@@ -4,13 +4,15 @@ export const CITY: Record<string, string> = {
 };
 
 export const FIELD: Record<string, string> = {
-  tech: "تقنية", ai: "ذكاء اصطناعي", cyber: "أمن سيبراني", business: "ريادة أعمال", marketing: "تسويق", design: "تصميم",
-  engineering: "هندسة", health: "صحة", media: "إعلام", education: "تعليم", other: "متنوع",
+  tech: "تقنية المعلومات", ai: "ذكاء اصطناعي وبيانات", cyber: "أمن سيبراني", business: "ريادة وإدارة أعمال",
+  finance: "مالية ومحاسبة", marketing: "تسويق", design: "تصميم وعمارة", engineering: "هندسة", energy: "طاقة وبيئة",
+  health: "طب وعلوم صحية", science: "علوم وبحث علمي", law: "قانون", media: "إعلام", education: "تعليم",
+  sports: "علوم الرياضة", other: "متنوع",
 };
 
 export const TYPE: Record<string, string> = {
-  hackathon: "هاكاثون", conference: "مؤتمر", workshop: "ورشة عمل", meetup: "لقاء", competition: "مسابقة",
-  bootcamp: "معسكر", webinar: "ندوة أونلاين", exhibition: "معرض", other: "فعالية",
+  hackathon: "هاكاثون", conference: "مؤتمر", workshop: "ورشة عمل", bootcamp: "معسكر تدريبي", competition: "مسابقة",
+  career_fair: "يوم وظيفي", webinar: "ندوة أونلاين", meetup: "لقاء", exhibition: "معرض", other: "فعالية",
 };
 
 export const ORG_TYPE: Record<string, string> = {

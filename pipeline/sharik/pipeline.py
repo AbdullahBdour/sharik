@@ -27,6 +27,8 @@ from .normalize import (
     normalize_city,
     normalize_price,
     now_amman,
+    professional_check,
+    title_looks_like_event,
     to_amman_iso,
 )
 from .parsers.structured import find_links, parse_ical, parse_page, parse_rss
@@ -38,7 +40,7 @@ MAX_AHEAD_DAYS = 400
 ARCHIVE_DAYS = 60          # past events stay visible in the archive this long
 FORGET_DAYS = 180          # and are dropped from state after this
 REFRESH_HOURS = 6
-PARSER_VERSION = "3"       # bump when parsing/normalizing changes, so cached pages are re-read once
+PARSER_VERSION = "4"       # bump when parsing/normalizing changes, so cached pages are re-read once
 
 
 @dataclass
@@ -98,12 +100,17 @@ class Pipeline:
             r = self.fetcher.get(src["url"])
             if r is None or r.status_code != 200:
                 raise RuntimeError(f"HTTP {getattr(r, 'status_code', 'error')}")
-            pages = [e["url"] for e in parse_rss(r.text, src.get("max_pages", 25)) if e.get("url")]
+            entries = parse_rss(r.text, src.get("max_pages", 25))
+            if src.get("title_filter"):
+                entries = [e for e in entries if title_looks_like_event(e.get("title"))]
+            pages = [e["url"] for e in entries if e.get("url")]
         elif kind == "html":
             r = self.fetcher.get(src["url"])
             if r is None or r.status_code != 200:
                 raise RuntimeError(f"HTTP {getattr(r, 'status_code', 'error')}")
-            pages = find_links(r.text, src["url"], src["link_pattern"], src.get("max_pages", 25))
+            # News listings: only headlines that may announce an upcoming professional event are opened (saves AI calls).
+            keep = title_looks_like_event if src.get("title_filter") else None
+            pages = find_links(r.text, src["url"], src["link_pattern"], src.get("max_pages", 25), keep=keep)
         elif kind == "page":
             pages = [src["url"]]
         else:
@@ -191,6 +198,7 @@ class Pipeline:
         deadline, _ = to_amman_iso(e.get("registration_deadline"), dtime(23, 59)) if e.get("registration_deadline") else (None, False)
         return {
             "title": e.get("title", "").strip(),
+            "professional": e.get("is_professional"),
             "description": e.get("summary_ar") or "",
             "start": start,
             "end": end,
@@ -226,6 +234,7 @@ class Pipeline:
             raw["organizer_type_hint"] = e.get("organizer_type")
             raw["event_type"] = e.get("event_type")
             raw["fields"] = e.get("fields") or []
+            raw["professional"] = e.get("is_professional")
             if not raw.get("price") and e.get("price") != "unknown":
                 raw["price"] = e.get("price")
             if e.get("summary_ar"):
@@ -294,6 +303,12 @@ class Pipeline:
             confidence=float(raw.get("confidence", 0.95)),
             method=raw.get("method", "structured"),
         )
+        # Professional only: no matches, concerts, festivals or general-public nights (see normalize.professional_check).
+        if raw.get("professional") is False:
+            return None, "not a professional event (AI)"
+        reason = professional_check(ev.title, ev.description, ev.event_type, ev.fields, trusted=bool(src.get("professional")))
+        if reason:
+            return None, reason
         if ev.end_dt < self.now - timedelta(hours=1) and status == "upcoming":
             ev.status = "past"
         return ev, None
@@ -363,7 +378,14 @@ class Pipeline:
 
     def update_lifecycle(self, seen_ids: set[str]) -> None:
         failed = set(self.stats.sources_failed)
+        trusted = {s["id"] for s in self.cfg["sources"] if s.get("professional")}
         for ev in list(self.events.values()):
+            # Events saved before a rule changed are checked again, so nothing off-topic lingers.
+            if ev.status in ("upcoming", "postponed", "needs_check") and professional_check(
+                ev.title, ev.description, ev.event_type, ev.fields, trusted=any(s["id"] in trusted for s in ev.sources)
+            ):
+                ev.status = "removed"
+                continue
             if ev.end_dt < self.now - timedelta(days=FORGET_DAYS):
                 del self.events[ev.id]
                 continue

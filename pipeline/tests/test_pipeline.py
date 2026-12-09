@@ -77,8 +77,8 @@ AI = {
 }
 
 SOURCES = [
-    {"id": "meetup", "name": "Meetup", "kind": "ical", "url": "https://www.meetup.com/gdg-amman/events/ical/", "organizer": "GDG Amman", "organizer_type": "community", "default_city": "amman"},
-    {"id": "gdg", "name": "GDG", "kind": "html", "url": "https://gdg.community.dev/gdg-amman/", "link_pattern": "gdg\\.community\\.dev/events/details/", "organizer": "GDG Amman"},
+    {"id": "meetup", "name": "Meetup", "kind": "ical", "url": "https://www.meetup.com/gdg-amman/events/ical/", "organizer": "GDG Amman", "organizer_type": "community", "default_city": "amman", "professional": True, "fields": ["tech"]},
+    {"id": "gdg", "name": "GDG", "kind": "html", "url": "https://gdg.community.dev/gdg-amman/", "link_pattern": "gdg\\.community\\.dev/events/details/", "organizer": "GDG Amman", "professional": True, "fields": ["tech"]},
     {"id": "eb", "name": "Eventbrite", "kind": "page", "url": "https://www.eventbrite.com/e/devfest-123"},
     {"id": "modee", "name": "MoDEE", "kind": "html", "url": "https://modee.gov.jo/EN/Modules/News", "link_pattern": "NewsDetails/", "organizer": "Ministry of Digital Economy and Entrepreneurship"},
     {"id": "broken", "name": "Broken", "kind": "html", "url": "https://down.example/", "link_pattern": "x"},
@@ -256,3 +256,68 @@ def test_gemini_quota_stops_ai_for_the_run(monkeypatch):
     ex = Extractor(GeminiProvider("k", httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(429, text="quota")))))
     assert ex.extract(url="u", title="t", text="x", image=None, today="2026-12-09").get("skipped")
     assert not ex.enabled
+
+
+def test_professional_filter():
+    from sharik.normalize import detect_fields, detect_type, professional_check, title_looks_like_event
+
+    def check(title, kind=None, fields=None, trusted=False):
+        t = detect_type(kind, title)
+        return professional_check(title, None, t, detect_fields(fields, title), trusted)
+
+    # Professional events in a field pass
+    assert check("Flutter Workshop") is None
+    assert check("هاكاثون الذكاء الاصطناعي") is None
+    assert check("Startup Night Amman", "meetup") is None
+    assert check("Sports Medicine Conference") is None
+    assert check("Ramadan Hackathon", fields=["tech"]) is None
+    assert check("Old Kotlin Night", trusted=True) is None
+    # Matches, nights, festivals, ceremonies and generic events do not
+    assert check("Petra Night", fields=["media"]) is not None
+    assert check("Ramadan Youth Centers Futsal Championship", "competition", ["sports"]) is not None
+    assert check("Amman Marathon", "competition", ["sports"]) is not None
+    assert check("ليالي رمضان الثقافية", fields=["media"]) is not None
+    assert check("حفل تخريج الفوج السادس", fields=["engineering"]) is not None
+    assert check("Jerash Festival", fields=["media"]) is not None
+    assert check("Open day", "other") is not None
+    assert check("Community gathering", "meetup") is not None  # no field of study
+    # News headlines: reports of the past are skipped before any AI call
+    assert title_looks_like_event("نقابة المهندسين تنظم «اليوم الهندسي للمياه»")
+    assert title_looks_like_event("Call for papers: ICTCS 2027 conference")
+    assert not title_looks_like_event("اختتام فعاليات الأسبوع العالمي للريادة")
+    assert not title_looks_like_event("HTU and Maaden Sign Agreement")
+    assert not title_looks_like_event("Ministry Launches Ramadan Youth Centers Futsal Championship")
+
+
+def test_ai_marked_non_professional_is_held(root):
+    page = "<html><head><title>Fun night</title></head><body><main>Join us on 20 Dec 2026 in Amman</main></body></html>"
+    ai = FakeExtractor({"https://news.example/1": {"is_announcement": True, "events": [
+        {"title": "Tech Community Fun Night", "is_professional": False, "summary_ar": "سهرة", "start_date": "2026-12-20", "online": False, "city": "Amman",
+         "organizer_type": "other", "price": "free", "event_type": "meetup", "fields": ["tech"], "status": "scheduled", "evidence": "20 Dec 2026", "confidence": 0.9}]}})
+    write_sources(root, [{"id": "n", "name": "News", "kind": "page", "url": "https://news.example/1"}])
+    p = Pipeline(root, fetcher=FakeFetcher({"https://news.example/1": (200, page)}), extractor=ai, now=NOW)
+    p.run()
+    assert not p.events
+    assert p.stats.held[0]["reason"] == "not a professional event (AI)"
+
+
+def test_title_filter_skips_report_headlines(root):
+    listing = ('<a href="/n/1">Workshop on cloud computing for students</a>'
+               '<a href="/n/2">University signs agreement with company</a>'
+               '<a href="/n/3">اختتام فعاليات المؤتمر</a>')
+    f = FakeFetcher({"https://uni.example/news": (200, listing)})
+    write_sources(root, [{"id": "u", "name": "Uni", "kind": "html", "url": "https://uni.example/news", "link_pattern": "/n/", "title_filter": True}])
+    Pipeline(root, fetcher=f, extractor=FakeExtractor({}), now=NOW).run()
+    assert "https://uni.example/n/1" in f.calls
+    assert "https://uni.example/n/2" not in f.calls and "https://uni.example/n/3" not in f.calls
+
+
+def test_saved_off_topic_events_are_removed(root):
+    from sharik.model import Event
+
+    p = run(root)
+    p.events["x"] = Event(id="x", title="Petra Night", start="2026-12-30T20:00:00+03:00", city="amman", event_type="other",
+                          fields=["other"], sources=[{"id": "modee", "name": "MoDEE", "url": "https://modee.gov.jo/x"}])
+    p.update_lifecycle(set())
+    assert p.events["x"].status == "removed"
+    assert by_title(p)["DevFest Amman 2026"].status == "upcoming"

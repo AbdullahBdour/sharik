@@ -7,10 +7,14 @@
 #   page  - a single page to read
 # Event pages are read in this order: schema.org JSON-LD -> event meta tags -> linked .ics -> AI (text + poster).
 # Optional defaults: organizer, organizer_type, default_city, fields.
+# professional: true  - the source only lists professional events (tech communities); others are checked one by one.
+# title_filter: true  - a news listing: only headlines that may announce an upcoming event are opened (saves AI calls).
+# Every event must still be professional and tied to a field of study (normalize.professional_check).
 # A source that fails is reported on the site and skipped; it never stops the run.
 
 sources:
   - id: gdg-amman
+    professional: true
     name: GDG Amman
     kind: html
     url: https://gdg.community.dev/gdg-amman/
@@ -21,6 +25,7 @@ sources:
     max_pages: 12
 
   - id: gdg-amman-meetup
+    professional: true
     name: GDG Amman (Meetup)
     kind: ical
     url: https://www.meetup.com/gdg-amman/events/ical/
@@ -31,6 +36,7 @@ sources:
     fields: [tech]
 
   - id: gdg-zaytoonah
+    professional: true
     name: GDG on Campus — Al-Zaytoonah University
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan/
@@ -41,6 +47,7 @@ sources:
     max_pages: 10
 
   - id: startup-grind-amman
+    professional: true
     name: Startup Grind Amman
     kind: html
     url: https://www.startupgrind.com/amman/
@@ -57,7 +64,172 @@ sources:
     link_pattern: '(?i)modee\.gov\.jo/en/newsdetails/'   # the site mixes /EN/ and /En/
     organizer: Ministry of Digital Economy and Entrepreneurship
     organizer_type: government
+    title_filter: true
     max_pages: 10
+
+  # ---- More Google Developer Group chapters (tech) ----
+  - id: gdg-aqaba
+    professional: true
+    name: GDG Aqaba
+    kind: html
+    url: https://gdg.community.dev/gdg-aqaba/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG Aqaba
+    organizer_type: community
+    default_city: aqaba
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-hu
+    professional: true
+    name: GDG on Campus — Hashemite University
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-hashemite-university-zarqa-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus Hashemite University
+    organizer_type: academic
+    default_city: zarqa
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-just
+    professional: true
+    name: GDG on Campus — JUST
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-jordan-university-of-science-and-technology-irbid-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus JUST
+    organizer_type: academic
+    default_city: irbid
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-gju
+    professional: true
+    name: GDG on Campus — German Jordanian University
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-german-jordanian-university-madaba-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus GJU
+    organizer_type: academic
+    default_city: madaba
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-asu
+    professional: true
+    name: GDG on Campus — Applied Science University
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-applied-science-private-university-amman-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus ASU
+    organizer_type: academic
+    default_city: amman
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-zu
+    professional: true
+    name: GDG on Campus — Zarqa University
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-zarqa-university-zarqa-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus Zarqa University
+    organizer_type: academic
+    default_city: zarqa
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-bau
+    professional: true
+    name: GDG on Campus — Al-Balqa Applied University
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-al-balqa-applied-university-salt-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus BAU
+    organizer_type: academic
+    default_city: salt
+    fields: [tech]
+    max_pages: 8
+
+  - id: gdg-psut
+    professional: true
+    name: GDG on Campus — PSUT
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus PSUT
+    organizer_type: academic
+    default_city: amman
+    fields: [tech]
+    max_pages: 8
+
+  # ---- IEEE (engineering & tech): calendar feeds, the most accurate kind of source ----
+  - id: ieee-jordan
+    professional: true
+    name: IEEE Jordan Section
+    kind: ical
+    url: https://jordan.ieee.org/?post_type=tribe_events&ical=1&eventDisplay=list
+    home: https://jordan.ieee.org/events/
+    organizer: IEEE Jordan Section
+    organizer_type: community
+    fields: [engineering, tech]
+
+  - id: ieee-yp-jordan
+    professional: true
+    name: IEEE Young Professionals Jordan
+    kind: ical
+    url: https://r8.ieee.org/jordan-yp/?post_type=tribe_events&ical=1&eventDisplay=list
+    home: https://r8.ieee.org/jordan-yp/events/list
+    organizer: IEEE Young Professionals Jordan
+    organizer_type: community
+    fields: [engineering, tech]
+
+  # ---- Industry and professional associations ----
+  - id: intaj-events
+    name: Int@j — IT Association of Jordan
+    kind: html
+    url: https://www.intaj.net/media-center/events
+    link_pattern: 'intaj\.net/media-center/events/(intaj|other)/'
+    organizer: Int@j
+    organizer_type: nonprofit
+    fields: [tech, business]
+    max_pages: 12
+
+  - id: jea-news
+    name: نقابة المهندسين الأردنيين
+    kind: html
+    url: https://www.jea.org.jo/AR/Modules/News
+    link_pattern: '(?i)jea\.org\.jo/AR/+NewsDetails/'
+    organizer: نقابة المهندسين الأردنيين
+    organizer_type: nonprofit
+    fields: [engineering]
+    title_filter: true
+    max_pages: 15
+
+  # ---- University news (headline-screened, then read by AI) ----
+  # University of Jordan and JUST block automated visitors ("Request Rejected"), so they can't be added yet.
+  - id: psut-news
+    name: جامعة الأميرة سمية للتكنولوجيا
+    kind: html
+    url: https://psut.edu.jo/en/news
+    link_pattern: 'psut\.edu\.jo/en/news/[^/?#]+$'
+    organizer: Princess Sumaya University for Technology
+    organizer_type: academic
+    default_city: amman
+    title_filter: true
+    max_pages: 15
+
+  - id: htu-news
+    name: جامعة الحسين التقنية
+    kind: html
+    url: https://htu.edu.jo/news
+    link_pattern: 'htu\.edu\.jo/news/[^/?#]+$'
+    organizer: Al Hussein Technical University
+    organizer_type: academic
+    default_city: amman
+    title_filter: true
+    max_pages: 15
 
   # Eventbrite blocks automated visitors (HTTP 405), so these stay off.
   - id: eventbrite-amman-tech
