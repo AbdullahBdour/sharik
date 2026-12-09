@@ -38,6 +38,7 @@ MAX_AHEAD_DAYS = 400
 ARCHIVE_DAYS = 60          # past events stay visible in the archive this long
 FORGET_DAYS = 180          # and are dropped from state after this
 REFRESH_HOURS = 6
+PARSER_VERSION = "2"       # bump when parsing/normalizing changes, so cached pages are re-read once
 
 
 @dataclass
@@ -125,7 +126,7 @@ class Pipeline:
             return cache["raw"] if cache else []
         self.stats.pages_fetched += 1
         page = parse_page(r.text, url)
-        h = content_hash(page["text"] + json.dumps(page["structured"], sort_keys=True, ensure_ascii=False))
+        h = content_hash(PARSER_VERSION + page["text"] + json.dumps(page["structured"], sort_keys=True, ensure_ascii=False))
         if cache and cache.get("hash") == h and not cache.get("gone"):
             self.stats.pages_unchanged += 1
             cache["checked"] = self.now.isoformat()
@@ -257,10 +258,12 @@ class Pipeline:
             if not any(ch.isdigit() for ch in raw.get("evidence", "")):
                 return None, "no date evidence"
 
-        org_name = raw.get("organizer_hint") or src.get("organizer")
-        org_name, org_type, is_gov = self.orgs.classify(org_name, raw.get("url") or src.get("url"), raw.get("organizer_type_hint") or src.get("organizer_type"))
-        if src.get("organizer") and not raw.get("organizer_hint"):
-            org_name = src["organizer"]
+        # A club or community page is always organized by that club; platforms often report themselves
+        # ("Google Developer Groups") or a host's personal name instead. News sites can announce other bodies' events.
+        own_page = src.get("organizer") and src.get("organizer_type") in ("community", "academic")
+        org_name = src["organizer"] if own_page else (raw.get("organizer_hint") or src.get("organizer"))
+        hint_type = src.get("organizer_type") if own_page else (raw.get("organizer_type_hint") or src.get("organizer_type"))
+        org_name, org_type, is_gov = self.orgs.classify(org_name, raw.get("url") or src.get("url"), hint_type)
 
         text_blob = " ".join(str(x) for x in [title, raw.get("description")] if x)
         status = "cancelled" if raw.get("cancelled") else "postponed" if raw.get("postponed") else "upcoming"
@@ -326,7 +329,12 @@ class Pipeline:
             old.status, changed = ev.status, True
         # Dates/places from structured data are more reliable than AI-read ones.
         prefer_new = ev.method.startswith("structured") or not old.method.startswith("structured")
-        for f in ("start", "end", "venue", "city", "status"):
+        # Organizer fields come from our own deterministic rules, so the latest run is always right.
+        for f in ("organizer", "organizer_type", "is_government"):
+            if getattr(ev, f) != getattr(old, f) and getattr(ev, f) not in (None, ""):
+                setattr(old, f, getattr(ev, f))
+                changed = True
+        for f in ("title", "start", "end", "venue", "city", "status"):
             new_v, old_v = getattr(ev, f), getattr(old, f)
             if new_v and new_v != old_v and (prefer_new or not old_v):
                 setattr(old, f, new_v)

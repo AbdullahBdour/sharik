@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import re
 from datetime import date, datetime
@@ -16,6 +17,7 @@ from ..normalize import to_amman_iso
 
 def _clean(text: str | None, limit: int = 1500) -> str:
     text = re.sub(r"<[^>]+>", " ", text or "")
+    text = html.unescape(html.unescape(text))  # some sites double-escape (&amp;amp;)
     text = re.sub(r"\s+", " ", text).strip()
     return text[:limit]
 

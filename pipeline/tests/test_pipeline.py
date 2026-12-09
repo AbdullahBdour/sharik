@@ -201,3 +201,15 @@ def test_normalizers():
     assert normalize_price(None, "الدخول مجاني") == "free"
     assert normalize_price(None, "Tickets 15 JOD") == "paid"
     assert normalize_price(None, "Join us") == "unknown"
+
+
+def test_club_pages_keep_club_as_organizer_and_titles_are_unescaped(root):
+    page = """<html><head><script type="application/ld+json">
+{"@type":"Event","name":"Career Fair &amp;amp; Anniversary","startDate":"2027-01-10T10:00:00+03:00",
+"location":{"@type":"Place","name":"Campus","address":"Amman"},"organizer":{"name":"Google Developer Groups"}}</script></head><body></body></html>"""
+    write_sources(root, [{"id": "club", "name": "Club", "kind": "page", "url": "https://gdg.example/e/1", "organizer": "GDG Amman", "organizer_type": "community"}])
+    p = Pipeline(root, fetcher=FakeFetcher({"https://gdg.example/e/1": (200, page)}), extractor=FakeExtractor({}), now=NOW)
+    p.run()
+    ev = next(iter(p.events.values()))
+    assert ev.title == "Career Fair & Anniversary"
+    assert ev.organizer == "GDG Amman" and ev.organizer_type == "community"
