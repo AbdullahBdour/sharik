@@ -1,74 +1,66 @@
-import { useEffect, useRef, useState } from "react";
-import { CITY, FIELD, ORG_TYPE, TYPE } from "../lib/labels";
-import { fullDate, relative, whenLabel, daysUntil, untilLabel } from "../lib/format";
+import { useState } from "react";
+import { useI18n } from "../lib/i18n";
+import { CITY, FIELD, ORG_TYPE, TYPE, UNI } from "../lib/labels";
+import { deadlineLabel, fullDate, relative, whenLabel } from "../lib/format";
 import { downloadIcs, googleCalendarUrl } from "../lib/ics";
 import type { SharikEvent } from "../lib/types";
-import { DateTile } from "./EventCard";
+import { Countdown } from "./EventCard";
+import { Modal } from "./Modal";
 
 export function EventSheet({ ev, onClose }: { ev: SharikEvent; onClose: () => void }) {
-  const ref = useRef<HTMLDialogElement>(null);
+  const { lang, t } = useI18n();
   const [copied, setCopied] = useState(false);
-  useEffect(() => {
-    const d = ref.current;
-    if (d && !d.open) d.showModal();
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
-
   const link = `${location.origin}${location.pathname}#/e/${ev.id}`;
-  const share = `https://wa.me/?text=${encodeURIComponent(`${ev.title}\n${fullDate(ev.start)}\n${link}`)}`;
-  const deadline = ev.registration_deadline ? daysUntil(ev.registration_deadline) : null;
+  const share = `https://wa.me/?text=${encodeURIComponent(`${ev.title}\n${fullDate(ev.start, lang)}\n${link}`)}`;
   const isPast = ev.status === "past";
+  const deadline = deadlineLabel(ev, t);
+  const place = ev.online ? CITY[lang].online : CITY[lang][ev.city ?? ""] ?? "";
+
+  const actions = (
+    <div className="actions">
+      {!isPast && ev.status !== "cancelled" && (ev.registration_url || ev.url) && (
+        <a className="btn btn--primary btn--wide" href={ev.registration_url || ev.url} target="_blank" rel="noopener">{t("register")} ↗</a>
+      )}
+      <div className="actions__row">
+        {!isPast && <a className="btn" href={googleCalendarUrl(ev)} target="_blank" rel="noopener">{t("addGoogle")}</a>}
+        {!isPast && <button className="btn" onClick={() => downloadIcs(ev)}>{t("ics")}</button>}
+        <a className="btn" href={share} target="_blank" rel="noopener">{t("whatsapp")}</a>
+        <button className="btn" onClick={() => navigator.clipboard?.writeText(link).then(() => setCopied(true))}>{copied ? t("copied") : t("copy")}</button>
+      </div>
+    </div>
+  );
 
   return (
-    <dialog ref={ref} className="sheet" onClose={onClose} onClick={(e) => e.target === ref.current && onClose()} aria-labelledby="sheet-title">
-      <article className="sheet__inner">
-        <button className="sheet__close" onClick={onClose} aria-label="إغلاق">×</button>
-        <header className="sheet__head">
-          <DateTile iso={ev.start} muted={isPast} />
-          <div>
-            <div className="card__eyebrow">
-              <span className={"type type--" + ev.event_type}>{TYPE[ev.event_type] ?? TYPE.other}</span>
-              {ev.fields.filter((f) => f !== "other").map((f) => <span key={f} className="field">{FIELD[f]}</span>)}
-            </div>
-            <h2 id="sheet-title" className="sheet__title">{ev.title}</h2>
-            <p className="card__org">
-              {ev.organizer ?? "جهة غير محددة"} <span className="muted">· {ORG_TYPE[ev.organizer_type] ?? ORG_TYPE.other}</span>
-              {ev.is_government && <span className="gov">حكومي</span>}
-            </p>
-          </div>
-        </header>
-
-        {ev.status === "cancelled" && <p className="notice notice--bad">أعلن المنظمون إلغاء هذه الفعالية.</p>}
-        {ev.status === "postponed" && <p className="notice notice--warn">أعلن المنظمون تأجيل هذه الفعالية. تحقق من الموعد الجديد في المصدر.</p>}
+    <Modal onClose={onClose} label={ev.title} footer={actions}>
+      <article className="es">
+        <div className="es__meta">
+          <span className="ev__type">{TYPE[lang][ev.event_type] ?? TYPE[lang].other}</span>
+          <Countdown ev={ev} />
+          {ev.is_government && <span className="pill pill--gov">{t("gov")}</span>}
+        </div>
+        <h2 className="es__title">{ev.title}</h2>
+        <p className="es__org">
+          {ev.organizer ?? t("unknownOrg")} <span className="muted">· {ORG_TYPE[lang][ev.organizer_type] ?? ORG_TYPE[lang].other}</span>
+        </p>
+        {deadline && <p className="ev__alert">{deadline}</p>}
+        {ev.status === "cancelled" && <p className="notice notice--bad">{t("cancelled")}</p>}
+        {ev.status === "postponed" && <p className="notice notice--warn">{t("postponed")}</p>}
 
         <dl className="facts">
-          <div><dt>الموعد</dt><dd>{fullDate(ev.start)}<br /><span className="muted">{whenLabel(ev)}</span></dd></div>
-          <div><dt>المكان</dt><dd>{ev.online ? "أونلاين" : CITY[ev.city ?? ""] ?? "الأردن"}{ev.venue && !ev.online && <><br /><span className="muted">{ev.venue}</span></>}</dd></div>
-          <div><dt>الرسوم</dt><dd>{ev.price === "free" ? "مجانية" : ev.price === "paid" ? "مدفوعة" : <span className="muted">غير مذكورة — راجع المصدر</span>}</dd></div>
-          {ev.registration_deadline && (
-            <div><dt>آخر موعد للتسجيل</dt><dd>{fullDate(ev.registration_deadline)}{deadline !== null && deadline >= 0 && !isPast && <><br /><span className="deadline">{untilLabel(deadline)}</span></>}</dd></div>
-          )}
+          <div><dt>{t("date")}</dt><dd>{fullDate(ev.start, lang)}<span>{whenLabel(ev, lang, t)}</span></dd></div>
+          <div><dt>{t("place")}</dt><dd>{place || "—"}{ev.venue && !ev.online && <span>{ev.venue}</span>}{ev.university && UNI[lang][ev.university] && ev.venue !== UNI[lang][ev.university] && <span>{UNI[lang][ev.university]}</span>}</dd></div>
+          <div><dt>{t("fees")}</dt><dd>{ev.price === "free" ? t("free") : ev.price === "paid" ? t("paid") : <span>{t("feesUnknown")}</span>}</dd></div>
+          {ev.registration_deadline && <div><dt>{t("deadline")}</dt><dd>{fullDate(ev.registration_deadline, lang)}</dd></div>}
         </dl>
 
-        {ev.description && <p className="sheet__desc">{ev.description}</p>}
+        <div className="es__fields">{ev.fields.filter((f) => f !== "other").map((f) => <span key={f} className="tag">{FIELD[lang][f]}</span>)}</div>
+        {ev.description && <p className="es__desc" dir="auto">{ev.description}</p>}
 
-        <div className="actions">
-          {!isPast && ev.status !== "cancelled" && (ev.registration_url || ev.url) && (
-            <a className="btn btn--primary" href={ev.registration_url || ev.url} target="_blank" rel="noopener">التسجيل والتفاصيل ↗</a>
-          )}
-          {!isPast && <a className="btn" href={googleCalendarUrl(ev)} target="_blank" rel="noopener">أضف إلى Google Calendar</a>}
-          {!isPast && <button className="btn" onClick={() => downloadIcs(ev)}>ملف تقويم (.ics)</button>}
-          <a className="btn" href={share} target="_blank" rel="noopener">شارك عبر واتساب</a>
-          <button className="btn" onClick={() => navigator.clipboard.writeText(link).then(() => setCopied(true))}>{copied ? "تم النسخ ✓" : "نسخ الرابط"}</button>
-        </div>
-
-        <footer className="sheet__foot">
-          <span>المصدر: {ev.sources.map((s, i) => <span key={s.url}>{i > 0 && "، "}<a href={s.url} target="_blank" rel="noopener">{s.name}</a></span>)}</span>
-          <span>آخر تحقّق {relative(ev.last_checked)}</span>
+        <footer className="es__foot">
+          <span>{t("source")}: {ev.sources.map((s, i) => <span key={s.url}>{i > 0 && "، "}<a href={s.url} target="_blank" rel="noopener">{s.name}</a></span>)}</span>
+          <span>{t("checked", { ago: relative(ev.last_checked, t) })}</span>
         </footer>
       </article>
-    </dialog>
+    </Modal>
   );
 }

@@ -62,6 +62,57 @@ def normalize_city(value: str | None) -> str | None:
     return detect_city(value)
 
 
+# ---------------- universities ----------------
+# key -> spellings (English and Arabic) that identify the university in an organizer, venue or title.
+UNIVERSITIES: dict[str, list[str]] = {
+    "uj": ["University of Jordan", "الجامعة الأردنية", "UJIEC"],
+    "yu": ["Yarmouk University", "جامعة اليرموك"],
+    "just": ["Jordan University of Science and Technology", "Jordan University of Science & Technology", "جامعة العلوم والتكنولوجيا"],
+    "hu": ["Hashemite University", "الجامعة الهاشمية"],
+    "aabu": ["Al al-Bayt University", "Al al Bayt University", "Al-Bayt University", "جامعة آل البيت"],
+    "mutah": ["Mutah University", "Mu'tah University", "جامعة مؤتة"],
+    "bau": ["Al-Balqa Applied University", "Al-Balqa' Applied University", "Balqa Applied University", "جامعة البلقاء التطبيقية", "BAU"],
+    "ahu": ["Al-Hussein Bin Talal University", "جامعة الحسين بن طلال"],
+    "ttu": ["Tafila Technical University", "جامعة الطفيلة التقنية"],
+    "gju": ["German Jordanian University", "German-Jordanian University", "الجامعة الألمانية الأردنية", "GJU"],
+    "wise": ["World Islamic Sciences and Education University", "جامعة العلوم الإسلامية العالمية"],
+    "psut": ["Princess Sumaya University for Technology", "جامعة الأميرة سمية للتكنولوجيا", "PSUT"],
+    "htu": ["Al Hussein Technical University", "Al-Hussein Technical University", "جامعة الحسين التقنية", "HTU"],
+    "asu": ["Applied Science Private University", "Applied Science University", "جامعة العلوم التطبيقية"],
+    "ammanu": ["Al-Ahliyya Amman University", "Al Ahliyya Amman University", "جامعة عمان الأهلية"],
+    "zuj": ["Al-Zaytoonah University", "Al Zaytoonah University", "جامعة الزيتونة"],
+    "philadelphia": ["Philadelphia University", "جامعة فيلادلفيا"],
+    "uop": ["University of Petra", "Petra University", "جامعة البترا"],
+    "isra": ["Isra University", "جامعة الإسراء"],
+    "meu": ["Middle East University", "جامعة الشرق الأوسط"],
+    "zu": ["Zarqa University", "جامعة الزرقاء"],
+    "inu": ["Irbid National University", "جامعة إربد الأهلية"],
+    "jpu": ["Jerash University", "جامعة جرش"],
+    "aau": ["Amman Arab University", "جامعة عمان العربية"],
+    "jadara": ["Jadara University", "جامعة جدارا"],
+    "anu": ["Ajloun National University", "جامعة عجلون الوطنية"],
+    "aum": ["American University of Madaba", "الجامعة الأمريكية في مادبا"],
+    "aut": ["Aqaba University of Technology", "جامعة العقبة للتكنولوجيا"],
+    "aou": ["Arab Open University", "الجامعة العربية المفتوحة"],
+    "ltuc": ["Luminus Technical University College", "Luminus", "لومينوس"],
+}
+
+
+def detect_university(*texts: str | None) -> str | None:
+    """Canonical university key from an organizer, venue or title, or None."""
+    blob = fold(" ".join(t for t in texts if t))
+    if not blob:
+        return None
+    best = None
+    for key, names in UNIVERSITIES.items():
+        for n in names:
+            fn = fold(n)
+            if re.search(r"(?<![\w])" + re.escape(fn) + r"(?![\w])", blob):
+                if best is None or len(fn) > best[1]:  # longest name wins ("University of Petra" over "Petra")
+                    best = (key, len(fn))
+    return best[0] if best else None
+
+
 # ---------------- organizers ----------------
 
 class OrgRegistry:

@@ -23,6 +23,7 @@ from .normalize import (
     detect_city,
     detect_fields,
     detect_type,
+    detect_university,
     fold,
     normalize_city,
     normalize_price,
@@ -273,9 +274,14 @@ class Pipeline:
         # A club or community page is always organized by that club; platforms often report themselves
         # ("Google Developer Groups") or a host's personal name instead. News sites can announce other bodies' events.
         own_page = src.get("organizer") and src.get("organizer_type") in ("community", "academic")
-        org_name = src["organizer"] if own_page else (raw.get("organizer_hint") or src.get("organizer"))
-        hint_type = src.get("organizer_type") if own_page else (raw.get("organizer_type_hint") or src.get("organizer_type"))
-        org_name, org_type, is_gov = self.orgs.classify(org_name, raw.get("url") or src.get("url"), hint_type)
+        if own_page and src.get("professional"):
+            # A club's own page: keep the club's name ("GDG on Campus Hashemite University"), never rename it to its university.
+            org_name, org_type, is_gov = src["organizer"], src["organizer_type"], bool(src.get("government", False))
+        else:
+            org_name = src["organizer"] if own_page else (raw.get("organizer_hint") or src.get("organizer"))
+            hint_type = src.get("organizer_type") if own_page else (raw.get("organizer_type_hint") or src.get("organizer_type"))
+            org_name, org_type, is_gov = self.orgs.classify(org_name, raw.get("url") or src.get("url"), hint_type)
+        university = src.get("university") or detect_university(org_name, raw.get("venue"), raw.get("location"), title)
 
         text_blob = " ".join(str(x) for x in [title, raw.get("description")] if x)
         status = "cancelled" if raw.get("cancelled") else "postponed" if raw.get("postponed") else "upcoming"
@@ -291,6 +297,7 @@ class Pipeline:
             organizer=org_name,
             organizer_type=org_type,
             is_government=is_gov,
+            university=university,
             price=normalize_price(raw.get("price"), text_blob),
             event_type=detect_type(raw.get("event_type"), title, raw.get("description")),
             fields=detect_fields(raw.get("fields") or src.get("fields"), title, raw.get("description")),
@@ -348,7 +355,7 @@ class Pipeline:
         # Dates/places from structured data are more reliable than AI-read ones.
         prefer_new = ev.method.startswith("structured") or not old.method.startswith("structured")
         # Organizer fields come from our own deterministic rules, so the latest run is always right.
-        for f in ("organizer", "organizer_type", "is_government"):
+        for f in ("organizer", "organizer_type", "is_government", "university"):
             if getattr(ev, f) != getattr(old, f) and getattr(ev, f) not in (None, ""):
                 setattr(old, f, getattr(ev, f))
                 changed = True

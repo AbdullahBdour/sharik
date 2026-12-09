@@ -16,7 +16,7 @@ from .pipeline import ARCHIVE_DAYS, REFRESH_HOURS, Pipeline
 
 PUBLIC_FIELDS = [
     "id", "title", "description", "start", "end", "all_day", "city", "venue", "online", "organizer", "organizer_type",
-    "is_government", "price", "event_type", "fields", "registration_url", "registration_deadline", "url", "image",
+    "is_government", "university", "price", "event_type", "fields", "registration_url", "registration_deadline", "url", "image",
     "sources", "status", "last_checked", "first_seen",
 ]
 
@@ -76,6 +76,25 @@ def build_rss(events: list[Event], site_url: str) -> str:
     )
 
 
+def followed_organizations(p: Pipeline, upcoming: list[Event]) -> list[dict]:
+    """Every organization Sharik follows (from its sources) plus any organizer with an event, with upcoming counts.
+    The site lists all of them, so a student can find a club even in a week when it has nothing scheduled."""
+    orgs: dict[str, dict] = {}
+    for s in p.cfg["sources"]:
+        if s.get("enabled", True) is False or not s.get("organizer"):
+            continue
+        if s.get("professional") and s.get("organizer_type") in ("community", "academic"):
+            name, kind, gov = s["organizer"], s["organizer_type"], bool(s.get("government", False))
+        else:
+            name, kind, gov = p.orgs.classify(s["organizer"], s.get("url"), s.get("organizer_type"))
+        orgs.setdefault(name, {"name": name, "type": kind, "gov": gov, "upcoming": 0})
+    for e in upcoming:
+        if e.organizer:
+            o = orgs.setdefault(e.organizer, {"name": e.organizer, "type": e.organizer_type, "gov": e.is_government, "upcoming": 0})
+            o["upcoming"] += 1
+    return sorted(orgs.values(), key=lambda o: (-o["upcoming"], o["name"]))
+
+
 def publish(p: Pipeline, out_dir: Path, site_url: str) -> dict:
     now = p.now
     shown = sorted((e for e in p.events.values() if visible(e, now)), key=lambda e: e.start)
@@ -90,6 +109,7 @@ def publish(p: Pipeline, out_dir: Path, site_url: str) -> dict:
             for s in p.cfg["sources"] if s.get("enabled", True)
         ],
     }
+    meta["organizations"] = followed_organizations(p, upcoming)
     out_dir.mkdir(parents=True, exist_ok=True)
     payload = {"meta": meta, "events": [{k: v for k, v in e.to_dict().items() if k in PUBLIC_FIELDS} for e in shown]}
     (out_dir / "events.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

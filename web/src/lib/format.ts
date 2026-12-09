@@ -1,25 +1,29 @@
+import type { Key, Lang } from "./i18n";
 import type { SharikEvent } from "./types";
 
-const LOCALE = "ar-JO-u-nu-latn";
+type T = (k: Key, vars?: Record<string, string | number>) => string;
 const TZ = "Asia/Amman";
-
-const fmt = (opts: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(LOCALE, { timeZone: TZ, ...opts });
-const dayF = fmt({ day: "numeric" });
-const monthF = fmt({ month: "long" });
-const weekdayF = fmt({ weekday: "long" });
-const timeF = fmt({ hour: "numeric", minute: "2-digit" });
-const fullF = fmt({ weekday: "long", day: "numeric", month: "long", year: "numeric" });
-const monthYearF = fmt({ month: "long", year: "numeric" });
-
-export const parts = (iso: string) => {
-  const d = new Date(iso);
-  return { day: dayF.format(d), month: monthF.format(d), weekday: weekdayF.format(d) };
+const LOCALE: Record<Lang, string> = { ar: "ar-JO-u-nu-latn", en: "en-GB" };
+const cache = new Map<string, Intl.DateTimeFormat>();
+const fmt = (lang: Lang, opts: Intl.DateTimeFormatOptions) => {
+  const k = lang + JSON.stringify(opts);
+  if (!cache.has(k)) cache.set(k, new Intl.DateTimeFormat(LOCALE[lang], { timeZone: TZ, ...opts }));
+  return cache.get(k)!;
 };
-export const fullDate = (iso: string) => fullF.format(new Date(iso));
-export const time = (iso: string) => timeF.format(new Date(iso));
-export const monthYear = (iso: string) => monthYearF.format(new Date(iso));
 
-/** Calendar day in Amman as YYYY-MM-DD (for grouping and comparisons). */
+export const parts = (iso: string, lang: Lang) => {
+  const d = new Date(iso);
+  return {
+    day: fmt(lang, { day: "numeric" }).format(d),
+    month: fmt(lang, { month: "short" }).format(d),
+    weekday: fmt(lang, { weekday: "short" }).format(d),
+  };
+};
+export const fullDate = (iso: string, lang: Lang) => fmt(lang, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date(iso));
+export const time = (iso: string, lang: Lang) => fmt(lang, { hour: "numeric", minute: "2-digit" }).format(new Date(iso));
+export const monthYear = (iso: string, lang: Lang) => fmt(lang, { month: "long", year: "numeric" }).format(new Date(iso));
+
+/** Calendar day in Amman as YYYY-MM-DD. */
 export const dayKey = (d: Date) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 
 export function daysUntil(iso: string, now = new Date()): number {
@@ -28,28 +32,43 @@ export function daysUntil(iso: string, now = new Date()): number {
   return Math.round((b - a) / 86400000);
 }
 
-export function whenLabel(ev: SharikEvent): string {
-  if (ev.all_day) return "طوال اليوم";
-  const s = time(ev.start);
+export const isLive = (ev: SharikEvent, now = new Date()) => {
+  const s = new Date(ev.start).getTime();
+  const e = ev.end ? new Date(ev.end).getTime() : s + 2 * 3600 * 1000;
+  return ev.status !== "past" && now.getTime() >= s && now.getTime() <= e;
+};
+
+export function whenLabel(ev: SharikEvent, lang: Lang, t: T): string {
+  if (ev.all_day) return t("allDay");
+  const s = time(ev.start, lang);
   if (!ev.end) return s;
   const sameDay = dayKey(new Date(ev.start)) === dayKey(new Date(ev.end));
-  return sameDay ? `${s} – ${time(ev.end)}` : `${s} · حتى ${parts(ev.end).day} ${parts(ev.end).month}`;
+  const p = parts(ev.end, lang);
+  return sameDay ? `${s} – ${time(ev.end, lang)}` : `${s} · ${t("until")} ${p.day} ${p.month}`;
 }
 
-export function relative(iso: string, now = new Date()): string {
+export function untilLabel(days: number, t: T): string {
+  if (days <= 0) return t("today");
+  if (days === 1) return t("tomorrow");
+  if (days === 2) return t("inTwoDays");
+  return t(days <= 10 ? "inDays" : "inDaysMany", { n: days });
+}
+
+/** "Registration closes in 2 days" when the deadline is within a week. */
+export function deadlineLabel(ev: SharikEvent, t: T, now = new Date()): string | null {
+  if (!ev.registration_deadline || ev.status === "past" || ev.status === "cancelled") return null;
+  const d = daysUntil(ev.registration_deadline, now);
+  if (d < 0 || d > 7) return null;
+  if (d === 0) return t("closesToday");
+  return t("closesIn", { n: d === 1 ? `1 ${t("day1")}` : `${d} ${t("days")}` });
+}
+
+export function relative(iso: string, t: T, now = new Date()): string {
   const mins = Math.round((now.getTime() - new Date(iso).getTime()) / 60000);
-  if (mins < 2) return "الآن";
-  if (mins < 60) return `قبل ${mins} دقيقة`;
+  if (mins < 2) return t("justNow");
+  if (mins < 60) return t("minsAgo", { n: mins });
   const h = Math.round(mins / 60);
-  if (h < 24) return h === 1 ? "قبل ساعة" : h === 2 ? "قبل ساعتين" : `قبل ${h} ساعات`;
+  if (h < 24) return h === 1 ? t("hourAgo") : t("hoursAgo", { n: h });
   const d = Math.round(h / 24);
-  return d === 1 ? "قبل يوم" : `قبل ${d} أيام`;
-}
-
-export function untilLabel(days: number): string {
-  if (days === 0) return "اليوم";
-  if (days === 1) return "غداً";
-  if (days === 2) return "بعد يومين";
-  if (days <= 10) return `بعد ${days} أيام`;
-  return `بعد ${days} يوماً`;
+  return d === 1 ? t("dayAgo") : t("daysAgo", { n: d });
 }

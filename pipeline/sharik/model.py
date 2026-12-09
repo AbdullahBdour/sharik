@@ -29,6 +29,7 @@ class Event:
     organizer: str | None = None       # canonical display name
     organizer_type: str = "other"      # government | academic | private | nonprofit | community | other
     is_government: bool = False
+    university: str | None = None      # canonical key (normalize.UNIVERSITIES) when held at or by a university
     price: str = "unknown"             # free | paid | unknown
     event_type: str = "other"
     fields: list[str] = field(default_factory=list)

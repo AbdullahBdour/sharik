@@ -321,3 +321,35 @@ def test_saved_off_topic_events_are_removed(root):
     p.update_lifecycle(set())
     assert p.events["x"].status == "removed"
     assert by_title(p)["DevFest Amman 2026"].status == "upcoming"
+
+
+def test_club_keeps_its_name_and_gets_its_university(root):
+    page = """<html><head><script type="application/ld+json">
+{"@type":"Event","name":"Flutter Workshop","startDate":"2027-01-10T10:00:00+03:00",
+"location":{"@type":"Place","name":"Hashemite University","address":"Zarqa"}}</script></head><body></body></html>"""
+    write_sources(root, [{"id": "c", "name": "Club", "kind": "page", "url": "https://gdg.example/e/9", "organizer": "GDG on Campus Hashemite University",
+                          "organizer_type": "academic", "professional": True, "university": "hu", "fields": ["tech"]}])
+    p = Pipeline(root, fetcher=FakeFetcher({"https://gdg.example/e/9": (200, page)}), extractor=FakeExtractor({}), now=NOW)
+    p.run()
+    ev = next(iter(p.events.values()))
+    assert ev.organizer == "GDG on Campus Hashemite University"
+    assert ev.university == "hu" and ev.is_government is False
+
+
+def test_detect_university():
+    from sharik.normalize import detect_university as d
+
+    assert d("Princess Sumaya University for Technology") == "psut"
+    assert d("German Jordanian University (Jabal Amman Campus)") == "gju"
+    assert d("University of Petra") == "uop"
+    assert d("just in time for the summit", "Royal Cultural Center") is None
+
+
+def test_publish_lists_every_followed_organization(root, tmp_path):
+    from sharik.publish import publish
+
+    p = run(root)
+    meta = publish(p, tmp_path / "out", "https://example.org/")
+    names = {o["name"]: o for o in meta["organizations"]}
+    assert "GDG Amman" in names and names["GDG Amman"]["upcoming"] >= 1
+    assert any(o["upcoming"] == 0 for o in meta["organizations"])  # followed, nothing scheduled yet: still listed

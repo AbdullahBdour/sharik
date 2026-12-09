@@ -38,6 +38,7 @@ sources:
   - id: gdg-zaytoonah
     professional: true
     name: GDG on Campus — Al-Zaytoonah University
+    university: zuj
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -83,6 +84,7 @@ sources:
   - id: gdg-hu
     professional: true
     name: GDG on Campus — Hashemite University
+    university: hu
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-hashemite-university-zarqa-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -95,6 +97,7 @@ sources:
   - id: gdg-just
     professional: true
     name: GDG on Campus — JUST
+    university: just
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-jordan-university-of-science-and-technology-irbid-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -107,6 +110,7 @@ sources:
   - id: gdg-gju
     professional: true
     name: GDG on Campus — German Jordanian University
+    university: gju
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-german-jordanian-university-madaba-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -119,6 +123,7 @@ sources:
   - id: gdg-asu
     professional: true
     name: GDG on Campus — Applied Science University
+    university: asu
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-applied-science-private-university-amman-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -131,6 +136,7 @@ sources:
   - id: gdg-zu
     professional: true
     name: GDG on Campus — Zarqa University
+    university: zu
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-zarqa-university-zarqa-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -143,6 +149,7 @@ sources:
   - id: gdg-bau
     professional: true
     name: GDG on Campus — Al-Balqa Applied University
+    university: bau
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-al-balqa-applied-university-salt-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -155,6 +162,7 @@ sources:
   - id: gdg-psut
     professional: true
     name: GDG on Campus — PSUT
+    university: psut
     kind: html
     url: https://gdg.community.dev/gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan/
     link_pattern: 'gdg\.community\.dev/events/details/'
@@ -211,6 +219,7 @@ sources:
   # University of Jordan and JUST block automated visitors ("Request Rejected"), so they can't be added yet.
   - id: psut-news
     name: جامعة الأميرة سمية للتكنولوجيا
+    university: psut
     kind: html
     url: https://psut.edu.jo/en/news
     link_pattern: 'psut\.edu\.jo/en/news/[^/?#]+$'
@@ -222,6 +231,7 @@ sources:
 
   - id: htu-news
     name: جامعة الحسين التقنية
+    university: htu
     kind: html
     url: https://htu.edu.jo/news
     link_pattern: 'htu\.edu\.jo/news/[^/?#]+$'

@@ -1,47 +1,50 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { EventCard } from "./components/EventCard";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { EventCard, WeekStrip } from "./components/EventCard";
 import { EventSheet } from "./components/EventSheet";
-import { FieldChips, FilterBar } from "./components/FilterBar";
-import { applyFilters, groupEvents, readFilters, writeFilters } from "./lib/filter";
-import { relative } from "./lib/format";
-import { FIELD } from "./lib/labels";
-import { EMPTY_FILTERS, type Filters, type Meta, type SharikEvent } from "./lib/types";
+import { FilterPanel, panelLabel } from "./components/FilterPanel";
+import { ContactForm, SubscribeForm, SuggestForm } from "./components/Forms";
+import { MAJORS, MajorPicker } from "./components/MajorPicker";
+import { Modal } from "./components/Modal";
+import { applyFilters, countBy, groupEvents, readFilters, writeFilters } from "./lib/filter";
+import { daysUntil, relative } from "./lib/format";
+import { useI18n } from "./lib/i18n";
+import { CITY, FIELD_ICON, FIELD_SHORT, TYPE, UNI } from "./lib/labels";
+import { store } from "./lib/prefs";
+import { EMPTY_FILTERS, PANEL_KEYS, type Filters, type Meta, type SharikEvent } from "./lib/types";
 
 const BASE = import.meta.env.BASE_URL;
+type Route = { name: "home" } | { name: "event"; id: string } | { name: "alerts" | "suggest" | "contact" | "major" | "filters" | "menu" };
+
+function readRoute(): Route {
+  const h = location.hash.replace(/^#\/?/, "");
+  const ev = h.match(/^e\/(\w+)/);
+  if (ev) return { name: "event", id: ev[1] };
+  if (["alerts", "suggest", "contact", "major", "filters", "menu"].includes(h)) return { name: h as "alerts" };
+  return { name: "home" };
+}
 
 function Logo() {
+  const { lang } = useI18n();
   return (
-    <a className="logo" href={BASE} aria-label="شارك — الصفحة الرئيسية">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
-        <rect x="1" y="1" width="38" height="38" rx="10" fill="var(--ink)" />
-        <rect x="9" y="11" width="22" height="4" rx="2" fill="var(--paper)" />
-        <rect x="9" y="18" width="22" height="4" rx="2" fill="var(--paper)" opacity=".55" />
-        <rect x="9" y="25" width="14" height="4" rx="2" fill="var(--olive)" />
-        <path d="M31 22 l-6 6 h6z" fill="var(--rose)" />
-      </svg>
-      <span className="logo__word">شارك</span>
+    <a className="logo" href={BASE + (lang === "en" ? "?lang=en" : "")} aria-label="Sharik">
+      <span className="logo__mark" aria-hidden="true"><i /><i /><i /></span>
+      <span className="logo__word">{lang === "ar" ? "شارك" : "Sharik"}</span>
     </a>
   );
 }
 
-function RefreshPill({ meta }: { meta: Meta | null }) {
-  if (!meta) return null;
-  return (
-    <div className="refresh" title={`آخر تحديث: ${new Date(meta.generated_at).toLocaleString("ar-JO-u-nu-latn")}`}>
-      <span className="refresh__dot" aria-hidden="true" />
-      <span>يتحدّث تلقائياً كل {meta.refresh_hours} ساعات</span>
-      <span className="refresh__sep" aria-hidden="true">·</span>
-      <span className="muted">آخر تحديث {relative(meta.generated_at)}</span>
-    </div>
-  );
-}
-
 export default function App() {
+  const { lang, setLang, t } = useI18n();
   const [events, setEvents] = useState<SharikEvent[]>([]);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [error, setError] = useState(false);
-  const [filters, setFilters] = useState<Filters>(() => ({ ...EMPTY_FILTERS, ...readFilters(location.search) }));
-  const [openId, setOpenId] = useState<string | null>(() => location.hash.match(/^#\/e\/(\w+)/)?.[1] ?? null);
+  const [major, setMajor] = useState(() => store.get("major") ?? "");
+  const [filters, setFilters] = useState<Filters>(() => {
+    const fromUrl = readFilters(location.search);
+    return { ...EMPTY_FILTERS, field: Object.keys(fromUrl).length ? "" : store.get("major") ?? "", ...fromUrl };
+  });
+  const [route, setRoute] = useState<Route>(readRoute);
+  const pushed = useRef(false);
 
   useEffect(() => {
     fetch(`${BASE}data/events.json`, { cache: "no-cache" })
@@ -53,146 +56,244 @@ export default function App() {
       .catch(() => setError(true));
   }, []);
 
-  // Keep filters in the URL so a filtered view can be shared.
+  // First visit: ask for the major once (unless the visitor came through a filtered or event link).
   useEffect(() => {
-    history.replaceState(null, "", location.pathname + writeFilters(filters) + location.hash);
-  }, [filters]);
+    if (!store.get("welcomed") && !location.search.replace(/[?&]lang=\w+/, "") && route.name === "home") go("major");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const urlState = useRef("");
+  urlState.current = writeFilters(filters, lang);
   useEffect(() => {
-    const onHash = () => setOpenId(location.hash.match(/^#\/e\/(\w+)/)?.[1] ?? null);
-    window.addEventListener("hashchange", onHash);
-    return () => window.removeEventListener("hashchange", onHash);
+    history.replaceState(null, "", location.pathname + urlState.current + location.hash);
+  }, [filters, lang]);
+  useEffect(() => {
+    // Back/forward between entries fires hashchange (hash only) or popstate (query changed too): handle both.
+    const onNav = () => {
+      const r = readRoute();
+      if (r.name === "home") pushed.current = false;
+      setRoute(r);
+      if (location.search !== urlState.current) history.replaceState(null, "", location.pathname + urlState.current + location.hash);
+    };
+    window.addEventListener("hashchange", onNav);
+    window.addEventListener("popstate", onNav);
+    return () => {
+      window.removeEventListener("hashchange", onNav);
+      window.removeEventListener("popstate", onNav);
+    };
+  }, []);
+
+  const go = (name: string) => {
+    pushed.current = true;
+    location.hash = "/" + name;
+  };
+  const closeModal = useCallback(() => {
+    // Opened by a tap inside the site: step back, so the phone's back button and × behave the same.
+    // Opened from a shared link: just drop the hash.
+    if (pushed.current) {
+      pushed.current = false;
+      history.back();
+    } else {
+      history.replaceState(null, "", location.pathname + location.search);
+      setRoute({ name: "home" });
+    }
   }, []);
 
   const set = useCallback((patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch })), []);
-  const open = (id: string) => (location.hash = `/e/${id}`);
-  const close = () => {
-    history.pushState(null, "", location.pathname + location.search);
-    setOpenId(null);
+  const pickMajor = (f: string) => {
+    store.set("major", f || null);
+    store.set("welcomed", "1");
+    setMajor(f);
+    set({ field: f });
+    closeModal();
   };
 
-  const pool = useMemo(() => events.filter((e) => (filters.archive ? e.status === "past" : e.status !== "past")), [events, filters.archive]);
-  const facets = useMemo(() => {
-    const uniq = (xs: (string | null)[]) => [...new Set(xs.filter(Boolean) as string[])];
-    return {
-      organizers: uniq(pool.map((e) => e.organizer)).sort((a, b) => a.localeCompare(b, "ar")),
-      cities: uniq(pool.map((e) => e.city)),
-      types: uniq(pool.map((e) => e.event_type)),
-      fields: Object.keys(FIELD).filter((f) => f !== "other" && pool.some((e) => e.fields.includes(f))),
-    };
-  }, [pool]);
   const results = useMemo(() => applyFilters(events, filters), [events, filters]);
-  const groups = useMemo(() => groupEvents(results, filters.archive), [results, filters.archive]);
-  const active = (["city", "organizer", "sector", "price", "type", "when", "field", "q"] as const).filter((k) => filters[k]).length;
-  const openEvent = openId ? events.find((e) => e.id === openId) : undefined;
-  const feedBase = new URL(`${BASE}data/feeds/`, location.href).href;
+  const fieldCounts = useMemo(() => countBy(events, filters, "field", (e) => e.fields), [events, filters]);
+  const allFieldCounts = useMemo(() => countBy(events, EMPTY_FILTERS, "field", (e) => e.fields), [events]);
+  const chips = useMemo(() => {
+    const shown = MAJORS.filter((f) => (fieldCounts[f] ?? 0) > 0 || f === major || f === filters.field);
+    return major ? [major, ...shown.filter((f) => f !== major)] : shown;
+  }, [fieldCounts, major, filters.field]);
+
+  const showWeek = !filters.archive && filters.when !== "week";
+  const week = useMemo(() => (showWeek ? results.filter((e) => e.status !== "past" && daysUntil(e.start) <= 7) : []), [results, showWeek]);
+  const rest = useMemo(() => (week.length ? results.filter((e) => !week.includes(e)) : results), [results, week]);
+  const groups = useMemo(() => groupEvents(rest, filters.archive, lang, t), [rest, filters.archive, lang, t]);
+  const activePanel = PANEL_KEYS.filter((k) => filters[k]);
+  const openEvent = route.name === "event" ? events.find((e) => e.id === route.id) : undefined;
+  const panelValue = (k: (typeof PANEL_KEYS)[number]) => {
+    const v = String(filters[k]);
+    if (k === "city") return CITY[lang][v];
+    if (k === "university") return UNI[lang][v];
+    if (k === "type") return TYPE[lang][v];
+    if (k === "when") return t(v as "week");
+    if (k === "price" || k === "sector") return t(v as "free");
+    return v;
+  };
   let idx = 0;
+
+  const panel = <FilterPanel events={events} filters={filters} set={set} organizations={meta?.organizations ?? []} />;
 
   return (
     <>
       <header className="top">
-        <div className="wrap top__inner">
+        <div className="wrap top__in">
           <Logo />
-          <nav className="top__nav">
-            <a href="#how">كيف يعمل</a>
-            <a href="#subscribe">اشترك بالتقويم</a>
-          </nav>
-          <RefreshPill meta={meta} />
+          <span className="spacer" />
+          <button className="topbtn" onClick={() => setLang(lang === "ar" ? "en" : "ar")} lang={lang === "ar" ? "en" : "ar"}>{t("langName")}</button>
+          <button className="topbtn topbtn--icon" onClick={() => go("menu")} aria-label={t("menu")}>
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+          </button>
         </div>
       </header>
 
-      <main>
-        <section className="hero wrap">
-          <p className="hero__kicker">دليل الفعاليات المهنية في الأردن</p>
-          <h1 className="hero__title">كل هاكاثون ومؤتمر وورشة في الأردن، <em>بمكان واحد.</em></h1>
-          <p className="hero__lede">
-            شارك يجمع الفعاليات تلقائياً من الوزارات والجامعات ومجتمعات التقنية والشركات، ويتحقق منها قبل نشرها.
-            {meta && <> حالياً <b>{meta.counts.upcoming}</b> فعالية قادمة من <b>{meta.sources.length}</b> مصدراً.</>}
-          </p>
-          <label className="search">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" /><path d="m20 20-3.5-3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-            <input type="search" placeholder="ابحث باسم الفعالية أو الجهة أو المكان…" value={filters.q} onChange={(e) => set({ q: e.target.value })} aria-label="بحث" />
-          </label>
-          <FieldChips value={filters.field} onChange={(v) => set({ field: v })} fields={facets.fields} />
-        </section>
+      <section className="hero wrap">
+        <h1 className="hero__title">{t("tagline")}</h1>
+        {meta && (
+          <p className="hero__live"><i aria-hidden="true" />{t("updated", { h: meta.refresh_hours, ago: relative(meta.generated_at, t) })}</p>
+        )}
+        <label className="search">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" /><path d="m20 20-3.5-3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+          <input type="search" placeholder={t("search")} value={filters.q} onChange={(e) => set({ q: e.target.value })} aria-label={t("search")} />
+        </label>
+      </section>
 
-        <div className="bar">
-          <div className="wrap">
-            <FilterBar filters={filters} set={set} reset={() => setFilters({ ...EMPTY_FILTERS, archive: filters.archive })} {...facets} count={results.length} active={active} />
-          </div>
-        </div>
-
-        <section className="wrap results" aria-live="polite">
-          {error && <p className="empty">تعذّر تحميل الفعاليات. حاول تحديث الصفحة بعد قليل.</p>}
-          {!error && meta && results.length === 0 && (
-            <div className="empty">
-              <p className="empty__title">{events.length === 0 ? "لا توجد فعاليات منشورة حالياً." : "لا توجد فعاليات تطابق هذه الفلاتر."}</p>
-              <p className="muted">{events.length === 0 ? "يتحقق شارك من المصادر كل 6 ساعات — عُد لاحقاً." : "جرّب توسيع المدينة أو الموعد، أو امسح الفلاتر."}</p>
-              {active > 0 && <button className="btn" onClick={() => setFilters({ ...EMPTY_FILTERS, archive: filters.archive })}>مسح الفلاتر</button>}
-            </div>
-          )}
-          {!meta && !error && <div className="skeleton" aria-label="جارٍ التحميل">{[0, 1, 2].map((i) => <div key={i} />)}</div>}
-          {groups.map((g) => (
-            <section key={g.key} className="group">
-              <h2 className="group__title"><span>{g.label}</span><small>{g.events.length}</small></h2>
-              <ol className="list">
-                {g.events.map((ev) => <EventCard key={ev.id} ev={ev} index={idx++} onOpen={open} />)}
-              </ol>
-            </section>
-          ))}
-        </section>
-
-        <section id="how" className="how">
-          <div className="wrap how__grid">
-            <div>
-              <p className="hero__kicker">كيف يعمل شارك</p>
-              <h2 className="how__title">آلي بالكامل، ودقيق قبل أن يكون شاملاً.</h2>
-            </div>
-            <ol className="steps">
-              <li><b>يجمع</b> كل 6 ساعات من صفحات الجهات وتقاويمها الرسمية.</li>
-              <li><b>يقرأ</b> البيانات المنظّمة أولاً، ويستخدم الذكاء الاصطناعي لقراءة الإعلانات والبوسترات.</li>
-              <li><b>يتحقق</b>: لا ينشر فعالية دون تاريخ ومكان واضحين في الأردن، ويدمج المكرر من أكثر من مصدر.</li>
-              <li><b>يتابع</b>: يحدّث المواعيد المتغيّرة، ويُخفي ما ألغي أو حُذف من مصدره، ويؤرشف ما انتهى.</li>
-            </ol>
-          </div>
-          {meta && (
-            <div className="wrap sources">
-              <h3>المصادر الحالية</h3>
-              <ul>
-                {meta.sources.map((s) => (
-                  <li key={s.id}>
-                    <span className={"dot" + (s.ok === false ? " dot--bad" : "")} aria-label={s.ok === false ? "تعذّر الوصول في آخر تحديث" : "يعمل"} />
-                    <a href={s.url} target="_blank" rel="noopener">{s.name}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </section>
-
-        <section id="subscribe" className="wrap subscribe">
-          <div>
-            <h2>لا تفوّت أي فعالية</h2>
-            <p className="muted">اشترك بتقويم شارك في Google Calendar أو iPhone، وستظهر الفعاليات الجديدة عندك تلقائياً.</p>
-          </div>
-          <div className="feeds">
-            {["all", "tech", "ai", "business", "cyber", "design", "marketing"].map((f) => (
-              <button key={f} className="feed" onClick={() => navigator.clipboard.writeText(`${feedBase}${f}.ics`)} title="انسخ رابط التقويم ثم أضفه في Google Calendar ← من رابط">
-                <span>{f === "all" ? "كل الفعاليات" : FIELD[f]}</span>
-                <small>نسخ رابط التقويم</small>
+      <div className="toolbar">
+        <div className="wrap toolbar__in">
+          <button className={"fbtn" + (activePanel.length ? " fbtn--on" : "")} onClick={() => go("filters")}>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
+            {t("filters")}{activePanel.length > 0 && <b>{activePanel.length}</b>}
+          </button>
+          <div className="rail" role="group" aria-label={t("myMajor")}>
+            <button className={"chip" + (!filters.field ? " chip--on" : "")} onClick={() => set({ field: "" })}>{t("all")}</button>
+            {chips.map((f) => (
+              <button key={f} className={"chip" + (filters.field === f ? " chip--on" : "") + (f === major ? " chip--mine" : "")} onClick={() => set({ field: filters.field === f ? "" : f })}>
+                <span aria-hidden="true">{f === major ? "★" : FIELD_ICON[f]}</span>{FIELD_SHORT[lang][f]}<small>{fieldCounts[f] ?? 0}</small>
               </button>
             ))}
+            <button className="chip chip--ghost" onClick={() => go("major")}>{major ? "✎ " + t("myMajor") : "＋ " + t("pickMajor")}</button>
           </div>
-        </section>
-      </main>
+        </div>
+      </div>
+
+      <div className="wrap layout">
+        <aside className="side" aria-label={t("filters")}>{panel}</aside>
+
+        <main className="results" aria-live="polite">
+          {activePanel.length > 0 && (
+            <div className="active">
+              {activePanel.map((k) => (
+                <button key={k} className="active__pill" onClick={() => set({ [k]: "" } as Partial<Filters>)} aria-label={`${t(panelLabel(k))}: ${panelValue(k)} ×`}>
+                  {panelValue(k)} <span aria-hidden="true">×</span>
+                </button>
+              ))}
+              <button className="linkbtn" onClick={() => setFilters({ ...EMPTY_FILTERS, field: filters.field, q: filters.q })}>{t("clear")}</button>
+            </div>
+          )}
+
+          {error && <p className="empty">{t("loadError")}</p>}
+          {!meta && !error && <div className="skeleton" aria-hidden="true">{[0, 1, 2, 3].map((i) => <div key={i} />)}</div>}
+          {meta && results.length === 0 && (
+            <div className="empty">
+              <p className="empty__title">{filters.organizer && !filters.archive ? t("emptyOrg") : t("emptyTitle")}</p>
+              <p className="muted">{t("emptyHint")}</p>
+              <div className="empty__acts">
+                <button className="btn" onClick={() => setFilters({ ...EMPTY_FILTERS, archive: filters.archive })}>{t("clear")}</button>
+                <button className="btn btn--primary" onClick={() => go("alerts")}>{t("alertsCta")}</button>
+              </div>
+            </div>
+          )}
+
+          <WeekStrip events={week} onOpen={(id) => go("e/" + id)} />
+          {groups.map((g) => (
+            <section key={g.key} className="group">
+              <h2 className="group__title">{g.label}<small>{g.events.length}</small></h2>
+              <ol className="list">{g.events.map((ev) => <EventCard key={ev.id} ev={ev} index={idx++} onOpen={(id) => go("e/" + id)} />)}</ol>
+            </section>
+          ))}
+
+          {meta && (
+            <section className="cta">
+              <div>
+                <h2>{t("alertsTitle")}</h2>
+                <p>{t("alertsText")}</p>
+              </div>
+              <button className="btn btn--light" onClick={() => go("alerts")}>{t("alertsCta")}</button>
+            </section>
+          )}
+        </main>
+      </div>
+
+      <section id="how" className="how">
+        <div className="wrap">
+          <details>
+            <summary><span>{t("how")}</span><b>{t("howTitle")}</b></summary>
+            <ol className="steps">
+              <li>{t("how1")}</li>
+              <li>{t("how2")}</li>
+              <li>{t("how3")}</li>
+              <li>{t("how4")}</li>
+            </ol>
+            {meta && (
+              <div className="sources">
+                <h3>{t("sources")} <small>{meta.sources.length}</small></h3>
+                <ul>
+                  {meta.sources.map((s) => (
+                    <li key={s.id}>
+                      <span className={"dot" + (s.ok === false ? " dot--bad" : "")} title={s.ok === false ? t("sourceDown") : ""} />
+                      <a href={s.url} target="_blank" rel="noopener">{s.name}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </details>
+        </div>
+      </section>
 
       <footer className="foot">
-        <div className="wrap foot__inner">
+        <div className="wrap foot__in">
           <Logo />
-          <p className="muted">شارك يعرض الفعاليات كما نشرتها جهاتها، مع رابط للمصدر الأصلي. تأكد من التفاصيل قبل التسجيل.</p>
+          <nav className="foot__nav">
+            <a href="#/alerts">{t("alertsCta")}</a>
+            <a href="#/suggest">{t("suggest")}</a>
+            <a href="#/contact">{t("contact")}</a>
+            <a href="#how">{t("how")}</a>
+          </nav>
+          <p className="muted foot__note">{t("disclaimer")}</p>
         </div>
       </footer>
 
-      {openEvent && <EventSheet ev={openEvent} onClose={close} />}
+      {route.name === "event" && openEvent && <EventSheet ev={openEvent} onClose={closeModal} />}
+      {route.name === "filters" && (
+        <Modal onClose={closeModal} label={t("filters")} footer={
+          <div className="fp__actions">
+            <button className="btn" onClick={() => setFilters({ ...EMPTY_FILTERS, field: filters.field, q: filters.q })}>{t("clear")}</button>
+            <button className="btn btn--primary" onClick={closeModal}>{t("showN", { n: results.length })}</button>
+          </div>
+        }>
+          <h2 className="fp__title">{t("filters")}</h2>
+          {panel}
+        </Modal>
+      )}
+      {route.name === "major" && <MajorPicker current={major} counts={allFieldCounts} onPick={pickMajor} onClose={() => { store.set("welcomed", "1"); closeModal(); }} />}
+      {route.name === "alerts" && <SubscribeForm major={major} onClose={closeModal} />}
+      {route.name === "suggest" && <SuggestForm onClose={closeModal} />}
+      {route.name === "contact" && <ContactForm onClose={closeModal} />}
+      {route.name === "menu" && (
+        <Modal onClose={closeModal} label={t("menu")} variant="side">
+          <nav className="menu">
+            <Logo />
+            <a href="#/major">★ {t("myMajor")}{major && <small>{FIELD_SHORT[lang][major]}</small>}</a>
+            <a href="#/alerts">{t("alertsCta")}</a>
+            <a href="#/suggest">{t("suggest")}</a>
+            <a href="#/contact">{t("contact")}</a>
+            <a href="#how">{t("how")}</a>
+            <button onClick={() => { setLang(lang === "ar" ? "en" : "ar"); closeModal(); }}>{t("langName")}</button>
+          </nav>
+        </Modal>
+      )}
     </>
   );
 }
