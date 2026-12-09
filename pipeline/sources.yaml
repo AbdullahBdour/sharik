@@ -54,12 +54,14 @@ sources:
     name: وزارة الاقتصاد الرقمي والريادة
     kind: html
     url: https://modee.gov.jo/EN/Modules/News
-    link_pattern: 'modee\.gov\.jo/EN/NewsDetails/'
+    link_pattern: '(?i)modee\.gov\.jo/en/newsdetails/'   # the site mixes /EN/ and /En/
     organizer: Ministry of Digital Economy and Entrepreneurship
     organizer_type: government
-    max_pages: 15
+    max_pages: 10
 
+  # Eventbrite blocks automated visitors (HTTP 405), so these stay off.
   - id: eventbrite-amman-tech
+    enabled: false
     name: Eventbrite — Amman (science & tech)
     kind: html
     url: https://www.eventbrite.com/d/jordan--amman/science-and-tech--events/
@@ -68,6 +70,7 @@ sources:
     max_pages: 20
 
   - id: eventbrite-amman-business
+    enabled: false
     name: Eventbrite — Amman (business)
     kind: html
     url: https://www.eventbrite.com/d/jordan--amman/business--events/
