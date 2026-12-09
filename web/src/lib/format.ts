@@ -60,7 +60,8 @@ export function deadlineLabel(ev: SharikEvent, t: T, now = new Date()): string |
   const d = daysUntil(ev.registration_deadline, now);
   if (d < 0 || d > 7) return null;
   if (d === 0) return t("closesToday");
-  return t("closesIn", { n: d === 1 ? `1 ${t("day1")}` : `${d} ${t("days")}` });
+  if (d === 1) return t("closesTomorrow");
+  return t("closesIn", { n: d === 2 ? t("twoDays") : `${d} ${t("days")}` });
 }
 
 export function relative(iso: string, t: T, now = new Date()): string {

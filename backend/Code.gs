@@ -97,10 +97,15 @@ function subscribe_(p) {
     days: DAYS.indexOf(Number(p.days)) >= 0 ? Number(p.days) : 3,
     lang: p.lang === "en" ? "en" : "ar",
   };
+  const cache = CacheService.getScriptCache();
+  const sentKey = "c:" + email;
+  const sentCount = Number(cache.get(sentKey) || 0);
+  if (sentCount >= 3) return { ok: false, error: "rate" }; // nobody can flood an inbox with confirmation emails
+  cache.put(sentKey, String(sentCount + 1), 21600);
   let row = findBy_("email", email);
   const token = row ? row.data.token : Utilities.getUuid();
   if (!row) {
-    table_("subscribers", SUBS).appendRow([email, "", "", 3, prefs.lang, "pending", token, new Date(), "", JSON.stringify(prefs)]);
+    table_("subscribers", SUBS).appendRow([cell_(email), "", "", 3, prefs.lang, "pending", token, new Date(), "", JSON.stringify(prefs)]);
   } else {
     // Changes wait in `pending` until confirmed from the inbox, so nobody can change someone else's alerts.
     set_(row, { pending: JSON.stringify(prefs), lang: prefs.lang, status: row.data.status === "active" ? "active" : "pending" });
@@ -128,10 +133,10 @@ function message_(p) {
   if (p.action === "suggest" && !/^https?:\/\/\S+\.\S+/.test(link)) return { ok: false, error: "link" };
   if (p.action === "contact" && (text.length < 5 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))) return { ok: false, error: "fields" };
   const name = String(p.name || "").trim().slice(0, 120);
-  table_("messages", MSGS).appendRow([new Date(), p.action, name, email, link, text]);
+  table_("messages", MSGS).appendRow([new Date(), p.action, cell_(name), cell_(email), cell_(link), cell_(text)]);
   const body = [p.action === "suggest" ? "New source suggestion" : "New message", "Name: " + name, "Email: " + email, link ? "Link: " + link : "", "", text]
     .filter((x) => x !== "").join("\n");
-  const mail = { to: owner_(), subject: "[Sharik] " + (p.action === "suggest" ? "Source suggestion: " + (link || name) : "Contact: " + name), body: body, name: "Sharik website" };
+  const mail = { to: owner_(), subject: oneLine_("[Sharik] " + (p.action === "suggest" ? "Source suggestion: " + (link || name) : "Contact: " + name)), body: body, name: "Sharik website" };
   if (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) mail.replyTo = email;
   MailApp.sendEmail(mail);
   return { ok: true };
@@ -154,7 +159,7 @@ function sendReminders() {
     if (MailApp.getRemainingDailyQuota() < 1) break;
     const fields = String(s.fields || "").split(",").filter(String);
     const cities = String(s.cities || "").split(",").filter(String);
-    const due = events.filter((e) =>
+    const due = events.filter((e) => /^[a-z0-9]{6,40}$/i.test(String(e.id)) &&
       daysBetween_(today, day_(new Date(e.start))) === Number(s.days || 3) &&
       (!fields.length || e.fields.some((f) => fields.indexOf(f) >= 0)) &&
       (!cities.length || e.online || cities.indexOf(e.city) >= 0) &&
@@ -166,11 +171,11 @@ function sendReminders() {
       "<div style='border:1px solid #e4ddcf;border-radius:12px;padding:14px 16px;margin:0 0 10px'>" +
       "<div style='font-weight:700;font-size:16px;margin-bottom:4px'>" + esc_(e.title) + "</div>" +
       "<div style='color:#6f685c;font-size:14px'>" + esc_(when_(e, ar)) + " · " + esc_(e.organizer || "") + "</div>" +
-      "<a href='" + SITE + "#/e/" + e.id + "' style='color:#b4452f;font-size:14px'>" + (ar ? "التفاصيل والتسجيل ←" : "Details & registration →") + "</a></div>").join("");
+      "<a href='" + SITE + "#/e/" + encodeURIComponent(e.id) + "' style='color:#b4452f;font-size:14px'>" + (ar ? "التفاصيل والتسجيل ←" : "Details & registration →") + "</a></div>").join("");
     MailApp.sendEmail({
       to: s.email,
-      subject: (ar ? "بعد " + s.days + " " + (Number(s.days) === 1 ? "يوم" : "أيام") + ": " : "In " + s.days + " day" + (Number(s.days) === 1 ? "" : "s") + ": ") +
-        due[0].title + (due.length > 1 ? (ar ? " و" + (due.length - 1) + " غيرها" : " and " + (due.length - 1) + " more") : ""),
+      subject: oneLine_((ar ? "بعد " + s.days + " " + (Number(s.days) === 1 ? "يوم" : "أيام") + ": " : "In " + s.days + " day" + (Number(s.days) === 1 ? "" : "s") + ": ") +
+        due[0].title + (due.length > 1 ? (ar ? " و" + (due.length - 1) + " غيرها" : " and " + (due.length - 1) + " more") : "")),
       htmlBody: mail_(ar, ar ? "فعاليات تخصصك قادمة" : "Events in your field are coming up", items +
         "<p style='color:#6f685c;font-size:12px;margin-top:18px'><a href='" + unsub + "' style='color:#6f685c'>" + (ar ? "إلغاء الاشتراك" : "Unsubscribe") + "</a></p>"),
       name: "Sharik شارك",
@@ -180,6 +185,14 @@ function sendReminders() {
 }
 
 // ------------------------------------------------------------------ helpers
+
+/** A value typed by a visitor, made safe for a sheet cell: text that starts like a formula (=, +, -, @) is kept as text. */
+function cell_(v) {
+  const s = String(v == null ? "" : v);
+  return /^[=+\-@\t\r]/.test(s) ? "'" + s : s;
+}
+
+function oneLine_(s) { return String(s).replace(/[\r\n]+/g, " ").slice(0, 200); }
 
 function owner_() { return Session.getEffectiveUser().getEmail(); }
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

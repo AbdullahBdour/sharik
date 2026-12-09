@@ -43,6 +43,8 @@ const ar = {
   live: "يجري الآن",
   closesToday: "التسجيل يغلق اليوم",
   closesIn: "التسجيل يغلق خلال {n}",
+  closesTomorrow: "التسجيل يغلق غداً",
+  twoDays: "يومين",
   day1: "يوم",
   days: "أيام",
   online: "أونلاين",
@@ -170,6 +172,8 @@ const en: typeof ar = {
   live: "Happening now",
   closesToday: "Registration closes today",
   closesIn: "Registration closes in {n}",
+  closesTomorrow: "Registration closes tomorrow",
+  twoDays: "2 days",
   day1: "day",
   days: "days",
   online: "Online",
@@ -284,7 +288,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   }, []);
   const t = useCallback(
     (k: Key, vars?: Record<string, string | number>) =>
-      Object.entries(vars ?? {}).reduce((s, [v, x]) => s.replace(`{${v}}`, String(x)), DICT[lang][k] ?? k),
+      Object.entries(vars ?? {}).reduce((s, [v, x]) => s.replace(`{${v}}`, String(x)), Object.hasOwn(DICT[lang], k) ? DICT[lang][k] : String(k)),
     [lang],
   );
   const value = useMemo(() => ({ lang, setLang, t }), [lang, setLang, t]);

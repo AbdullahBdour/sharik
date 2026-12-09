@@ -60,6 +60,7 @@ export function WeekStrip({ events, onOpen }: { events: SharikEvent[]; onOpen: (
               </div>
               <h3 className="ticket__title">{ev.title}</h3>
               <p className="ticket__org">{ev.organizer}</p>
+              {deadlineLabel(ev, t) && <p className="ticket__alert">{deadlineLabel(ev, t)}</p>}
             </a>
           );
         })}

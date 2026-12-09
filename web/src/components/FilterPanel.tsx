@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { countBy } from "../lib/filter";
+import { countBy, placeOf } from "../lib/filter";
 import { useI18n, type Key } from "../lib/i18n";
 import { CITY, CITY_ORDER, ORG_TYPE, TYPE, UNI } from "../lib/labels";
 import type { Filters, Organization, SharikEvent } from "../lib/types";
@@ -46,7 +46,7 @@ export function FilterPanel({ events, filters: f, set, organizations }: Props) {
   const toggle = <K extends keyof Filters>(k: K, v: Filters[K]) => set({ [k]: f[k] === v ? "" : v } as Partial<Filters>);
 
   const counts = useMemo(() => ({
-    city: countBy(events, f, "city", (e) => [e.online ? "online" : e.city]),
+    city: countBy(events, f, "city", (e) => [placeOf(e)]),
     university: countBy(events, f, "university", (e) => [e.university]),
     organizer: countBy(events, f, "organizer", (e) => [e.organizer]),
     type: countBy(events, f, "type", (e) => [e.event_type]),

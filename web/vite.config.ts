@@ -5,4 +5,6 @@ import { defineConfig } from "vite";
 export default defineConfig({
   base: "./",
   plugins: [react()],
+  // Ship every asset as its own file: the page's security policy (index.html) allows no data: fonts or images.
+  build: { assetsInlineLimit: 0 },
 });

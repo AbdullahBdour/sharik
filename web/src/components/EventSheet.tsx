@@ -3,6 +3,7 @@ import { useI18n } from "../lib/i18n";
 import { CITY, FIELD, ORG_TYPE, TYPE, UNI } from "../lib/labels";
 import { deadlineLabel, fullDate, relative, whenLabel } from "../lib/format";
 import { downloadIcs, googleCalendarUrl } from "../lib/ics";
+import { safeUrl } from "../lib/safe";
 import type { SharikEvent } from "../lib/types";
 import { Countdown } from "./EventCard";
 import { Modal } from "./Modal";
@@ -15,16 +16,17 @@ export function EventSheet({ ev, onClose }: { ev: SharikEvent; onClose: () => vo
   const isPast = ev.status === "past";
   const deadline = deadlineLabel(ev, t);
   const place = ev.online ? CITY[lang].online : CITY[lang][ev.city ?? ""] ?? "";
+  const register = safeUrl(ev.registration_url) ?? safeUrl(ev.url);
 
   const actions = (
     <div className="actions">
-      {!isPast && ev.status !== "cancelled" && (ev.registration_url || ev.url) && (
-        <a className="btn btn--primary btn--wide" href={ev.registration_url || ev.url} target="_blank" rel="noopener">{t("register")} ↗</a>
+      {!isPast && ev.status !== "cancelled" && register && (
+        <a className="btn btn--primary btn--wide" href={register} target="_blank" rel="noopener noreferrer">{t("register")} ↗</a>
       )}
       <div className="actions__row">
-        {!isPast && <a className="btn" href={googleCalendarUrl(ev)} target="_blank" rel="noopener">{t("addGoogle")}</a>}
+        {!isPast && <a className="btn" href={googleCalendarUrl(ev)} target="_blank" rel="noopener noreferrer">{t("addGoogle")}</a>}
         {!isPast && <button className="btn" onClick={() => downloadIcs(ev)}>{t("ics")}</button>}
-        <a className="btn" href={share} target="_blank" rel="noopener">{t("whatsapp")}</a>
+        <a className="btn" href={share} target="_blank" rel="noopener noreferrer">{t("whatsapp")}</a>
         <button className="btn" onClick={() => navigator.clipboard?.writeText(link).then(() => setCopied(true))}>{copied ? t("copied") : t("copy")}</button>
       </div>
     </div>
@@ -57,7 +59,7 @@ export function EventSheet({ ev, onClose }: { ev: SharikEvent; onClose: () => vo
         {ev.description && <p className="es__desc" dir="auto">{ev.description}</p>}
 
         <footer className="es__foot">
-          <span>{t("source")}: {ev.sources.map((s, i) => <span key={s.url}>{i > 0 && "، "}<a href={s.url} target="_blank" rel="noopener">{s.name}</a></span>)}</span>
+          <span>{t("source")}: {ev.sources.map((s, i) => <span key={s.url + i}>{i > 0 && "، "}{safeUrl(s.url) ? <a href={safeUrl(s.url)!} target="_blank" rel="noopener noreferrer">{s.name}</a> : s.name}</span>)}</span>
           <span>{t("checked", { ago: relative(ev.last_checked, t) })}</span>
         </footer>
       </article>

@@ -24,6 +24,8 @@ from .normalize import (
     detect_fields,
     detect_type,
     detect_university,
+    clean_text,
+    safe_url,
     fold,
     normalize_city,
     normalize_price,
@@ -247,7 +249,7 @@ class Pipeline:
 
     def to_event(self, raw: dict, src: dict) -> tuple[Event | None, str | None]:
         """Normalize a raw item. -> (event, None) when it passes the accuracy gate, else (None, reason)."""
-        title = (raw.get("title") or "").strip()
+        title = clean_text(raw.get("title"), 200)
         if len(title) < 4:
             return None, "missing title"
         if not raw.get("start"):
@@ -287,12 +289,12 @@ class Pipeline:
         status = "cancelled" if raw.get("cancelled") else "postponed" if raw.get("postponed") else "upcoming"
         ev = Event(
             title=title,
-            description=(raw.get("description") or "")[:600],
+            description=clean_text(raw.get("description"), 600),
             start=start.isoformat(),
             end=end.isoformat() if end else None,
             all_day=bool(raw.get("all_day")),
             city=city,
-            venue=raw.get("venue") or raw.get("location"),
+            venue=clean_text(raw.get("venue") or raw.get("location"), 200) or None,
             online=online,
             organizer=org_name,
             organizer_type=org_type,
@@ -301,10 +303,10 @@ class Pipeline:
             price=normalize_price(raw.get("price"), text_blob),
             event_type=detect_type(raw.get("event_type"), title, raw.get("description")),
             fields=detect_fields(raw.get("fields") or src.get("fields"), title, raw.get("description")),
-            registration_url=raw.get("registration_url") or raw.get("url"),
+            registration_url=safe_url(raw.get("registration_url")) or safe_url(raw.get("url")),
             registration_deadline=raw.get("registration_deadline"),
-            url=raw.get("url") or raw.get("page") or src["url"],
-            image=raw.get("image"),
+            url=safe_url(raw.get("url")) or safe_url(raw.get("page")) or src["url"],
+            image=safe_url(raw.get("image")),
             sources=[{"id": src["id"], "name": src["name"], "url": raw.get("page") or src["url"]}],
             status=status,
             confidence=float(raw.get("confidence", 0.95)),

@@ -1,6 +1,13 @@
 import { daysUntil, dayKey, monthYear } from "./format";
 import type { Key, Lang } from "./i18n";
+import { CITY_ORDER, TYPE, UNI } from "./labels";
+import { safeText } from "./safe";
 import type { Filters, SharikEvent } from "./types";
+
+export const FIELDS = ["tech", "ai", "cyber", "business", "finance", "marketing", "design", "engineering", "energy", "health", "science", "law", "media", "education", "sports", "other"];
+
+/** Where an event is, for filtering and counting alike: online events count as "online" whatever city they list. */
+export const placeOf = (e: SharikEvent): string | null => (e.online || e.city === "online" ? "online" : e.city);
 
 const fold = (s: string) =>
   s.normalize("NFKC").toLowerCase().replace(/[ً-ْـ]/g, "").replace(/[إأآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه");
@@ -11,7 +18,7 @@ export function matches(e: SharikEvent, f: Filters, now = new Date(), skip?: key
   if (f.archive !== isPast) return false;
   const on = (k: keyof Filters) => k !== skip && f[k];
   if (on("field") && !e.fields.includes(f.field)) return false;
-  if (on("city") && e.city !== f.city) return false;
+  if (on("city") && placeOf(e) !== f.city) return false;
   if (on("university") && e.university !== f.university) return false;
   if (on("organizer") && e.organizer !== f.organizer) return false;
   if (on("sector") && (f.sector === "gov") !== e.is_government) return false;
@@ -63,10 +70,28 @@ export function groupEvents(events: SharikEvent[], archive: boolean, lang: Lang,
 
 const URL_KEYS = ["q", "field", "city", "university", "organizer", "sector", "price", "type", "when"] as const;
 
+/** Values each address-bar filter may take. Anything else in the URL is ignored (never shown, never looked up). */
+const ALLOWED: Partial<Record<(typeof URL_KEYS)[number], readonly string[]>> = {
+  field: FIELDS,
+  city: CITY_ORDER,
+  university: Object.keys(UNI.en),
+  type: Object.keys(TYPE.en),
+  sector: ["gov", "nongov"],
+  price: ["free", "paid"],
+  when: ["week", "month"],
+};
+
 export function readFilters(search: string): Partial<Filters> {
   const p = new URLSearchParams(search);
   const out: Record<string, unknown> = {};
-  for (const k of URL_KEYS) if (p.get(k)) out[k] = p.get(k);
+  for (const k of URL_KEYS) {
+    const v = p.get(k);
+    if (!v) continue;
+    const allowed = ALLOWED[k];
+    if (allowed) {
+      if (allowed.includes(v)) out[k] = v;
+    } else out[k] = safeText(v); // q and organizer: free text, shown only as text
+  }
   if (p.get("archive") === "1") out.archive = true;
   return out as Partial<Filters>;
 }

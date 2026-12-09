@@ -353,3 +353,27 @@ def test_publish_lists_every_followed_organization(root, tmp_path):
     names = {o["name"]: o for o in meta["organizations"]}
     assert "GDG Amman" in names and names["GDG Amman"]["upcoming"] >= 1
     assert any(o["upcoming"] == 0 for o in meta["organizations"])  # followed, nothing scheduled yet: still listed
+
+
+def test_hostile_page_data_is_neutralised(root):
+    page = """<html><head><script type="application/ld+json">
+{"@type":"Event","name":"Flutter Workshop \\u202e<img src=x onerror=alert(1)>","startDate":"2027-01-10T10:00:00+03:00",
+"url":"javascript:alert(document.cookie)","image":"data:text/html,<svg onload=alert(1)>",
+"offers":{"url":"JaVaScRiPt:alert(1)"},
+"location":{"@type":"Place","name":"Hashemite University","address":"Zarqa"}}</script></head><body></body></html>"""
+    write_sources(root, [{"id": "c", "name": "Club", "kind": "page", "url": "https://gdg.example/e/9", "organizer": "GDG on Campus Hashemite University",
+                          "organizer_type": "academic", "professional": True, "fields": ["tech"]}])
+    p = Pipeline(root, fetcher=FakeFetcher({"https://gdg.example/e/9": (200, page)}), extractor=FakeExtractor({}), now=NOW)
+    p.run()
+    ev = next(iter(p.events.values()))
+    assert "‮" not in ev.title  # direction override removed; the rest is plain text the site escapes
+    assert ev.url == "https://gdg.example/e/9" and ev.registration_url is None  # hostile links dropped, safe page kept
+    assert ev.image is None
+
+
+def test_safe_url():
+    from sharik.normalize import safe_url
+
+    assert safe_url("https://example.org/a?b=1") == "https://example.org/a?b=1"
+    for bad in ["javascript:alert(1)", " JaVaScRiPt:alert(1)", "data:text/html,x", "vbscript:x", "//evil.example", "https://exa mple.org", "http://x\u0000y", None, 5]:
+        assert safe_url(bad) is None, bad

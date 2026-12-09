@@ -62,6 +62,31 @@ def normalize_city(value: str | None) -> str | None:
     return detect_city(value)
 
 
+# ---------------- untrusted text and links ----------------
+_CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\u200b-\u200f\u202a-\u202e\u2066-\u2069]")
+
+
+def safe_url(value) -> str | None:
+    """Only absolute http(s) links are kept. javascript:, data:, vbscript:, file: and anything malformed become None."""
+    if not isinstance(value, str):
+        return None
+    v = value.strip()
+    if len(v) > 2000 or _CTRL.search(v) or any(c.isspace() for c in v):
+        return None
+    from urllib.parse import urlsplit
+
+    try:
+        parts = urlsplit(v)
+    except ValueError:
+        return None
+    return v if parts.scheme in ("http", "https") and parts.netloc else None
+
+
+def clean_text(value, limit: int) -> str:
+    """Drop control and direction-override characters (used to disguise text) and cap the length."""
+    return _CTRL.sub("", str(value or "")).strip()[:limit]
+
+
 # ---------------- universities ----------------
 # key -> spellings (English and Arabic) that identify the university in an organizer, venue or title.
 UNIVERSITIES: dict[str, list[str]] = {

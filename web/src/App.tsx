@@ -10,6 +10,7 @@ import { daysUntil, relative } from "./lib/format";
 import { useI18n } from "./lib/i18n";
 import { CITY, FIELD_ICON, FIELD_SHORT, TYPE, UNI } from "./lib/labels";
 import { store } from "./lib/prefs";
+import { safeId, safeUrl } from "./lib/safe";
 import { EMPTY_FILTERS, PANEL_KEYS, type Filters, type Meta, type SharikEvent } from "./lib/types";
 
 const BASE = import.meta.env.BASE_URL;
@@ -17,11 +18,18 @@ type Route = { name: "home" } | { name: "event"; id: string } | { name: "alerts"
 
 function readRoute(): Route {
   const h = location.hash.replace(/^#\/?/, "");
-  const ev = h.match(/^e\/(\w+)/);
-  if (ev) return { name: "event", id: ev[1] };
+  const ev = h.match(/^e\/([^/?#]+)/);
+  const id = ev && safeId(ev[1]);
+  if (id) return { name: "event", id };
   if (["alerts", "suggest", "contact", "major", "filters", "menu"].includes(h)) return { name: h as "alerts" };
   return { name: "home" };
 }
+
+/** The saved major, if it is one Sharik knows (storage can hold anything). */
+const savedMajor = () => {
+  const m = store.get("major");
+  return m && MAJORS.includes(m) ? m : "";
+};
 
 function Logo() {
   const { lang } = useI18n();
@@ -38,28 +46,25 @@ export default function App() {
   const [events, setEvents] = useState<SharikEvent[]>([]);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [error, setError] = useState(false);
-  const [major, setMajor] = useState(() => store.get("major") ?? "");
+  const [major, setMajor] = useState(savedMajor);
   const [filters, setFilters] = useState<Filters>(() => {
     const fromUrl = readFilters(location.search);
-    return { ...EMPTY_FILTERS, field: Object.keys(fromUrl).length ? "" : store.get("major") ?? "", ...fromUrl };
+    return { ...EMPTY_FILTERS, field: Object.keys(fromUrl).length ? "" : savedMajor(), ...fromUrl };
   });
   const [route, setRoute] = useState<Route>(readRoute);
+  // First visit only: ask for the major. Not tied to the address bar, so a reload or a leftover #link can't bring it back.
+  const [welcome, setWelcome] = useState(() => !savedMajor() && !store.get("welcomed") && readRoute().name === "home" && !location.search.replace(/[?&]lang=\w+/, ""));
   const pushed = useRef(false);
 
   useEffect(() => {
     fetch(`${BASE}data/events.json`, { cache: "no-cache" })
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((d) => {
-        setEvents(d.events);
+        if (!d || !Array.isArray(d.events) || typeof d.meta !== "object") throw new Error("bad data");
+        setEvents(d.events.filter((e: SharikEvent) => e && safeId(e.id) && typeof e.title === "string" && typeof e.start === "string" && Array.isArray(e.fields)));
         setMeta(d.meta);
       })
       .catch(() => setError(true));
-  }, []);
-
-  // First visit: ask for the major once (unless the visitor came through a filtered or event link).
-  useEffect(() => {
-    if (!store.get("welcomed") && !location.search.replace(/[?&]lang=\w+/, "") && route.name === "home") go("major");
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const urlState = useRef("");
@@ -105,7 +110,13 @@ export default function App() {
     store.set("welcomed", "1");
     setMajor(f);
     set({ field: f });
-    closeModal();
+    if (welcome) setWelcome(false);
+    else closeModal();
+  };
+  const dismissWelcome = () => {
+    store.set("welcomed", "1");
+    if (welcome) setWelcome(false);
+    else closeModal();
   };
 
   const results = useMemo(() => applyFilters(events, filters), [events, filters]);
@@ -242,7 +253,7 @@ export default function App() {
                   {meta.sources.map((s) => (
                     <li key={s.id}>
                       <span className={"dot" + (s.ok === false ? " dot--bad" : "")} title={s.ok === false ? t("sourceDown") : ""} />
-                      <a href={s.url} target="_blank" rel="noopener">{s.name}</a>
+                      {safeUrl(s.url) ? <a href={safeUrl(s.url)!} target="_blank" rel="noopener noreferrer">{s.name}</a> : <span>{s.name}</span>}
                     </li>
                   ))}
                 </ul>
@@ -277,7 +288,7 @@ export default function App() {
           {panel}
         </Modal>
       )}
-      {route.name === "major" && <MajorPicker current={major} counts={allFieldCounts} onPick={pickMajor} onClose={() => { store.set("welcomed", "1"); closeModal(); }} />}
+      {(welcome || route.name === "major") && <MajorPicker current={major} counts={allFieldCounts} onPick={pickMajor} onClose={dismissWelcome} />}
       {route.name === "alerts" && <SubscribeForm major={major} onClose={closeModal} />}
       {route.name === "suggest" && <SuggestForm onClose={closeModal} />}
       {route.name === "contact" && <ContactForm onClose={closeModal} />}
