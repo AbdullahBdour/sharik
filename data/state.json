@@ -13,11 +13,12 @@
    "organizer": "GDG Aqaba",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
-    "ai"
+    "ai",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/",
    "registration_deadline": null,
@@ -35,8 +36,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "6339de2455c6": {
@@ -52,11 +53,12 @@
    "organizer": "GDG Aqaba",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
-    "ai"
+    "ai",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/",
    "registration_deadline": null,
@@ -74,8 +76,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "1b2b9a7d65c6": {
@@ -91,6 +93,7 @@
    "organizer": "GDG Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -114,8 +117,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "e731cc8f3333": {
@@ -128,9 +131,10 @@
    "city": "online",
    "venue": null,
    "online": true,
-   "organizer": "جامعة الزيتونة الأردنية",
+   "organizer": "GDG on Campus Al-Zaytoonah",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zuj",
    "price": "free",
    "event_type": "competition",
    "fields": [
@@ -154,8 +158,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "93b4ac36df47": {
@@ -171,6 +175,7 @@
    "organizer": "GDG on Campus Zarqa University",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zu",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -192,8 +197,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "56750497075e": {
@@ -206,9 +211,10 @@
    "city": "amman",
    "venue": "Swefieh Village",
    "online": false,
-   "organizer": "جامعة الزيتونة الأردنية",
+   "organizer": "GDG on Campus Al-Zaytoonah",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zuj",
    "price": "unknown",
    "event_type": "meetup",
    "fields": [
@@ -231,8 +237,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "182270f8b3e3": {
@@ -248,6 +254,7 @@
    "organizer": "GDG Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "unknown",
    "event_type": "conference",
    "fields": [
@@ -271,8 +278,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "0e2f91486431": {
@@ -288,6 +295,7 @@
    "organizer": "Startup Grind Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "meetup",
    "fields": [
@@ -327,6 +335,7 @@
    "organizer": "GDG on Campus Zarqa University",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zu",
    "price": "free",
    "event_type": "workshop",
    "fields": [
@@ -348,8 +357,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "941150e83992": {
@@ -362,14 +371,15 @@
    "city": "amman",
    "venue": "Amman",
    "online": false,
-   "organizer": "الجامعة الهاشمية",
+   "organizer": "GDG on Campus Hashemite University",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "hu",
    "price": "free",
    "event_type": "meetup",
    "fields": [
-    "tech",
-    "design"
+    "design",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/",
    "registration_deadline": null,
@@ -387,8 +397,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "fab6b4c8f257": {
@@ -401,14 +411,15 @@
    "city": "amman",
    "venue": "Princess Sumaya University for Technology",
    "online": false,
-   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer": "GDG on Campus PSUT",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "psut",
    "price": "free",
    "event_type": "workshop",
    "fields": [
-    "tech",
-    "design"
+    "design",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/",
    "registration_deadline": null,
@@ -426,8 +437,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "fa2a61686b68": {
@@ -440,9 +451,10 @@
    "city": "amman",
    "venue": "German Jordanian University",
    "online": false,
-   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer": "GDG on Campus GJU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "gju",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -464,8 +476,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "420cbf84e326": {
@@ -481,6 +493,7 @@
    "organizer": "Startup Grind Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": "gju",
    "price": "free",
    "event_type": "workshop",
    "fields": [
@@ -506,8 +519,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "067d6a472c54": {
@@ -520,9 +533,10 @@
    "city": "amman",
    "venue": "Princess Sumaya University for Technology",
    "online": false,
-   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer": "GDG on Campus PSUT",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "psut",
    "price": "paid",
    "event_type": "bootcamp",
    "fields": [
@@ -544,8 +558,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "8d0c6c76e6db": {
@@ -561,6 +575,7 @@
    "organizer": "GDG Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -583,8 +598,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "50b27adb0abd": {
@@ -600,12 +615,13 @@
    "organizer": "GDG Aqaba",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
     "business",
-    "energy"
+    "energy",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba",
    "registration_deadline": null,
@@ -623,8 +639,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "7d13cd101b44": {
@@ -640,6 +656,7 @@
    "organizer": "SOFEX",
    "organizer_type": "government",
    "is_government": true,
+   "university": null,
    "price": "unknown",
    "event_type": "exhibition",
    "fields": [
@@ -661,8 +678,8 @@
    "confidence": 0.9,
    "method": "ai",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "dcfa90d915a9": {
@@ -675,9 +692,10 @@
    "city": "amman",
    "venue": "German Jordanian University - Auditorium C",
    "online": false,
-   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer": "GDG on Campus GJU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "gju",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -699,8 +717,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "86afa21f49da": {
@@ -713,15 +731,16 @@
    "city": "zarqa",
    "venue": null,
    "online": true,
-   "organizer": "الجامعة الهاشمية",
+   "organizer": "GDG on Campus Hashemite University",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "hu",
    "price": "free",
    "event_type": "workshop",
    "fields": [
-    "tech",
     "ai",
-    "science"
+    "science",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/",
    "registration_deadline": null,
@@ -739,8 +758,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "4d587bc12d02": {
@@ -753,9 +772,10 @@
    "city": "amman",
    "venue": "Princess Sumaya University for Technology",
    "online": false,
-   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer": "GDG on Campus PSUT",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "psut",
    "price": "free",
    "event_type": "bootcamp",
    "fields": [
@@ -777,8 +797,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "d4b85f65eed5": {
@@ -791,14 +811,15 @@
    "city": "salt",
    "venue": null,
    "online": true,
-   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer": "GDG on Campus BAU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "bau",
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
-    "ai"
+    "ai",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/",
    "registration_deadline": null,
@@ -816,8 +837,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "437938641ccb": {
@@ -830,9 +851,10 @@
    "city": "amman",
    "venue": "Applied Science Private University",
    "online": false,
-   "organizer": "جامعة العلوم التطبيقية الخاصة",
+   "organizer": "GDG on Campus ASU",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "asu",
    "price": "free",
    "event_type": "meetup",
    "fields": [
@@ -854,8 +876,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "7e90b09c44fc": {
@@ -871,6 +893,7 @@
    "organizer": "Startup Grind Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "competition",
    "fields": [
@@ -894,8 +917,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "1c6c7997b863": {
@@ -908,15 +931,16 @@
    "city": "salt",
    "venue": null,
    "online": true,
-   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer": "GDG on Campus BAU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "bau",
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
     "ai",
-    "engineering"
+    "engineering",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/",
    "registration_deadline": null,
@@ -934,8 +958,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "ae1bb47049f8": {
@@ -948,9 +972,10 @@
    "city": "amman",
    "venue": "Princess Sumaya University for Technology",
    "online": false,
-   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer": "GDG on Campus PSUT",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "psut",
    "price": "free",
    "event_type": "bootcamp",
    "fields": [
@@ -972,8 +997,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "57fce4b07b05": {
@@ -986,14 +1011,15 @@
    "city": "salt",
    "venue": null,
    "online": true,
-   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer": "GDG on Campus BAU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "bau",
    "price": "free",
    "event_type": "workshop",
    "fields": [
-    "tech",
-    "ai"
+    "ai",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/",
    "registration_deadline": null,
@@ -1011,8 +1037,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "22e71c26ffb5": {
@@ -1025,9 +1051,10 @@
    "city": "amman",
    "venue": "Al-Zaytoonah University of Jordan",
    "online": false,
-   "organizer": "جامعة الزيتونة الأردنية",
+   "organizer": "GDG on Campus Al-Zaytoonah",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zuj",
    "price": "free",
    "event_type": "exhibition",
    "fields": [
@@ -1050,8 +1077,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "915d924930e2": {
@@ -1067,12 +1094,13 @@
    "organizer": "GDG on Campus Zarqa University",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zu",
    "price": "free",
    "event_type": "competition",
    "fields": [
-    "tech",
     "cyber",
-    "engineering"
+    "engineering",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/",
    "registration_deadline": null,
@@ -1090,8 +1118,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "cee48a5655bf": {
@@ -1107,13 +1135,14 @@
    "organizer": "GDG on Campus Zarqa University",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zu",
    "price": "free",
    "event_type": "workshop",
    "fields": [
-    "tech",
-    "cyber",
     "business",
-    "law"
+    "cyber",
+    "law",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/",
    "registration_deadline": null,
@@ -1131,8 +1160,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "c96924244140": {
@@ -1145,9 +1174,10 @@
    "city": "amman",
    "venue": "Applied Science Private University",
    "online": false,
-   "organizer": "جامعة العلوم التطبيقية الخاصة",
+   "organizer": "GDG on Campus ASU",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "asu",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1169,8 +1199,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "bb192e2f541a": {
@@ -1183,9 +1213,10 @@
    "city": "salt",
    "venue": null,
    "online": true,
-   "organizer": "جامعة البلقاء التطبيقية",
+   "organizer": "GDG on Campus BAU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "bau",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1207,8 +1238,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "7ab99c3b4695": {
@@ -1221,9 +1252,10 @@
    "city": "zarqa",
    "venue": "The Hashemite University",
    "online": false,
-   "organizer": "الجامعة الهاشمية",
+   "organizer": "GDG on Campus Hashemite University",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "hu",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1245,8 +1277,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "4cffeb6d836c": {
@@ -1259,9 +1291,10 @@
    "city": "madaba",
    "venue": null,
    "online": true,
-   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer": "GDG on Campus GJU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "gju",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1283,8 +1316,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "a65f62778acc": {
@@ -1297,9 +1330,10 @@
    "city": "online",
    "venue": null,
    "online": true,
-   "organizer": "جامعة الزيتونة الأردنية",
+   "organizer": "GDG on Campus Al-Zaytoonah",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "zuj",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1322,8 +1356,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "d173d67d1b76": {
@@ -1339,6 +1373,7 @@
    "organizer": "GDG Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "conference",
    "fields": [
@@ -1362,8 +1397,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "62a2db23b279": {
@@ -1379,6 +1414,7 @@
    "organizer": "Startup Grind Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": "htu",
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1401,8 +1437,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "bf1f2e9a70ab": {
@@ -1418,6 +1454,7 @@
    "organizer": "Startup Grind Amman",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1441,8 +1478,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "8eeec3632162": {
@@ -1455,14 +1492,15 @@
    "city": "amman",
    "venue": "Princess Sumaya University for Technology",
    "online": false,
-   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer": "GDG on Campus PSUT",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "psut",
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
-    "ai"
+    "ai",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/",
    "registration_deadline": null,
@@ -1480,8 +1518,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "3fbca1303704": {
@@ -1494,16 +1532,17 @@
    "city": "amman",
    "venue": "German Jordanian University",
    "online": false,
-   "organizer": "الجامعة الألمانية الأردنية",
+   "organizer": "GDG on Campus GJU",
    "organizer_type": "academic",
-   "is_government": true,
+   "is_government": false,
+   "university": "gju",
    "price": "free",
    "event_type": "workshop",
    "fields": [
-    "tech",
     "ai",
+    "energy",
     "engineering",
-    "energy"
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/",
    "registration_deadline": null,
@@ -1521,8 +1560,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "befac0765538": {
@@ -1538,6 +1577,7 @@
    "organizer": "GDG Aqaba",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "conference",
    "fields": [
@@ -1559,8 +1599,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "58256048f950": {
@@ -1573,9 +1613,10 @@
    "city": "amman",
    "venue": "Princess Sumaya University for Technology",
    "online": false,
-   "organizer": "جامعة الأميرة سمية للتكنولوجيا",
+   "organizer": "GDG on Campus PSUT",
    "organizer_type": "academic",
    "is_government": false,
+   "university": "psut",
    "price": "free",
    "event_type": "meetup",
    "fields": [
@@ -1597,8 +1638,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "811428638e16": {
@@ -1614,6 +1655,7 @@
    "organizer": "GDG Aqaba",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
@@ -1635,8 +1677,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "48a4fa06fa9d": {
@@ -1652,12 +1694,13 @@
    "organizer": "Talia Communications",
    "organizer_type": "private",
    "is_government": false,
+   "university": null,
    "price": "unknown",
    "event_type": "exhibition",
    "fields": [
-    "tech",
     "ai",
-    "engineering"
+    "engineering",
+    "tech"
    ],
    "registration_url": "https://www.intaj.net/media-center/events/other/jitex2027",
    "registration_deadline": null,
@@ -1675,8 +1718,8 @@
    "confidence": 0.95,
    "method": "ai",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   },
   "3ef266db1f4d": {
@@ -1692,6 +1735,7 @@
    "organizer": null,
    "organizer_type": "other",
    "is_government": false,
+   "university": null,
    "price": "unknown",
    "event_type": "conference",
    "fields": [
@@ -1716,7 +1760,7 @@
    "first_seen": "2026-12-09T18:55:47.509140+03:00",
    "last_seen": "2026-12-09T18:55:47.509140+03:00",
    "last_checked": "2026-12-09T18:55:47.509140+03:00",
-   "misses": 2
+   "misses": 3
   },
   "b308cb7c4158": {
    "id": "b308cb7c4158",
@@ -1731,11 +1775,12 @@
    "organizer": "GDG Aqaba",
    "organizer_type": "community",
    "is_government": false,
+   "university": null,
    "price": "free",
    "event_type": "other",
    "fields": [
-    "tech",
-    "marketing"
+    "marketing",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba",
    "registration_deadline": null,
@@ -1753,15 +1798,15 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_checked": "2026-12-09T19:37:24.931445+03:00",
+   "last_seen": "2026-12-09T20:03:52.739239+03:00",
+   "last_checked": "2026-12-09T20:03:52.739239+03:00",
    "misses": 0
   }
  },
  "pages": {
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/": {
    "hash": "a2de3071e96c13c7",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "DevFest Amman 2026",
@@ -1786,7 +1831,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/": {
    "hash": "10d292060b1c8fd1",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
@@ -1811,7 +1856,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/": {
    "hash": "71f1957e7c6af926",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
@@ -1836,7 +1881,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman": {
    "hash": "946ee338e5dbaab1",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Build with AI Arabia",
@@ -1861,7 +1906,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/": {
    "hash": "f785ce2b65c3432e",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Data Analysis",
@@ -1886,7 +1931,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/": {
    "hash": "6f9b8930578eb29e",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "GDG on Campus: ZUJ 3rd Anniversary & Tech Career Fair 2026",
@@ -1911,7 +1956,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/": {
    "hash": "f74c6f6c2326491b",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "GDG Jordan Campus Ecosystem Meetup 2026: Annual Leadership Assembly",
@@ -1936,7 +1981,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/": {
    "hash": "9e6e07c87db69442",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "From Code to Career: Anti-Gravity Virtual Tech Summit & Challenge Finale",
@@ -1961,7 +2006,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/": {
    "hash": "63a0d607166a571c",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Bridging Ecosystem Enablers & SME Perspectives",
@@ -1986,7 +2031,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/": {
    "hash": "ed3e44223749578f",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Powering Original Thinkers | BECO Capital x Startup Grind Amman (hosted by HTU)",
@@ -2011,7 +2056,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/": {
    "hash": "07be11568f7d85cf",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Founders Day - Amman",
@@ -2036,7 +2081,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/": {
    "hash": "a0e47f3a7c943832",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
@@ -2061,7 +2106,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/": {
    "hash": "5cf81324006464c4",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "AN EVENING UNDER ONE SKY",
@@ -2116,27 +2161,27 @@
   },
   "https://modee.gov.jo/En/NewsDetails/Title_Winners_of_the_5th_Crown_Prince_Award_for_Best_Government_Services_App_Announced_6th_Edition_Launched": {
    "hash": "94f14472ba76d6b8",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Digital_Economy_and_Awqaf_Ministers_Discuss_Launching_Digitalization_of_23_Government_Services": {
    "hash": "94f14472ba76d6b8",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Norvia_Tech_Semiconductors_Opens_New_Branch_in_Amman": {
    "hash": "94f14472ba76d6b8",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://modee.gov.jo/En/NewsDetails/Jordan_Launches_First_AI_Computing_Platform": {
    "hash": "94f14472ba76d6b8",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/": {
    "hash": "fe34e41e81debb8f",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "GDG Aqaba - devfest 2026",
@@ -2161,7 +2206,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba": {
    "hash": "25ab3b6060ad30fc",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "From Awareness to Impact: Emotional Intelligence is the Key",
@@ -2186,7 +2231,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba": {
    "hash": "9934423d8d0860bf",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Stand Out & Connect: the Power of Personal Branding",
@@ -2211,7 +2256,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba": {
    "hash": "9c159c9c4a11dee9",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Unlock Your Potential: Practical Tools for Success",
@@ -2236,7 +2281,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/": {
    "hash": "28865bbc7b8e5e63",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Vibe Coding with Antigravity: From Idea to App",
@@ -2261,7 +2306,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/": {
    "hash": "6946ec92e5055fad",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "youtube-summarizer",
@@ -2286,7 +2331,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/": {
    "hash": "bce9b20cc405f95e",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Deewan Session: Next-Generation Content Creation with Omni",
@@ -2311,7 +2356,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/": {
    "hash": "a43ed29729f01a21",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "GDG on Campus Booth Day",
@@ -2336,7 +2381,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/": {
    "hash": "e7612018bea98ee2",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Mastering Research Papers: How to Read Them Effectively",
@@ -2361,7 +2406,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/": {
    "hash": "16e26dc292754e42",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Core Team Onboarding",
@@ -2386,7 +2431,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/": {
    "hash": "baf35c7c56d5b3af",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Build with AI 2026: Booths Day",
@@ -2411,7 +2456,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/": {
    "hash": "f896f715e39dbe69",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Backend Engineering in the AI era workshop",
@@ -2436,7 +2481,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/": {
    "hash": "90501bd602394a88",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "CS116 Study session",
@@ -2461,7 +2506,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/": {
    "hash": "917aa66a30fe8b8f",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "GDGoc Kick-off event",
@@ -2486,7 +2531,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/": {
    "hash": "3b054a674cccd664",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Orientation Day",
@@ -2511,7 +2556,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-build-with-ai/cohost-gdg-on-campus-german-jordanian-university-madaba-jordan": {
    "hash": "c65727f2ca6bf0a2",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Build with AI",
@@ -2536,7 +2581,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/": {
    "hash": "c5bddc15a70ad048",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "What’s in an IT student’s laptop?",
@@ -2561,7 +2606,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/": {
    "hash": "f716b24edeb453f6",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "GDG on Campus Info Session",
@@ -2586,7 +2631,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-uiux-study-jam-1/": {
    "hash": "ca63e5b40540243b",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "UI/UX Study-Jam",
@@ -2611,7 +2656,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/": {
    "hash": "d39cdeed19f551a7",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "LLM Workshop",
@@ -2636,7 +2681,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/": {
    "hash": "15cbda811bf17b76",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Business Systems and Cybersecurity Workshop",
@@ -2661,7 +2706,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/": {
    "hash": "9b0fd3d4dea9ae20",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Reverse Engineering Workshop",
@@ -2686,7 +2731,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/": {
    "hash": "0bfd702b56155adb",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Speak Up: Your Journey to Confident Public Speaking",
@@ -2711,7 +2756,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/": {
    "hash": "c5636a3dd229b00c",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Change Your Mind with Google",
@@ -2736,7 +2781,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/": {
    "hash": "aec50857ac7f1536",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Understanding how cloud works with google cloud",
@@ -2761,7 +2806,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/": {
    "hash": "22b4b53decdbca5e",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Hands-On Workshop: Architecting a Voice-Enabled AI Assistant (Project J.A.R.V.I.S.)",
@@ -2786,7 +2831,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/": {
    "hash": "5c88205acaf5e997",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Feature Engineering and Dataset Quality for ML",
@@ -2811,7 +2856,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/": {
    "hash": "713240a88951eece",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Connecting AI to Real-world Action",
@@ -2836,7 +2881,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/": {
    "hash": "9c834bca64f29155",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Breaking Into Tech in the AI Era with Adel Ghabboun",
@@ -2861,7 +2906,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/": {
    "hash": "7262865bf0386db8",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Internship Panel: Your Passport to Your First Internship",
@@ -2886,7 +2931,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/": {
    "hash": "d371102e26fb2ea2",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -2911,7 +2956,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/": {
    "hash": "6bc28e0c891718a5",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -2936,7 +2981,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/": {
    "hash": "fb54766af73fd41e",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -2961,7 +3006,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/": {
    "hash": "053a9ce173a051fe",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "The Art Of Sound Design",
@@ -2986,7 +3031,7 @@
   },
   "https://www.intaj.net/media-center/events/intaj/reach2027": {
    "hash": "a82a6cd32b583160",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "REACH 2027",
@@ -3023,17 +3068,17 @@
   },
   "https://www.intaj.net/media-center/events/other/leap-2027": {
    "hash": "8a3e4decfeda3c22",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/stepdubai2027": {
    "hash": "67aa401a12b55cfc",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/jitex2027": {
    "hash": "e5c891c4e9599667",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "Jordan Information Technology Exhibition (JITEX)",
@@ -3070,32 +3115,32 @@
   },
   "https://www.intaj.net/media-center/events/other/gitex-global-2026": {
    "hash": "7b0d80e3a02f99cf",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/black-hat-mea": {
    "hash": "5f7f21dce30ed8f0",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/jordan-eu-investment-conference-2026": {
    "hash": "11d91403bd293a99",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/intaj/seamless-saudi-arabia-2026": {
    "hash": "bd2a0241b7169841",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/pg-connect-2026": {
    "hash": "145a34ee3befdeba",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/sofex2026": {
    "hash": "7a01121f3fd65520",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": [
     {
      "title": "SOFEX 2026",
@@ -3131,39 +3176,54 @@
   },
   "https://psut.edu.jo/en/news/psut-cptc-12": {
    "hash": "44b860ad68fbd8fb",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   },
   "https://htu.edu.jo/news/al-hussein-technical-university-and-the-british-council-launch-strategic-collaboration-to-deliver-english-language-training-at-htu": {
    "hash": "73531862fe48df55",
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/other/mwc-doha": {
+   "hash": "4f2f7b250fd1368c",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
+   "raw": []
+  },
+  "https://www.intaj.net/media-center/events/intaj/ai2026": {
+   "hash": "0a100c1b18932a48",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
+   "raw": []
+  },
+  "https://htu.edu.jo/news/minister-of-labor-patronizes-htu-career-expo-2026-with-the-participation-of-100-companies-from-various-sectors": {
+   "hash": "881e3ff563c5f97c",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "raw": []
   }
  },
  "sources": {
   "gdg-amman": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 4
   },
   "gdg-amman-meetup": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 0
   },
   "gdg-zaytoonah": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 4
   },
   "startup-grind-amman": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 5
   },
   "modee-news": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 0
   },
   "eventbrite-amman-tech": {
@@ -3178,87 +3238,87 @@
   },
   "gdg-aqaba": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 7
   },
   "gdg-hu": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 4
   },
   "gdg-just": {
    "ok": false,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "error": "HTTP 404"
   },
   "gdg-gju": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 5
   },
   "gdg-asu": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 4
   },
   "gdg-zu": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 4
   },
   "gdg-bau": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 4
   },
   "gdg-psut": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 6
   },
   "ieee-jordan": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 0
   },
   "ieee-yp-jordan": {
-   "ok": false,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
-   "error": "HTTP 504"
+   "ok": true,
+   "checked": "2026-12-09T20:03:52.739239+03:00",
+   "found": 0
   },
   "intaj-events": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 3
   },
   "jea-news": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 0
   },
   "psut-news": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 0
   },
   "htu-news": {
    "ok": true,
-   "checked": "2026-12-09T19:37:24.931445+03:00",
+   "checked": "2026-12-09T20:03:52.739239+03:00",
    "found": 0
   }
  },
  "last_run": {
-  "at": "2026-12-09T19:37:24.931445+03:00",
+  "at": "2026-12-09T20:03:52.739239+03:00",
   "stats": {
-   "sources_ok": 17,
-   "sources_failed": 2,
+   "sources_ok": 18,
+   "sources_failed": 1,
    "pages_fetched": 66,
-   "pages_unchanged": 0,
-   "ai_calls": 19,
+   "pages_unchanged": 63,
+   "ai_calls": 3,
    "candidates": 50,
    "held": 2,
-   "new": 36,
-   "updated": 0
+   "new": 5,
+   "updated": 29
   },
   "held": [
    {
@@ -3273,8 +3333,7 @@
    }
   ],
   "failed_sources": [
-   "gdg-just",
-   "ieee-yp-jordan"
+   "gdg-just"
   ]
  }
 }
