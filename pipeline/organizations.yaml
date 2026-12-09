@@ -1,0 +1,59 @@
+# Known organizations. type: government | academic | private | nonprofit | community
+# `government: true` marks state bodies for the "حكومي" filter (ministries, agencies, public universities).
+# Unknown organizers are classified automatically (.gov.jo -> government, .edu.jo / "university" -> academic).
+
+# --- Government ---
+- {name: وزارة الاقتصاد الرقمي والريادة, type: government, aliases: [Ministry of Digital Economy and Entrepreneurship, MoDEE, Digital Economy Ministry, الاقتصاد الرقمي]}
+- {name: Jordan Source, type: government, aliases: [جوردن سورس]}
+- {name: وزارة الشباب, type: government, aliases: [Ministry of Youth]}
+- {name: وزارة التربية والتعليم, type: government, aliases: [Ministry of Education]}
+- {name: وزارة التعليم العالي والبحث العلمي, type: government, aliases: [Ministry of Higher Education, MoHESR]}
+- {name: وزارة الاستثمار, type: government, aliases: [Ministry of Investment]}
+- {name: وزارة البيئة, type: government, aliases: [Ministry of Environment]}
+- {name: سلطة منطقة العقبة الاقتصادية الخاصة, type: government, aliases: [ASEZA, Aqaba Special Economic Zone Authority]}
+- {name: المؤسسة الأردنية لتطوير المشاريع الاقتصادية, type: government, aliases: [JEDCO]}
+- {name: شركة تطوير العقبة, type: government, aliases: [Aqaba Development Corporation, ADC]}
+
+# --- Public universities (state) ---
+- {name: الجامعة الأردنية, type: academic, government: true, aliases: [University of Jordan, UJ, UJIEC]}
+- {name: الجامعة الهاشمية, type: academic, government: true, aliases: [Hashemite University, HU]}
+- {name: جامعة اليرموك, type: academic, government: true, aliases: [Yarmouk University]}
+- {name: جامعة العلوم والتكنولوجيا الأردنية, type: academic, government: true, aliases: [Jordan University of Science and Technology, JUST]}
+- {name: الجامعة الألمانية الأردنية, type: academic, government: true, aliases: [German Jordanian University, GJU]}
+- {name: جامعة البلقاء التطبيقية, type: academic, government: true, aliases: [Al-Balqa Applied University, BAU]}
+- {name: جامعة مؤتة, type: academic, government: true, aliases: [Mutah University]}
+- {name: جامعة آل البيت, type: academic, government: true, aliases: [Al al-Bayt University]}
+- {name: جامعة الحسين بن طلال, type: academic, government: true, aliases: [Al-Hussein Bin Talal University, AHU]}
+- {name: جامعة الطفيلة التقنية, type: academic, government: true, aliases: [Tafila Technical University]}
+
+# --- Private universities ---
+- {name: جامعة الأميرة سمية للتكنولوجيا, type: academic, aliases: [Princess Sumaya University for Technology, PSUT]}
+- {name: جامعة الزيتونة الأردنية, type: academic, aliases: [Al-Zaytoonah University of Jordan, Al-Zaytoonah, ZUJ, GDG on Campus Al-Zaytoonah]}
+- {name: جامعة عمان الأهلية, type: academic, aliases: [Al-Ahliyya Amman University, AAU Ahliyya, ammanu]}
+- {name: جامعة عمان العربية, type: academic, aliases: [Amman Arab University, IEEE AAU]}
+- {name: جامعة العلوم التطبيقية الخاصة, type: academic, aliases: [Applied Science Private University, ASU]}
+- {name: جامعة الشرق الأوسط, type: academic, aliases: [Middle East University, MEU]}
+- {name: جامعة فيلادلفيا, type: academic, aliases: [Philadelphia University]}
+- {name: جامعة البترا, type: academic, aliases: [University of Petra]}
+
+# --- Private sector ---
+- {name: مجمع زين للإبداع, type: private, aliases: [Zain Innovation Campus, ZINC, Zain Jordan, زين]}
+- {name: أورنج الأردن, type: private, aliases: [Orange Jordan, Orange Digital Center, Orange Digital Village]}
+- {name: أمنية, type: private, aliases: [Umniah]}
+- {name: Oasis500, type: private, aliases: [أويسس 500]}
+
+# --- Non-profit / associations / international ---
+- {name: جمعية شركات تقنية المعلومات والاتصالات, type: nonprofit, aliases: [Int@j, Intaj, Information and Communications Technology Association]}
+- {name: مؤسسة ولي العهد, type: nonprofit, aliases: [Crown Prince Foundation]}
+- {name: الجمعية العلمية الملكية, type: nonprofit, aliases: [Royal Scientific Society, RSS]}
+- {name: مؤسسة عبد الحميد شومان, type: nonprofit, aliases: [Abdul Hameed Shoman Foundation, Shoman]}
+- {name: غرفة تجارة الأردن, type: nonprofit, aliases: [Jordan Chamber of Commerce]}
+- {name: GIZ, type: nonprofit, aliases: [Deutsche Gesellschaft für Internationale Zusammenarbeit]}
+- {name: UNDP Jordan, type: nonprofit, aliases: [UNDP]}
+
+# --- Communities ---
+- {name: GDG Amman, type: community, aliases: [Google Developer Group Amman, GDG Amman Jordan]}
+- {name: IEEE Jordan Section, type: community, aliases: [IEEE Jordan]}
+- {name: Startup Grind Amman, type: community}
+- {name: TEDxAmman, type: community}
+- {name: OWASP Amman, type: community}

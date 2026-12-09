@@ -1,0 +1,76 @@
+# Sources Sharik checks every 6 hours.
+#
+# kind:
+#   ical  - an iCalendar feed (most accurate; no AI needed)
+#   html  - a listing page; every link matching `link_pattern` is opened as an event page
+#   rss   - an RSS/Atom feed; every entry is opened as an event page
+#   page  - a single page to read
+# Event pages are read in this order: schema.org JSON-LD -> event meta tags -> linked .ics -> AI (text + poster).
+# Optional defaults: organizer, organizer_type, default_city, fields.
+# A source that fails is reported on the site and skipped; it never stops the run.
+
+sources:
+  - id: gdg-amman
+    name: GDG Amman
+    kind: html
+    url: https://gdg.community.dev/gdg-amman/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG Amman
+    organizer_type: community
+    fields: [tech]
+    max_pages: 12
+
+  - id: gdg-amman-meetup
+    name: GDG Amman (Meetup)
+    kind: ical
+    url: https://www.meetup.com/gdg-amman/events/ical/
+    home: https://www.meetup.com/gdg-amman/
+    organizer: GDG Amman
+    organizer_type: community
+    default_city: amman
+    fields: [tech]
+
+  - id: gdg-zaytoonah
+    name: GDG on Campus — Al-Zaytoonah University
+    kind: html
+    url: https://gdg.community.dev/gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan/
+    link_pattern: 'gdg\.community\.dev/events/details/'
+    organizer: GDG on Campus Al-Zaytoonah
+    organizer_type: academic
+    fields: [tech]
+    max_pages: 10
+
+  - id: startup-grind-amman
+    name: Startup Grind Amman
+    kind: html
+    url: https://www.startupgrind.com/amman/
+    link_pattern: 'startupgrind\.com/events/details/'
+    organizer: Startup Grind Amman
+    organizer_type: community
+    fields: [business]
+    max_pages: 10
+
+  - id: modee-news
+    name: وزارة الاقتصاد الرقمي والريادة
+    kind: html
+    url: https://modee.gov.jo/EN/Modules/News
+    link_pattern: 'modee\.gov\.jo/EN/NewsDetails/'
+    organizer: Ministry of Digital Economy and Entrepreneurship
+    organizer_type: government
+    max_pages: 15
+
+  - id: eventbrite-amman-tech
+    name: Eventbrite — Amman (science & tech)
+    kind: html
+    url: https://www.eventbrite.com/d/jordan--amman/science-and-tech--events/
+    link_pattern: 'eventbrite\.[a-z.]+/e/'
+    default_city: amman
+    max_pages: 20
+
+  - id: eventbrite-amman-business
+    name: Eventbrite — Amman (business)
+    kind: html
+    url: https://www.eventbrite.com/d/jordan--amman/business--events/
+    link_pattern: 'eventbrite\.[a-z.]+/e/'
+    default_city: amman
+    max_pages: 20
