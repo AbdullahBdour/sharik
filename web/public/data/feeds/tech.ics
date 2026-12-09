@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sharik//Jordan events//AR
+X-WR-CALNAME:شارك — tech
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-WR-TIMEZONE:Asia/Amman
+BEGIN:VEVENT
+SUMMARY:Bridging Ecosystem Enablers &amp\; SME Perspectives
+DTSTART;TZID="UTC+03:00":20261209T103000
+DTEND;TZID="UTC+03:00":20261209T230000
+UID:bf1f2e9a70ab@sharik
+DESCRIPTION:Bridging the gap between ecosystem enablers and businesses dri
+ ving sustainable growth. 🌱\n\nhttps://AbdullahBdour.github.io/sharik/#/
+ e/bf1f2e9a70ab
+LOCATION:Amman Rotana\, amman
+URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
+ ts-bridging-ecosystem-enablers-amp-sme-perspectives/
+END:VEVENT
+END:VCALENDAR

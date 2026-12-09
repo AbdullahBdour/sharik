@@ -1,0 +1,900 @@
+{
+ "events": {
+  "1b2b9a7d65c6": {
+   "id": "1b2b9a7d65c6",
+   "title": "Build with AI Arabia",
+   "description": "Get ready to shape the future of technology with \"Build with AI Arabia,\" an exclusive collaborative event series brought...",
+   "start": "2026-08-01T00:00:00+03:00",
+   "end": "2026-10-01T23:30:00+03:00",
+   "all_day": false,
+   "city": "online",
+   "venue": null,
+   "online": true,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "ai",
+    "design"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-amman",
+     "name": "GDG Amman",
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "e731cc8f3333": {
+   "id": "e731cc8f3333",
+   "title": "From Code to Career: Anti-Gravity Virtual Tech Summit &amp; Challenge Finale",
+   "description": "From Code to Career: The Anti-Gravity FinaleYour Gateway to the Future of Backend Engineering & AI Innovation.Join u...",
+   "start": "2026-08-01T17:00:00+03:00",
+   "end": "2026-08-01T20:00:00+03:00",
+   "all_day": false,
+   "city": "online",
+   "venue": null,
+   "online": true,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "competition",
+   "fields": [
+    "tech",
+    "ai",
+    "engineering"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Google-Developer-Groups_aA35A4Y.png",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zaytoonah",
+     "name": "GDG on Campus — Al-Zaytoonah University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "56750497075e": {
+   "id": "56750497075e",
+   "title": "GDG Jordan Campus Ecosystem Meetup 2026: Annual Leadership Assembly",
+   "description": "The annual strategic assembly uniting GDG on Campus leaders, mentors, and developers across 10 Jordanian universities at SPARK Space to align technical roadmaps and celebrate regional milestones.",
+   "start": "2026-08-19T11:00:00+03:00",
+   "end": "2026-08-19T14:30:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Swefieh Village",
+   "online": false,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "unknown",
+   "event_type": "meetup",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/WhatsApp%20Image%202026-08-20%20at%203.17.37%20PM_5MZcEUX.jpeg",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zaytoonah",
+     "name": "GDG on Campus — Al-Zaytoonah University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "182270f8b3e3": {
+   "id": "182270f8b3e3",
+   "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
+   "description": "JYSP11, Jordan's premier Cloud Computing conference, offers an insightful session with Ahmad Alsharif on building intelligent apps using Gemini and Google Cloud. Ideal for developers, students, and tech enthusiasts eager to integrate generative models and learn cutting-edge deployment strategies. Gain actionable insights and stay ahead in the fast-evolving tech landscape.",
+   "start": "2026-09-05T11:00:00+03:00",
+   "end": "2026-09-05T18:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Royal Cultural Center‎",
+   "online": false,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "unknown",
+   "event_type": "conference",
+   "fields": [
+    "tech",
+    "ai",
+    "design"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-amman",
+     "name": "GDG Amman",
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "0e2f91486431": {
+   "id": "0e2f91486431",
+   "title": "AN EVENING UNDER ONE SKY",
+   "description": "Founders, investors, and entrepreneurs from Jordan and Palestine — join us for a night of networking at GJU. Hosted by Startup Grind Amman, Flow Ventures, and Turab Partners. Seats limited.",
+   "start": "2026-09-11T18:00:00+03:00",
+   "end": "2026-09-11T21:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "German Jordanian University (Jabal Amman Campus)",
+   "online": false,
+   "organizer": "Startup Grind",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "meetup",
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "registration_url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/",
+   "registration_deadline": null,
+   "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/forums/events/blob_VB7z7DG_TFK2Aab",
+   "language": null,
+   "sources": [
+    {
+     "id": "startup-grind-amman",
+     "name": "Startup Grind Amman",
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "420cbf84e326": {
+   "id": "420cbf84e326",
+   "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
+   "description": "Startup Alley, powered by Startup Grind Amman and GJU, connects Jordan’s startups with investors and students. It offers a platform for networking, investment access, and workshops on education, startup development, and investor insights. Participants can pitch ideas, connect with partners, and gain market validation.",
+   "start": "2026-10-19T10:00:00+03:00",
+   "end": "2026-10-19T18:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "German Jordanian University",
+   "online": false,
+   "organizer": "Startup Grind",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "workshop",
+   "fields": [
+    "business",
+    "ai",
+    "tech",
+    "education"
+   ],
+   "registration_url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/",
+   "registration_deadline": null,
+   "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/blob_DoyYXeH",
+   "language": null,
+   "sources": [
+    {
+     "id": "startup-grind-amman",
+     "name": "Startup Grind Amman",
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "8d0c6c76e6db": {
+   "id": "8d0c6c76e6db",
+   "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
+   "description": "Attend \"Shift Left Without Slowing Down: Security That Developers Don't Bypass\" at OWASP Amman. Discover effective security measures that integrate seamlessly into development processes. Ideal for developers and security professionals eager to enhance security without hindering workflow. Registration opens soon.",
+   "start": "2026-10-24T14:56:38+03:00",
+   "end": "2026-10-24T16:11:38+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Amman",
+   "online": false,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech",
+    "cyber"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-amman",
+     "name": "GDG Amman",
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "7e90b09c44fc": {
+   "id": "7e90b09c44fc",
+   "title": "Founders Day - Amman",
+   "description": "Join Founders Day with Sadu Capital’s Qusai AlSaif, CEO & Ahmad Takatkah, Partner, in partnership with HTU to explore whether Jordanian startups should go global or focus on MENA alliances. Engage in discussions, share experiences, and learn from fellow founders. Network and challenge the norm. Seats are limited, with selected attendees contacted directly.",
+   "start": "2026-11-04T18:30:00+03:00",
+   "end": "2026-11-04T20:30:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "AlHussein Technical University (Soft Area)",
+   "online": false,
+   "organizer": "Startup Grind",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "competition",
+   "fields": [
+    "business",
+    "ai",
+    "tech"
+   ],
+   "registration_url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/",
+   "registration_deadline": null,
+   "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/blob_WYGmYLz",
+   "language": null,
+   "sources": [
+    {
+     "id": "startup-grind-amman",
+     "name": "Startup Grind Amman",
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "22e71c26ffb5": {
+   "id": "22e71c26ffb5",
+   "title": "GDG on Campus: ZUJ 3rd Anniversary &amp; Tech Career Fair 2026",
+   "description": "Celebrate 3 years of innovation and community growth! Join the GDG on Campus ZUJ 3rd Anniversary & Tech Career Fair to connect with top industry leaders, explore career opportunities, and bridge the gap between academia and the tech world.",
+   "start": "2026-11-08T10:00:00+03:00",
+   "end": "2026-11-08T15:30:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Al-Zaytoonah University of Jordan",
+   "online": false,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "exhibition",
+   "fields": [
+    "tech",
+    "ai"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/profle-01_MNtTyp1.png",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zaytoonah",
+     "name": "GDG on Campus — Al-Zaytoonah University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "a65f62778acc": {
+   "id": "a65f62778acc",
+   "title": "Data Analysis",
+   "description": "A practical introduction to data analysis, covering essential tools and techniques for organizing, cleaning, analyzing, and visualizing data using Excel, Python, Power BI, and SQL.",
+   "start": "2026-11-25T17:00:00+03:00",
+   "end": "2026-11-25T18:45:00+03:00",
+   "all_day": false,
+   "city": "online",
+   "venue": null,
+   "online": true,
+   "organizer": "Jood Al-bustanji",
+   "organizer_type": "academic",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "tech"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/",
+   "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/WhatsApp%20Image%202026-11-21%20at%201.36.25%20PM_SBPTAwi.jpeg",
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-zaytoonah",
+     "name": "GDG on Campus — Al-Zaytoonah University",
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "d173d67d1b76": {
+   "id": "d173d67d1b76",
+   "title": "DevFest Amman 2026",
+   "description": "GDG Amman hosts DevFest 2026 in November, spotlighting AI, Cloud, Mobile, and Web innovations. This conference offers diverse activities, workshops, and networking, focusing on thriving in the Agentic Era. Ideal for developers enhancing workflows with AI, AI builders scaling apps, or enthusiasts exploring AI realities, it's a must-attend for optimizing and innovating with Google's technologies.",
+   "start": "2026-11-28T11:00:00+03:00",
+   "end": "2026-11-28T19:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "The Arc",
+   "online": false,
+   "organizer": "Google Developer Groups",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "conference",
+   "fields": [
+    "tech",
+    "ai",
+    "design"
+   ],
+   "registration_url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/",
+   "registration_deadline": null,
+   "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "gdg-amman",
+     "name": "GDG Amman",
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "62a2db23b279": {
+   "id": "62a2db23b279",
+   "title": "Powering Original Thinkers | BECO Capital x Startup Grind Amman (hosted by HTU)",
+   "description": "Join BECO Capital and Startup Grind Amman at HTU for an evening with Jordan's startup leaders. Issa Aghabi hosts a chat with Hamdi Tabbaa on Abwaab's growth. Engage with founders and investors. Ideal for anyone in Jordan's startup ecosystem. Limited spots; by approval. Sunday, 6 December 2026, 6:30-8:30 PM, Amman.",
+   "start": "2026-12-06T18:30:00+03:00",
+   "end": "2026-12-06T20:30:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": null,
+   "online": false,
+   "organizer": "Startup Grind",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "business",
+    "tech"
+   ],
+   "registration_url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/",
+   "registration_deadline": null,
+   "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "startup-grind-amman",
+     "name": "Startup Grind Amman",
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/"
+    }
+   ],
+   "status": "past",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  },
+  "bf1f2e9a70ab": {
+   "id": "bf1f2e9a70ab",
+   "title": "Bridging Ecosystem Enablers &amp; SME Perspectives",
+   "description": "Bridging the gap between ecosystem enablers and businesses driving sustainable growth. 🌱",
+   "start": "2026-12-09T10:30:00+03:00",
+   "end": "2026-12-09T23:00:00+03:00",
+   "all_day": false,
+   "city": "amman",
+   "venue": "Amman Rotana",
+   "online": false,
+   "organizer": "Startup Grind",
+   "organizer_type": "community",
+   "is_government": false,
+   "price": "free",
+   "event_type": "other",
+   "fields": [
+    "business",
+    "ai",
+    "tech"
+   ],
+   "registration_url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/",
+   "registration_deadline": null,
+   "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/",
+   "image": null,
+   "language": null,
+   "sources": [
+    {
+     "id": "startup-grind-amman",
+     "name": "Startup Grind Amman",
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/"
+    }
+   ],
+   "status": "upcoming",
+   "confidence": 0.95,
+   "method": "structured",
+   "first_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_seen": "2026-12-09T18:36:18.941301+03:00",
+   "last_checked": "2026-12-09T18:36:18.941301+03:00",
+   "misses": 0
+  }
+ },
+ "pages": {
+  "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/": {
+   "hash": "fa4018ef1e29145d",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "DevFest Amman 2026",
+     "start": "2026-11-28T11:00:00+03:00",
+     "end": "2026-11-28T19:00:00+03:00",
+     "all_day": false,
+     "location": "The Arc King Hussein Business Park Amman 11817 Amman Governorate JO",
+     "venue": "The Arc",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/",
+     "description": "GDG Amman hosts DevFest 2026 in November, spotlighting AI, Cloud, Mobile, and Web innovations. This conference offers diverse activities, workshops, and networking, focusing on thriving in the Agentic Era. Ideal for developers enhancing workflows with AI, AI builders scaling apps, or enthusiasts exploring AI realities, it's a must-attend for optimizing and innovating with Google's technologies.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/": {
+   "hash": "42479f330ca07a41",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
+     "start": "2026-10-24T14:56:38+03:00",
+     "end": "2026-10-24T16:11:38+03:00",
+     "all_day": false,
+     "location": "Amman OWASP Amman Amman 21810 Amman Governorate JO",
+     "venue": "Amman",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/",
+     "description": "Attend \"Shift Left Without Slowing Down: Security That Developers Don't Bypass\" at OWASP Amman. Discover effective security measures that integrate seamlessly into development processes. Ideal for developers and security professionals eager to enhance security without hindering workflow. Registration opens soon.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/": {
+   "hash": "bb054ff493eeaf00",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
+     "start": "2026-09-05T11:00:00+03:00",
+     "end": "2026-09-05T18:00:00+03:00",
+     "all_day": false,
+     "location": "Royal Cultural Center‎ 31 Queen Aliaa Street Amman 11941 Amman Governorate JO",
+     "venue": "Royal Cultural Center‎",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/",
+     "description": "JYSP11, Jordan's premier Cloud Computing conference, offers an insightful session with Ahmad Alsharif on building intelligent apps using Gemini and Google Cloud. Ideal for developers, students, and tech enthusiasts eager to integrate generative models and learn cutting-edge deployment strategies. Gain actionable insights and stay ahead in the fast-evolving tech landscape.",
+     "organizer_hint": "Google Developer Groups",
+     "price": null,
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman": {
+   "hash": "8ad7ddff81549feb",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Build with AI Arabia",
+     "start": "2026-08-01T00:00:00+03:00",
+     "end": "2026-10-01T23:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman",
+     "description": "Get ready to shape the future of technology with \"Build with AI Arabia,\" an exclusive collaborative event series brought...",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/": {
+   "hash": "e3512312ee4a0720",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Data Analysis",
+     "start": "2026-11-25T17:00:00+03:00",
+     "end": "2026-11-25T18:45:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/",
+     "description": "A practical introduction to data analysis, covering essential tools and techniques for organizing, cleaning, analyzing, and visualizing data using Excel, Python, Power BI, and SQL.",
+     "organizer_hint": "Jood Al-bustanji",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/WhatsApp%20Image%202026-11-21%20at%201.36.25%20PM_SBPTAwi.jpeg",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/": {
+   "hash": "7e309a1fd8be71e9",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "GDG on Campus: ZUJ 3rd Anniversary &amp; Tech Career Fair 2026",
+     "start": "2026-11-08T10:00:00+03:00",
+     "end": "2026-11-08T15:30:00+03:00",
+     "all_day": false,
+     "location": "Al-Zaytoonah University of Jordan Queen Alia Airport Road Amman +962 Amman US",
+     "venue": "Al-Zaytoonah University of Jordan",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/",
+     "description": "Celebrate 3 years of innovation and community growth! Join the GDG on Campus ZUJ 3rd Anniversary & Tech Career Fair to connect with top industry leaders, explore career opportunities, and bridge the gap between academia and the tech world.",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/profle-01_MNtTyp1.png",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/": {
+   "hash": "972346971f37aa6e",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "GDG Jordan Campus Ecosystem Meetup 2026: Annual Leadership Assembly",
+     "start": "2026-08-19T11:00:00+03:00",
+     "end": "2026-08-19T14:30:00+03:00",
+     "all_day": false,
+     "location": "Swefieh Village Bank al Etihad عمّان +962 Amman US",
+     "venue": "Swefieh Village",
+     "online": false,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/",
+     "description": "The annual strategic assembly uniting GDG on Campus leaders, mentors, and developers across 10 Jordanian universities at SPARK Space to align technical roadmaps and celebrate regional milestones.",
+     "organizer_hint": "Google Developer Groups",
+     "price": null,
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/WhatsApp%20Image%202026-08-20%20at%203.17.37%20PM_5MZcEUX.jpeg",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/"
+    }
+   ]
+  },
+  "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/": {
+   "hash": "caf83cc7d4267b02",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "From Code to Career: Anti-Gravity Virtual Tech Summit &amp; Challenge Finale",
+     "start": "2026-08-01T17:00:00+03:00",
+     "end": "2026-08-01T20:00:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": true,
+     "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/",
+     "description": "From Code to Career: The Anti-Gravity FinaleYour Gateway to the Future of Backend Engineering & AI Innovation.Join u...",
+     "organizer_hint": "Google Developer Groups",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Google-Developer-Groups_aA35A4Y.png",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/"
+    }
+   ]
+  },
+  "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/": {
+   "hash": "84f5c72975c6ef66",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Bridging Ecosystem Enablers &amp; SME Perspectives",
+     "start": "2026-12-09T10:30:00+03:00",
+     "end": "2026-12-09T23:00:00+03:00",
+     "all_day": false,
+     "location": "Amman Rotana Black Iris Street Amman 11190  US",
+     "venue": "Amman Rotana",
+     "online": false,
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/",
+     "description": "Bridging the gap between ecosystem enablers and businesses driving sustainable growth. 🌱",
+     "organizer_hint": "Startup Grind",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/"
+    }
+   ]
+  },
+  "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/": {
+   "hash": "18fc0e180103a460",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Powering Original Thinkers | BECO Capital x Startup Grind Amman (hosted by HTU)",
+     "start": "2026-12-06T18:30:00+03:00",
+     "end": "2026-12-06T20:30:00+03:00",
+     "all_day": false,
+     "location": null,
+     "venue": null,
+     "online": false,
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/",
+     "description": "Join BECO Capital and Startup Grind Amman at HTU for an evening with Jordan's startup leaders. Issa Aghabi hosts a chat with Hamdi Tabbaa on Abwaab's growth. Engage with founders and investors. Ideal for anyone in Jordan's startup ecosystem. Limited spots; by approval. Sunday, 6 December 2026, 6:30-8:30 PM, Amman.",
+     "organizer_hint": "Startup Grind",
+     "price": "free",
+     "image": null,
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/"
+    }
+   ]
+  },
+  "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/": {
+   "hash": "a17d6b931163f437",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Founders Day - Amman",
+     "start": "2026-11-04T18:30:00+03:00",
+     "end": "2026-11-04T20:30:00+03:00",
+     "all_day": false,
+     "location": "AlHussein Technical University (Soft Area) 242 شارع الملك عبدالله الثاني عمّان 11831 محافظة العاصمة JO",
+     "venue": "AlHussein Technical University (Soft Area)",
+     "online": false,
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/",
+     "description": "Join Founders Day with Sadu Capital’s Qusai AlSaif, CEO & Ahmad Takatkah, Partner, in partnership with HTU to explore whether Jordanian startups should go global or focus on MENA alliances. Engage in discussions, share experiences, and learn from fellow founders. Network and challenge the norm. Seats are limited, with selected attendees contacted directly.",
+     "organizer_hint": "Startup Grind",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/blob_WYGmYLz",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/"
+    }
+   ]
+  },
+  "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/": {
+   "hash": "0e60e60ef720ef54",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
+     "start": "2026-10-19T10:00:00+03:00",
+     "end": "2026-10-19T18:00:00+03:00",
+     "all_day": false,
+     "location": "German Jordanian University Madaba Street Madaba 11180 Amman Governorate JO",
+     "venue": "German Jordanian University",
+     "online": false,
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/",
+     "description": "Startup Alley, powered by Startup Grind Amman and GJU, connects Jordan’s startups with investors and students. It offers a platform for networking, investment access, and workshops on education, startup development, and investor insights. Participants can pitch ideas, connect with partners, and gain market validation.",
+     "organizer_hint": "Startup Grind",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/blob_DoyYXeH",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/"
+    }
+   ]
+  },
+  "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/": {
+   "hash": "8c56cb24cff9757a",
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "raw": [
+    {
+     "title": "AN EVENING UNDER ONE SKY",
+     "start": "2026-09-11T18:00:00+03:00",
+     "end": "2026-09-11T21:00:00+03:00",
+     "all_day": false,
+     "location": "German Jordanian University (Jabal Amman Campus) XW2H+QXX, Amman Amman 1111111 Amman Governorate JO",
+     "venue": "German Jordanian University (Jabal Amman Campus)",
+     "online": false,
+     "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/",
+     "description": "Founders, investors, and entrepreneurs from Jordan and Palestine — join us for a night of networking at GJU. Hosted by Startup Grind Amman, Flow Ventures, and Turab Partners. Seats limited.",
+     "organizer_hint": "Startup Grind",
+     "price": "free",
+     "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/forums/events/blob_VB7z7DG_TFK2Aab",
+     "cancelled": false,
+     "postponed": false,
+     "method": "structured",
+     "confidence": 0.95,
+     "page": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-an-evening-under-one-sky/"
+    }
+   ]
+  }
+ },
+ "sources": {
+  "gdg-amman": {
+   "ok": true,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "found": 4
+  },
+  "gdg-amman-meetup": {
+   "ok": true,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "found": 0
+  },
+  "gdg-zaytoonah": {
+   "ok": true,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "found": 4
+  },
+  "startup-grind-amman": {
+   "ok": true,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "found": 5
+  },
+  "modee-news": {
+   "ok": true,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "found": 0
+  },
+  "eventbrite-amman-tech": {
+   "ok": false,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "error": "HTTP 405"
+  },
+  "eventbrite-amman-business": {
+   "ok": false,
+   "checked": "2026-12-09T18:36:18.941301+03:00",
+   "error": "HTTP 405"
+  }
+ },
+ "last_run": {
+  "at": "2026-12-09T18:36:18.941301+03:00",
+  "stats": {
+   "sources_ok": 5,
+   "sources_failed": 2,
+   "pages_fetched": 13,
+   "pages_unchanged": 0,
+   "ai_calls": 0,
+   "candidates": 13,
+   "held": 0,
+   "new": 13,
+   "updated": 0
+  },
+  "held": [],
+  "failed_sources": [
+   "eventbrite-amman-tech",
+   "eventbrite-amman-business"
+  ]
+ }
+}
