@@ -213,3 +213,46 @@ def test_club_pages_keep_club_as_organizer_and_titles_are_unescaped(root):
     ev = next(iter(p.events.values()))
     assert ev.title == "Career Fair & Anniversary"
     assert ev.organizer == "GDG Amman" and ev.organizer_type == "community"
+
+
+def test_pages_needing_ai_are_retried_once_ai_is_available(root):
+    """With no AI, poster-only pages are not cached, so adding a free key later picks them up."""
+    write_sources(root, SOURCES)
+
+    class Off(FakeExtractor):
+        @property
+        def enabled(self):
+            return False
+
+    Pipeline(root, fetcher=FakeFetcher(pages()), extractor=Off({}), now=NOW).run()
+    p = Pipeline(root, fetcher=FakeFetcher(pages()), extractor=FakeExtractor(AI), now=NOW)
+    p.run()
+    assert "AI Hackathon" in by_title(p)
+
+
+def test_gemini_provider_parses_json(monkeypatch):
+    import httpx
+
+    from sharik.ai import Extractor, GeminiProvider
+
+    reply = {"candidates": [{"content": {"parts": [{"text": '```json\n{"is_announcement": true, "events": [{"title": "X Hackathon", "start_date": "2027-01-01"}]}\n```'}]}}]}
+
+    def handler(request):
+        assert request.url.params["key"] == "free-key"
+        return httpx.Response(200, json=reply)
+
+    monkeypatch.setattr("sharik.ai.GEMINI_MIN_INTERVAL", 0)
+    ex = Extractor(GeminiProvider("free-key", httpx.Client(transport=httpx.MockTransport(handler))))
+    out = ex.extract(url="u", title="t", text="x", image=None, today="2026-12-09")
+    assert out["is_announcement"] and out["events"][0]["title"] == "X Hackathon"
+
+
+def test_gemini_quota_stops_ai_for_the_run(monkeypatch):
+    import httpx
+
+    from sharik.ai import Extractor, GeminiProvider
+
+    monkeypatch.setattr("sharik.ai.GEMINI_MIN_INTERVAL", 0)
+    ex = Extractor(GeminiProvider("k", httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(429, text="quota")))))
+    assert ex.extract(url="u", title="t", text="x", image=None, today="2026-12-09").get("skipped")
+    assert not ex.enabled

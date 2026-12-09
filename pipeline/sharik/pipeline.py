@@ -38,7 +38,7 @@ MAX_AHEAD_DAYS = 400
 ARCHIVE_DAYS = 60          # past events stay visible in the archive this long
 FORGET_DAYS = 180          # and are dropped from state after this
 REFRESH_HOURS = 6
-PARSER_VERSION = "2"       # bump when parsing/normalizing changes, so cached pages are re-read once
+PARSER_VERSION = "3"       # bump when parsing/normalizing changes, so cached pages are re-read once
 
 
 @dataclass
@@ -144,6 +144,9 @@ class Pipeline:
             if not raw:
                 partial = page["structured"][0] if page["structured"] else None
                 raw = self._ai(url, page, src, partial)
+                if raw is None:
+                    # AI unavailable (no key, free quota used up, error): don't cache, so the page is read next run.
+                    return cache["raw"] if cache else []
             elif self.ai.enabled:
                 raw = [self._enrich(x, url, page) for x in raw]
 
@@ -153,12 +156,13 @@ class Pipeline:
     def _ai(self, url: str, page: dict, src: dict, partial: dict | None) -> list[dict]:
         if not self.ai.enabled:
             # Without AI we only trust fully structured data; a bare start time is not enough to publish.
-            return []
+            return None
         hint = None
         if partial:
             hint = f"start={partial['start']}" + (f", end={partial['end']}" if partial.get("end") else "")
         result = self.ai.extract(url=url, title=page["title"], text=page["text"], image=page["image"], today=self.now.date().isoformat(), hint=hint)
-        self.stats.ai_calls += 1
+        if result.get("skipped"):
+            return None
         if not result.get("is_announcement"):
             return []
         out = []
@@ -215,7 +219,6 @@ class Pipeline:
     def _enrich(self, raw: dict, url: str, page: dict) -> dict:
         """Structured events: ask AI only for classification (type, fields, organizer, price, Arabic summary). Dates stay."""
         result = self.ai.extract(url=url, title=raw.get("title") or page["title"], text=(raw.get("description") or "") + "\n" + page["text"], image=None, today=self.now.date().isoformat(), hint=f"start={raw['start']}")
-        self.stats.ai_calls += 1
         if result.get("events"):
             e = result["events"][0]
             raw = dict(raw)
