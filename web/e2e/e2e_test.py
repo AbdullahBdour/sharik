@@ -112,6 +112,8 @@ async def cards(page: Page) -> int:
 async def phone_suite(b, base: str) -> None:
     print("Phone (390×844)")
     ctx = await b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+    # Never reach the real email backend from tests: answer form posts locally.
+    await ctx.route("https://script.google.com/**", lambda r: r.fulfill(status=200, content_type="application/json", body='{"ok":true}'))
     page = await ctx.new_page()
     dialogs: list = []
     errors: list[str] = []

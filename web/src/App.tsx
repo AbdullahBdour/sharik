@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Mark from "./components/Mark";
 import { EventCard, WeekStrip } from "./components/EventCard";
 import { EventSheet } from "./components/EventSheet";
 import { FilterPanel, panelLabel } from "./components/FilterPanel";
@@ -35,7 +36,7 @@ function Logo() {
   const { lang } = useI18n();
   return (
     <a className="logo" href={BASE + (lang === "en" ? "?lang=en" : "")} aria-label="Sharik">
-      <span className="logo__mark" aria-hidden="true"><i /><i /><i /></span>
+      <Mark size={32} />
       <span className="logo__word">{lang === "ar" ? "شارك" : "Sharik"}</span>
     </a>
   );
