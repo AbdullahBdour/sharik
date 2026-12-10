@@ -18,4 +18,15 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
  ordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-e
  ra-workshop/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:المؤتمر الدولي الأول حول استدامة من
+ ظومة المياه والطاقة والغذاء والبيئة 2027 (I
+ CSWEFE 2027) - مركز دراسات التنمية المستدامة
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+UID:c445c8ef4bf0@sharik
+DESCRIPTION:https://sharik.pages.dev/#/e/c445c8ef4bf0
+LOCATION:irbid
+URL:https://www.yu.edu.jo/icswefe2027
+END:VEVENT
 END:VCALENDAR

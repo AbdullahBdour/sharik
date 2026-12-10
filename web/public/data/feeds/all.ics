@@ -102,4 +102,32 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-un
  iversity-of-science-technology-khartoum-sudan-presents-stand-out-amp-conne
  ct-the-power-of-personal-branding/cohost-gdg-aqaba
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:المؤتمر الدولي الحادي عشر للخدمات ا
+ لطبية الملكية والمعرض الصحي الأردني
+DTSTART;TZID="UTC+03:00":20270412T000000
+DTEND;TZID="UTC+03:00":20270415T000000
+UID:5b38b7226a16@sharik
+DESCRIPTION:يُعقد المؤتمر الدولي الحادي عشر ل
+ لخدمات الطبية الملكية والمعرض الصحي الأ
+ ردني لتقديم أحدث المستجدات في الخدمات ال
+ طبية والعلاجية، وموجه للمهتمين والعاملي
+ ن في القطاع الصحي.\n\nhttps://sharik.pages.dev/#/e/5b38b7226
+ a16
+LOCATION:مركز الملك الحسين بن طلال للمؤتمرات
+ \, dead_sea
+URL:https://jpa.org.jo/news/almwtmr-aldwly-alhady-shr-llkhdmat-altbyt-alal
+ mwtmr-aldwly-alhady-shr-llkhdmat-altbyt-almlkyt-mlkyt
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:المؤتمر الدولي الأول حول استدامة من
+ ظومة المياه والطاقة والغذاء والبيئة 2027 (I
+ CSWEFE 2027) - مركز دراسات التنمية المستدامة
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270417
+UID:c445c8ef4bf0@sharik
+DESCRIPTION:https://sharik.pages.dev/#/e/c445c8ef4bf0
+LOCATION:irbid
+URL:https://www.yu.edu.jo/icswefe2027
+END:VEVENT
 END:VCALENDAR

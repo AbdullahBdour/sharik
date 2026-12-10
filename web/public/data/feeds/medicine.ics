@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sharik//Jordan events//AR
+X-WR-CALNAME:شارك — medicine
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-WR-TIMEZONE:Asia/Amman
+BEGIN:VEVENT
+SUMMARY:المؤتمر الدولي الحادي عشر للخدمات ا
+ لطبية الملكية والمعرض الصحي الأردني
+DTSTART;TZID="UTC+03:00":20270412T000000
+DTEND;TZID="UTC+03:00":20270415T000000
+UID:5b38b7226a16@sharik
+DESCRIPTION:يُعقد المؤتمر الدولي الحادي عشر ل
+ لخدمات الطبية الملكية والمعرض الصحي الأ
+ ردني لتقديم أحدث المستجدات في الخدمات ال
+ طبية والعلاجية، وموجه للمهتمين والعاملي
+ ن في القطاع الصحي.\n\nhttps://sharik.pages.dev/#/e/5b38b7226
+ a16
+LOCATION:مركز الملك الحسين بن طلال للمؤتمرات
+ \, dead_sea
+URL:https://jpa.org.jo/news/almwtmr-aldwly-alhady-shr-llkhdmat-altbyt-alal
+ mwtmr-aldwly-alhady-shr-llkhdmat-altbyt-almlkyt-mlkyt
+END:VEVENT
+END:VCALENDAR
