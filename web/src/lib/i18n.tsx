@@ -125,11 +125,19 @@ const ar = {
   sourceDown: "تعذّر الوصول في آخر تحديث",
   langName: "English",
   justNow: "الآن",
-  minsAgo: "قبل {n} دقيقة",
+  newTag: "جديد",
+  addedAgo: "أُضيفت لشارك {ago}",
+  newCount: "{n} جديدة",
+  minsAgo: "قبل {n} دقائق",
+  minsAgoMany: "قبل {n} دقيقة",
   hourAgo: "قبل ساعة",
+  twoHoursAgo: "قبل ساعتين",
   hoursAgo: "قبل {n} ساعات",
+  hoursAgoMany: "قبل {n} ساعة",
   dayAgo: "قبل يوم",
+  twoDaysAgo: "قبل يومين",
   daysAgo: "قبل {n} أيام",
+  daysAgoMany: "قبل {n} يوماً",
 };
 
 const en: typeof ar = {
@@ -250,11 +258,19 @@ const en: typeof ar = {
   sourceDown: "Unreachable at the last update",
   langName: "العربية",
   justNow: "just now",
+  newTag: "New",
+  addedAgo: "Added to Sharik {ago}",
+  newCount: "{n} new",
   minsAgo: "{n} min ago",
+  minsAgoMany: "{n} min ago",
   hourAgo: "an hour ago",
+  twoHoursAgo: "2 hours ago",
   hoursAgo: "{n} hours ago",
+  hoursAgoMany: "{n} hours ago",
   dayAgo: "a day ago",
+  twoDaysAgo: "2 days ago",
   daysAgo: "{n} days ago",
+  daysAgoMany: "{n} days ago",
 };
 
 export type Key = keyof typeof ar;

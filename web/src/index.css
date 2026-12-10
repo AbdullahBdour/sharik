@@ -205,7 +205,8 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 @keyframes up { from { transform: translateY(40px); opacity: .4; } }
 .panel__grab { width: 40px; height: 4px; margin: 8px auto 0; border-radius: 4px; background: var(--rule); flex: none; }
 .panel__close { position: absolute; top: 10px; inset-inline-end: 12px; z-index: 2; width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--stone); font-size: 22px; line-height: 1; }
-.panel__body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 14px 18px 18px; }
+.panel__bodywrap { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.panel__body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 18px 18px; }
 .panel__foot { flex: none; padding: 12px 18px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); background: var(--paper); }
 .overlay--side { justify-content: flex-end; align-items: stretch; }
 .panel--side { width: min(320px, 86vw); max-height: none; border-radius: 0; animation: side .25s both; }
@@ -228,7 +229,7 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .seg button.on { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .12); }
 .opts { display: grid; gap: 6px; }
 .opts--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.opts--list { max-height: 268px; overflow-y: auto; overscroll-behavior: contain; padding-inline-end: 2px; }
+.opts--list { max-height: 268px; overflow-y: auto; overscroll-behavior: contain; padding-inline-end: 14px; }
 .opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 42px; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 11px; background: var(--card); text-align: start; font-size: 13.5px; }
 .opt__label { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
 .opt__label small { color: var(--faint); font-size: 11.5px; }
@@ -307,7 +308,8 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .search { max-width: 640px; }
   .fbtn { display: none; }
   .layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 36px; align-items: start; }
-  .side { display: block; position: sticky; top: calc(var(--top) + 70px); max-height: calc(100vh - var(--top) - 90px); overflow-y: auto; overscroll-behavior: contain; padding: 4px 6px 24px 2px; scrollbar-width: thin; }
+  .side { display: block; position: sticky; top: calc(var(--top) + 70px); }
+  .side__vp { max-height: calc(100vh - var(--top) - 90px); overflow-y: auto; overscroll-behavior: contain; padding: 4px 6px 24px; padding-inline-end: 16px; }
   .side .opts--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot__in { grid-template-columns: auto 1fr; align-items: center; column-gap: 32px; }
   .foot__note { grid-column: 1 / -1; }
@@ -316,3 +318,20 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Sharik's own scroll bar (components/ScrollArea): the box scrolls natively, the bar is ours. */
+.sa { position: relative; min-height: 0; }
+.sa__vp { scrollbar-width: none; }
+.sa__vp::-webkit-scrollbar { display: none; }
+.sa__track { position: absolute; top: 6px; bottom: 6px; inset-inline-end: 2px; width: 8px; border-radius: 4px; background: rgba(243, 230, 211, .05); cursor: pointer; opacity: .55; transition: opacity .2s, background .2s; touch-action: none; }
+.sa:hover .sa__track, .sa__track:active { opacity: 1; background: rgba(243, 230, 211, .08); }
+.sa__thumb { width: 4px; margin-inline: auto; border-radius: 3px; background: linear-gradient(180deg, var(--rose), #a9431f); cursor: grab; transition: width .15s; }
+.sa__track:hover .sa__thumb, .sa__thumb.on { width: 8px; }
+.sa__thumb:active { cursor: grabbing; }
+.side .sa__track { top: 8px; bottom: 28px; }
+
+/* "New" tag: events found in the latest updates */
+.pill--new { background: var(--rose-btn); color: #fff; font-weight: 600; }
+.ticket__pills { display: inline-flex; gap: 6px; align-items: center; }
+.ticket .pill--new { background: #fff; color: #a9431f; }
+.hero__new { color: var(--rose); font-weight: 600; }

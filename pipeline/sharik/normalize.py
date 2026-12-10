@@ -249,11 +249,17 @@ FIELD_WORDS = {
     "design": ["design", "ux", "ui", "figma", "architecture", "interior", "graphic", "تصميم", "عماره", "معماري", "جرافيك"],
     "engineering": ["engineering", "engineer", "robotics", "drone", "mechanical", "electrical", "civil", "hardware", "هندسه", "مهندس", "روبوت", "ميكانيك", "كهرباء", "مدني"],
     "energy": ["energy", "renewable", "solar", "environment", "sustainability", "climate", "water", "green", "circular economy", "طاقه", "بيئه", "استدامه", "مناخ", "مياه", "اقتصاد دائري"],
-    "health": ["health", "medical", "medicine", "pharma", "nursing", "dental", "clinical", "biomedical", "صحه", "طبي", "طب", "صيدله", "تمريض", "اسنان"],
+    "bit": ["business information technology", "business it", "information systems", "management information systems", "mis", "erp", "sap", "e-business", "digital transformation", "business analytics", "business intelligence", "power bi", "تكنولوجيا معلومات الاعمال", "نظم المعلومات", "نظم معلومات اداريه", "التحول الرقمي", "ذكاء الاعمال"],
+    "medicine": ["medicine", "medical", "physician", "doctor", "surgery", "surgical", "clinical", "cardiology", "oncology", "pediatric", "radiology", "dentistry", "dental", "cme", "usmle", "طب", "طبي", "طبيه", "اطباء", "جراحه", "اسنان", "سرطان", "قلب"],
+    "pharmacy": ["pharmacy", "pharmacist", "pharma", "pharmaceutical", "drug", "صيدله", "صيدلاني", "صيادله", "دواء", "ادويه"],
+    "health": ["health", "nursing", "nurse", "public health", "nutrition", "physiotherapy", "physical therapy", "laboratory", "medical lab", "midwifery", "biomedical", "صحه", "صحي", "تمريض", "ممرض", "تغذيه", "علاج طبيعي", "مختبرات", "قباله"],
     "science": ["research", "science", "scientific", "physics", "chemistry", "biology", "mathematics", "space science", "astronomy", "بحث علمي", "علوم", "علمي", "فيزياء", "كيمياء", "احياء", "رياضيات", "فضاء"],
     "law": ["law", "legal", "lawyer", "قانون", "قانوني", "محاماه", "تشريع"],
     "media": ["media", "journalism", "film making", "filmmaking", "content creation", "podcast", "اعلام", "صحافه", "صناعه المحتوى"],
     "education": ["education", "teacher", "teaching", "edtech", "تعليم", "معلم", "تربوي"],
+    "languages": ["translation", "translator", "interpreting", "linguistics", "english language", "french language", "german language", "language teaching", "tesol", "ielts", "toefl", "ترجمه", "مترجم", "لغويات", "اللغه الانجليزيه", "اللغه العربيه", "اللغه الفرنسيه", "لغات"],
+    "social": ["psychology", "sociology", "social work", "political science", "international relations", "humanities", "history", "philosophy", "anthropology", "علم النفس", "علم الاجتماع", "خدمه اجتماعيه", "علوم سياسيه", "علاقات دوليه", "علوم انسانيه", "تاريخ", "فلسفه"],
+    "agriculture": ["agriculture", "agricultural", "agritech", "agri-food", "food security", "food science", "veterinary", "farming", "زراعه", "زراعي", "زراعيه", "امن غذائي", "علوم الغذاء", "بيطري", "طب بيطري"],
     "sports": ["sports science", "sports medicine", "sport management", "sports management", "physical education", "علوم الرياضه", "الطب الرياضي", "الاداره الرياضيه", "التربيه الرياضيه"],
 }
 
@@ -267,6 +273,8 @@ def detect_fields(values: list[str] | None, *texts: str | None) -> list[str]:
         if f not in out and has_word(blob, words):
             out.append(f)
     if "ai" in out and "tech" not in out:
+        out.append("tech")
+    if "bit" in out and "tech" not in out:
         out.append("tech")
     return out or ["other"]
 

@@ -16,7 +16,7 @@
 
 const SITE = "https://sharik.pages.dev/";
 const TZ = "Asia/Amman";
-const FIELDS = ["tech", "ai", "cyber", "business", "finance", "marketing", "design", "engineering", "energy", "health", "science", "law", "media", "education", "sports"];
+const FIELDS = ["tech", "ai", "cyber", "bit", "business", "finance", "marketing", "design", "engineering", "energy", "medicine", "pharmacy", "health", "science", "law", "media", "education", "languages", "social", "agriculture", "sports"];
 const CITIES = ["amman", "zarqa", "irbid", "aqaba", "salt", "madaba", "karak", "mafraq", "jerash", "ajloun", "maan", "tafilah", "dead_sea", "online"];
 const DAYS = [1, 3, 7];
 const SUBS = ["email", "fields", "cities", "days", "lang", "status", "token", "created", "confirmed", "pending"];

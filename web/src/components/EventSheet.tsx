@@ -5,7 +5,7 @@ import { deadlineLabel, fullDate, relative, whenLabel } from "../lib/format";
 import { downloadIcs, googleCalendarUrl } from "../lib/ics";
 import { safeUrl } from "../lib/safe";
 import type { SharikEvent } from "../lib/types";
-import { Countdown } from "./EventCard";
+import { Countdown, NewTag } from "./EventCard";
 import { Modal } from "./Modal";
 
 export function EventSheet({ ev, onClose }: { ev: SharikEvent; onClose: () => void }) {
@@ -37,6 +37,7 @@ export function EventSheet({ ev, onClose }: { ev: SharikEvent; onClose: () => vo
       <article className="es">
         <div className="es__meta">
           <span className="ev__type">{TYPE[lang][ev.event_type] ?? TYPE[lang].other}</span>
+          <NewTag ev={ev} />
           <Countdown ev={ev} />
           {ev.is_government && <span className="pill pill--gov">{t("gov")}</span>}
         </div>

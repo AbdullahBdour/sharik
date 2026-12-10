@@ -79,10 +79,12 @@ Rules:
 - 'free' only if the text says so (free, مجاني, No admission charge). 'paid' only if a fee is stated.
 - organizer_type: government = ministries, public agencies and authorities; academic = universities and their clubs/student branches; private = companies; nonprofit = NGOs/foundations/international agencies; community = volunteer groups like GDG, IEEE sections, meetups.
 - fields = the majors the event is for (1 to 3, most relevant first): tech = IT/software/programming; ai = AI and data science; cyber = cybersecurity;
+  bit = business IT, management information systems, ERP, digital transformation, business analytics;
   business = entrepreneurship/startups/management; finance = finance/banking/accounting/fintech; marketing = marketing/sales/e-commerce;
   design = UI/UX, graphic, architecture; engineering = all engineering branches and robotics; energy = energy, environment, water, sustainability;
-  health = medicine, pharmacy, nursing, health sciences; science = basic sciences and research; law = law; media = journalism/media/content;
-  education = teaching and education; sports = sports science only; other = none of these (then the event is not for Sharik).
+  medicine = medicine, dentistry, clinical/CME events for doctors; pharmacy = pharmacy and pharmaceutical; health = nursing, public health, nutrition, physiotherapy, labs;
+  science = basic sciences and research; law = law; media = journalism/media/content; education = teaching and education;
+  languages = languages, translation, linguistics; social = psychology, sociology, political science, humanities; agriculture = agriculture, food, veterinary; sports = sports science only; other = none of these (then the event is not for Sharik).
 - confidence: below 0.6 if anything important is unclear."""
 
 EMPTY = {"is_announcement": False, "events": []}

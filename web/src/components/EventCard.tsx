@@ -1,6 +1,7 @@
 import { useI18n } from "../lib/i18n";
 import { CITY, FIELD_SHORT, TYPE } from "../lib/labels";
-import { daysUntil, deadlineLabel, isLive, parts, untilLabel } from "../lib/format";
+import { daysUntil, deadlineLabel, isLive, parts, relative, untilLabel } from "../lib/format";
+import { isNew } from "../lib/filter";
 import type { SharikEvent } from "../lib/types";
 
 export function Countdown({ ev }: { ev: SharikEvent }) {
@@ -9,6 +10,14 @@ export function Countdown({ ev }: { ev: SharikEvent }) {
   if (isLive(ev)) return <span className="pill pill--live"><i aria-hidden="true" />{t("live")}</span>;
   const d = daysUntil(ev.start);
   return <span className={"pill" + (d <= 1 ? " pill--soon" : "")}>{untilLabel(d, t)}</span>;
+}
+
+/** "New" tag for events found in the latest updates, with how long ago they were added. */
+export function NewTag({ ev, short = false }: { ev: SharikEvent; short?: boolean }) {
+  const { t } = useI18n();
+  if (!isNew(ev)) return null;
+  const ago = relative(ev.first_seen, t);
+  return <span className="pill pill--new" title={t("addedAgo", { ago })}>{short ? t("newTag") : `${t("newTag")} · ${ago}`}</span>;
 }
 
 export function EventCard({ ev, onOpen, index }: { ev: SharikEvent; onOpen: (id: string) => void; index: number }) {
@@ -26,6 +35,7 @@ export function EventCard({ ev, onOpen, index }: { ev: SharikEvent; onOpen: (id:
         </div>
         <div className="ev__body">
           <div className="ev__meta">
+            <NewTag ev={ev} />
             <span className="ev__type">{TYPE[lang][ev.event_type] ?? TYPE[lang].other}</span>
             {field && <span className="ev__field">{FIELD_SHORT[lang][field]}</span>}
             <Countdown ev={ev} />
@@ -56,7 +66,7 @@ export function WeekStrip({ events, onOpen }: { events: SharikEvent[]; onOpen: (
             <a key={ev.id} className={`ticket ticket--${i % 4}`} href={`#/e/${ev.id}`} onClick={(e) => { e.preventDefault(); onOpen(ev.id); }}>
               <div className="ticket__top">
                 <span className="ticket__day">{p.weekday}<b>{p.day}</b></span>
-                <Countdown ev={ev} />
+                <span className="ticket__pills"><NewTag ev={ev} short /><Countdown ev={ev} /></span>
               </div>
               <h3 className="ticket__title">{ev.title}</h3>
               <p className="ticket__org">{ev.organizer}</p>

@@ -1,3 +1,4 @@
+import { ScrollArea } from "./ScrollArea";
 import { useMemo, useState } from "react";
 import { countBy, placeOf } from "../lib/filter";
 import { useI18n, type Key } from "../lib/i18n";
@@ -87,18 +88,18 @@ export function FilterPanel({ events, filters: f, set, organizations }: Props) {
       </Section>
 
       <Section title={t("university")} active={!!f.university}>
-        <div className="opts opts--list">
+        <ScrollArea className="opts opts--list">
           {unis.map((u) => <Opt key={u} on={f.university === u} label={UNI[lang][u]} count={counts.university[u]} onClick={() => toggle("university", u)} />)}
-        </div>
+        </ScrollArea>
       </Section>
 
       <Section title={t("organizer")} active={!!f.organizer}>
         <input className="fp__find" type="search" value={orgQuery} onChange={(e) => setOrgQuery(e.target.value)} placeholder={t("findOrganizer")} aria-label={t("findOrganizer")} />
-        <div className="opts opts--list">
+        <ScrollArea className="opts opts--list">
           {orgs.map((o) => (
             <Opt key={o.name} on={f.organizer === o.name} label={o.name} count={counts.organizer[o.name]} note={ORG_TYPE[lang][o.type] ?? ORG_TYPE[lang].other} onClick={() => toggle("organizer", o.name)} />
           ))}
-        </div>
+        </ScrollArea>
       </Section>
 
       <Section title={t("price")} active={!!f.price}>

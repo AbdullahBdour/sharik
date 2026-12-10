@@ -377,3 +377,16 @@ def test_safe_url():
     assert safe_url("https://example.org/a?b=1") == "https://example.org/a?b=1"
     for bad in ["javascript:alert(1)", " JaVaScRiPt:alert(1)", "data:text/html,x", "vbscript:x", "//evil.example", "https://exa mple.org", "http://x\u0000y", None, 5]:
         assert safe_url(bad) is None, bad
+
+
+def test_faculty_fields():
+    from sharik.normalize import detect_fields
+
+    assert detect_fields(None, "Annual Jordanian Dental Conference") == ["medicine"]
+    assert detect_fields(None, "مؤتمر الصيدلة الأردني") == ["pharmacy"]
+    assert "bit" in detect_fields(None, "ERP and digital transformation workshop")
+    assert "tech" in detect_fields(None, "Management Information Systems day")
+    assert detect_fields(None, "International Nursing Conference") == ["health"]
+    assert detect_fields(None, "ورشة ترجمة فورية") == ["languages"]
+    assert detect_fields(None, "مؤتمر الأمن الغذائي والزراعة") == ["agriculture"]
+    assert detect_fields(None, "Psychology symposium") == ["social"]

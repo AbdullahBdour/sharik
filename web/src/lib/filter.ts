@@ -4,7 +4,18 @@ import { CITY_ORDER, TYPE, UNI } from "./labels";
 import { safeText } from "./safe";
 import type { Filters, SharikEvent } from "./types";
 
-export const FIELDS = ["tech", "ai", "cyber", "business", "finance", "marketing", "design", "engineering", "energy", "health", "science", "law", "media", "education", "sports", "other"];
+export const FIELDS = ["tech", "ai", "cyber", "bit", "business", "finance", "marketing", "design", "engineering", "energy", "medicine", "pharmacy", "health", "science", "law", "media", "education", "languages", "social", "agriculture", "sports", "other"];
+
+/** An event's fields as students look for them: an event that is both IT and business also counts for BIT. */
+export function fieldsOf(e: SharikEvent): string[] {
+  const f = e.fields;
+  return f.includes("tech") && f.includes("business") && !f.includes("bit") ? [...f, "bit"] : f;
+}
+
+/** Hours an event keeps its "new" tag after Sharik first finds it. */
+export const NEW_HOURS = 24;
+export const isNew = (e: SharikEvent, now = new Date()) =>
+  e.status !== "past" && !!e.first_seen && now.getTime() - new Date(e.first_seen).getTime() < NEW_HOURS * 3600_000;
 
 /** Where an event is, for filtering and counting alike: online events count as "online" whatever city they list. */
 export const placeOf = (e: SharikEvent): string | null => (e.online || e.city === "online" ? "online" : e.city);
@@ -17,7 +28,7 @@ export function matches(e: SharikEvent, f: Filters, now = new Date(), skip?: key
   const isPast = e.status === "past";
   if (f.archive !== isPast) return false;
   const on = (k: keyof Filters) => k !== skip && f[k];
-  if (on("field") && !e.fields.includes(f.field)) return false;
+  if (on("field") && !fieldsOf(e).includes(f.field)) return false;
   if (on("city") && placeOf(e) !== f.city) return false;
   if (on("university") && e.university !== f.university) return false;
   if (on("organizer") && e.organizer !== f.organizer) return false;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyFilters, countBy, placeOf, readFilters, writeFilters } from "./filter";
+import { applyFilters, countBy, fieldsOf, isNew, placeOf, readFilters, writeFilters } from "./filter";
 import { daysUntil, deadlineLabel, untilLabel } from "./format";
 import { safeId, safeText, safeUrl } from "./safe";
 import { EMPTY_FILTERS, type Filters, type SharikEvent } from "./types";
@@ -98,5 +98,19 @@ describe("dates", () => {
     expect(deadlineLabel(ev({ registration_deadline: "2026-12-09T23:59:00+03:00" }), t as never, NOW)).toBe("closesToday");
     expect(deadlineLabel(ev({ registration_deadline: "2027-01-30T23:59:00+03:00" }), t as never, NOW)).toBeNull();
     expect(deadlineLabel(ev({ registration_deadline: "2026-12-01T23:59:00+03:00" }), t as never, NOW)).toBeNull();
+  });
+});
+
+describe("new tag and BIT", () => {
+  const now = new Date("2026-12-10T12:00:00Z");
+  it("marks events first found in the last 24 hours, never ended ones", () => {
+    expect(isNew(ev({ first_seen: "2026-12-10T09:00:00Z" }), now)).toBe(true);
+    expect(isNew(ev({ first_seen: "2026-12-08T09:00:00Z" }), now)).toBe(false);
+    expect(isNew(ev({ first_seen: "2026-12-10T09:00:00Z", status: "past" }), now)).toBe(false);
+    expect(isNew(ev({ first_seen: "" }), now)).toBe(false);
+  });
+  it("counts IT + business events under BIT", () => {
+    expect(fieldsOf(ev({ fields: ["tech", "business"] }))).toContain("bit");
+    expect(fieldsOf(ev({ fields: ["tech"] }))).not.toContain("bit");
   });
 });

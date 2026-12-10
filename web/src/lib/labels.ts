@@ -5,28 +5,33 @@ const pick = (ar: Map, en: Map) => ({ ar, en }) as Record<Lang, Map>;
 
 export const FIELD = pick(
   {
-    tech: "تقنية المعلومات", ai: "ذكاء اصطناعي وبيانات", cyber: "أمن سيبراني", business: "ريادة وإدارة أعمال", finance: "مالية ومحاسبة",
-    marketing: "تسويق", design: "تصميم وعمارة", engineering: "هندسة", energy: "طاقة وبيئة", health: "طب وعلوم صحية",
-    science: "علوم وبحث علمي", law: "قانون", media: "إعلام", education: "تعليم", sports: "علوم الرياضة", other: "متنوع",
+    tech: "تقنية المعلومات", ai: "ذكاء اصطناعي وبيانات", cyber: "أمن سيبراني", bit: "تكنولوجيا معلومات الأعمال (BIT)", business: "ريادة وإدارة أعمال", finance: "مالية ومحاسبة",
+    marketing: "تسويق", design: "تصميم وعمارة", engineering: "هندسة", energy: "طاقة وبيئة", medicine: "طب وطب أسنان", pharmacy: "صيدلة",
+    health: "تمريض وعلوم صحية", science: "علوم وبحث علمي", law: "قانون", media: "إعلام", education: "تعليم", languages: "لغات وترجمة",
+    social: "علوم إنسانية واجتماعية", agriculture: "زراعة وغذاء", sports: "علوم الرياضة", other: "متنوع",
   },
   {
-    tech: "IT & Software", ai: "AI & Data", cyber: "Cybersecurity", business: "Business & Startups", finance: "Finance & Accounting",
-    marketing: "Marketing", design: "Design & Architecture", engineering: "Engineering", energy: "Energy & Environment", health: "Health & Medicine",
-    science: "Science & Research", law: "Law", media: "Media", education: "Education", sports: "Sports Science", other: "Other",
+    tech: "IT & Software", ai: "AI & Data", cyber: "Cybersecurity", bit: "Business IT (BIT / MIS)", business: "Business & Startups", finance: "Finance & Accounting",
+    marketing: "Marketing", design: "Design & Architecture", engineering: "Engineering", energy: "Energy & Environment", medicine: "Medicine & Dentistry", pharmacy: "Pharmacy",
+    health: "Nursing & Health Sciences", science: "Science & Research", law: "Law", media: "Media", education: "Education", languages: "Languages & Translation",
+    social: "Humanities & Social Sciences", agriculture: "Agriculture & Food", sports: "Sports Science", other: "Other",
   },
 );
 
 /** Short labels for chips. */
 export const FIELD_SHORT = pick(
-  { tech: "تقنية", ai: "ذكاء اصطناعي", cyber: "سيبراني", business: "ريادة", finance: "مالية", marketing: "تسويق", design: "تصميم", engineering: "هندسة",
-    energy: "طاقة وبيئة", health: "طب وصحة", science: "علوم", law: "قانون", media: "إعلام", education: "تعليم", sports: "علوم رياضة", other: "متنوع" },
-  { tech: "IT", ai: "AI & Data", cyber: "Cyber", business: "Business", finance: "Finance", marketing: "Marketing", design: "Design", engineering: "Engineering",
-    energy: "Energy", health: "Health", science: "Science", law: "Law", media: "Media", education: "Education", sports: "Sports sci.", other: "Other" },
+  { tech: "تقنية", ai: "ذكاء اصطناعي", cyber: "سيبراني", bit: "BIT", business: "ريادة", finance: "مالية", marketing: "تسويق", design: "تصميم", engineering: "هندسة",
+    energy: "طاقة وبيئة", medicine: "طب", pharmacy: "صيدلة", health: "علوم صحية", science: "علوم", law: "قانون", media: "إعلام", education: "تعليم",
+    languages: "لغات", social: "إنسانيات", agriculture: "زراعة", sports: "علوم رياضة", other: "متنوع" },
+  { tech: "IT", ai: "AI & Data", cyber: "Cyber", bit: "BIT", business: "Business", finance: "Finance", marketing: "Marketing", design: "Design", engineering: "Engineering",
+    energy: "Energy", medicine: "Medicine", pharmacy: "Pharmacy", health: "Health sci.", science: "Science", law: "Law", media: "Media", education: "Education",
+    languages: "Languages", social: "Humanities", agriculture: "Agriculture", sports: "Sports sci.", other: "Other" },
 );
 
 export const FIELD_ICON: Map = {
-  tech: "⌨", ai: "◎", cyber: "⛨", business: "↗", finance: "%", marketing: "✦", design: "◐", engineering: "⚙",
-  energy: "☀", health: "✚", science: "⚗", law: "§", media: "▶", education: "✎", sports: "◷", other: "•",
+  tech: "⌨", ai: "◎", cyber: "⛨", bit: "⇄", business: "↗", finance: "%", marketing: "✦", design: "◐", engineering: "⚙",
+  energy: "☀", medicine: "✚", pharmacy: "℞", health: "♡", science: "⚗", law: "§", media: "▶", education: "✎",
+  languages: "❝", social: "◍", agriculture: "❀", sports: "◷", other: "•",
 };
 
 export const TYPE = pick(

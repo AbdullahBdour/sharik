@@ -2,7 +2,7 @@ import { useI18n } from "../lib/i18n";
 import { FIELD, FIELD_ICON } from "../lib/labels";
 import { Modal } from "./Modal";
 
-export const MAJORS = ["tech", "ai", "cyber", "engineering", "business", "finance", "marketing", "design", "health", "science", "energy", "law", "media", "education", "sports"];
+export const MAJORS = ["tech", "ai", "cyber", "bit", "engineering", "business", "finance", "marketing", "design", "medicine", "pharmacy", "health", "science", "energy", "law", "languages", "social", "media", "education", "agriculture", "sports"];
 
 /** First-visit question: "What's your major?" Saved in this browser only. */
 export function MajorPicker({ current, counts, onPick, onClose }: { current: string; counts: Record<string, number>; onPick: (f: string) => void; onClose: () => void }) {

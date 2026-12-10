@@ -1,3 +1,4 @@
+import { ScrollArea } from "./ScrollArea";
 import { useEffect, useRef, type ReactNode } from "react";
 import { useI18n } from "../lib/i18n";
 
@@ -22,7 +23,7 @@ export function Modal({ onClose, label, children, variant = "sheet", footer }: {
       <div className={`panel panel--${variant}`} role="dialog" aria-modal="true" aria-label={label} ref={panel} tabIndex={-1}>
         <div className="panel__grab" aria-hidden="true" />
         <button className="panel__close" onClick={onClose} aria-label={t("close")}>×</button>
-        <div className="panel__body">{children}</div>
+        <ScrollArea outerClass="panel__bodywrap" className="panel__body">{children}</ScrollArea>
         {footer && <div className="panel__foot">{footer}</div>}
       </div>
     </div>

@@ -67,9 +67,11 @@ export function deadlineLabel(ev: SharikEvent, t: T, now = new Date()): string |
 export function relative(iso: string, t: T, now = new Date()): string {
   const mins = Math.round((now.getTime() - new Date(iso).getTime()) / 60000);
   if (mins < 2) return t("justNow");
-  if (mins < 60) return t("minsAgo", { n: mins });
+  // Arabic counts 3–10 take a plural noun ("ساعات"), 11 and up a singular one ("ساعة"); "Many" keys hold the latter.
+  const many = (n: number) => (n > 10 ? "Many" : "");
+  if (mins < 60) return t(`minsAgo${many(mins)}`, { n: mins });
   const h = Math.round(mins / 60);
-  if (h < 24) return h === 1 ? t("hourAgo") : t("hoursAgo", { n: h });
+  if (h < 24) return h === 1 ? t("hourAgo") : h === 2 ? t("twoHoursAgo") : t(`hoursAgo${many(h)}`, { n: h });
   const d = Math.round(h / 24);
-  return d === 1 ? t("dayAgo") : t("daysAgo", { n: d });
+  return d === 1 ? t("dayAgo") : d === 2 ? t("twoDaysAgo") : t(`daysAgo${many(d)}`, { n: d });
 }

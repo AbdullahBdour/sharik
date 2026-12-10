@@ -196,6 +196,40 @@ sources:
     organizer_type: community
     fields: [engineering, tech]
 
+  # ---- Universities with a calendar feed (no AI needed) ----
+  - id: yarmouk-events
+    name: جامعة اليرموك — الأحداث والمؤتمرات
+    university: yu
+    kind: ical
+    url: https://www.yu.edu.jo/index.php?option=com_dpcalendar&task=ical.download&id=106
+    home: https://www.yu.edu.jo/index.php/events
+    organizer: Yarmouk University
+    organizer_type: academic
+    default_city: irbid
+
+  - id: amman-ai-web-meetup
+    professional: true
+    name: Amman AI and Web Community (Meetup)
+    kind: ical
+    url: https://www.meetup.com/amman-ai-and-web-community/events/ical/
+    home: https://www.meetup.com/amman-ai-and-web-community/
+    organizer: Amman AI and Web Community
+    organizer_type: community
+    default_city: amman
+    fields: [ai, tech]
+
+  # ---- Health professions ----
+  - id: jpa-news
+    name: نقابة الصيادلة الأردنية
+    kind: html
+    url: https://jpa.org.jo/news
+    link_pattern: 'jpa\.org\.jo/news/[^/?#]+$'
+    organizer: نقابة الصيادلة الأردنية
+    organizer_type: nonprofit
+    fields: [pharmacy]
+    title_filter: true
+    max_pages: 8
+
   # ---- Industry and professional associations ----
   - id: intaj-events
     name: Int@j — IT Association of Jordan
@@ -241,6 +275,18 @@ sources:
     organizer: Al Hussein Technical University
     organizer_type: academic
     default_city: amman
+    title_filter: true
+    max_pages: 15
+
+  - id: hu-news
+    name: الجامعة الهاشمية
+    university: hu
+    kind: html
+    url: https://hu.edu.jo/NewsCenter/
+    link_pattern: 'hu\.edu\.jo/NewsCenter/f_news_0_0\.aspx\?newsid=\d+'
+    organizer: The Hashemite University
+    organizer_type: academic
+    default_city: zarqa
     title_filter: true
     max_pages: 15
 

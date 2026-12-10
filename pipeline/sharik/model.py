@@ -10,8 +10,9 @@ EVENT_TYPES = ["hackathon", "conference", "workshop", "bootcamp", "competition",
 
 # Fields of study / majors. Every published event must belong to at least one (not "other").
 FIELDS = [
-    "tech", "ai", "cyber", "business", "finance", "marketing", "design", "engineering",
-    "energy", "health", "science", "law", "media", "education", "sports", "other",
+    "tech", "ai", "cyber", "bit", "business", "finance", "marketing", "design", "engineering",
+    "energy", "medicine", "pharmacy", "health", "science", "law", "media", "education",
+    "languages", "social", "agriculture", "sports", "other",
 ]
 
 

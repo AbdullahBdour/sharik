@@ -1,12 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Mark from "./components/Mark";
+import { ScrollArea } from "./components/ScrollArea";
 import { EventCard, WeekStrip } from "./components/EventCard";
 import { EventSheet } from "./components/EventSheet";
 import { FilterPanel, panelLabel } from "./components/FilterPanel";
 import { ContactForm, SubscribeForm, SuggestForm } from "./components/Forms";
 import { MAJORS, MajorPicker } from "./components/MajorPicker";
 import { Modal } from "./components/Modal";
-import { applyFilters, countBy, groupEvents, readFilters, writeFilters } from "./lib/filter";
+import { applyFilters, countBy, fieldsOf, groupEvents, isNew, readFilters, writeFilters } from "./lib/filter";
 import { daysUntil, relative } from "./lib/format";
 import { useI18n } from "./lib/i18n";
 import { CITY, FIELD_ICON, FIELD_SHORT, TYPE, UNI } from "./lib/labels";
@@ -121,7 +122,8 @@ export default function App() {
   };
 
   const results = useMemo(() => applyFilters(events, filters), [events, filters]);
-  const fieldCounts = useMemo(() => countBy(events, filters, "field", (e) => e.fields), [events, filters]);
+  const newCount = useMemo(() => events.filter((e) => isNew(e)).length, [events]);
+  const fieldCounts = useMemo(() => countBy(events, filters, "field", fieldsOf), [events, filters]);
   const allFieldCounts = useMemo(() => countBy(events, EMPTY_FILTERS, "field", (e) => e.fields), [events]);
   const chips = useMemo(() => {
     const shown = MAJORS.filter((f) => (fieldCounts[f] ?? 0) > 0 || f === major || f === filters.field);
@@ -163,7 +165,7 @@ export default function App() {
       <section className="hero wrap">
         <h1 className="hero__title">{t("tagline")}</h1>
         {meta && (
-          <p className="hero__live"><i aria-hidden="true" />{t("updated", { h: meta.refresh_hours, ago: relative(meta.generated_at, t) })}</p>
+          <p className="hero__live"><i aria-hidden="true" />{t("updated", { h: meta.refresh_hours, ago: relative(meta.generated_at, t) })}{newCount > 0 && <span className="hero__new"> · {t("newCount", { n: newCount })}</span>}</p>
         )}
         <label className="search">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" /><path d="m20 20-3.5-3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
@@ -190,7 +192,7 @@ export default function App() {
       </div>
 
       <div className="wrap layout">
-        <aside className="side" aria-label={t("filters")}>{panel}</aside>
+        <aside className="side" aria-label={t("filters")}><ScrollArea className="side__vp">{panel}</ScrollArea></aside>
 
         <main className="results" aria-live="polite">
           {activePanel.length > 0 && (
