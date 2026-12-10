@@ -5,17 +5,6 @@ X-WR-CALNAME:شارك — كل الفعاليات
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:Bridging Ecosystem Enablers & SME Perspectives
-DTSTART;TZID="UTC+03:00":20261209T103000
-DTEND;TZID="UTC+03:00":20261209T230000
-UID:bf1f2e9a70ab@sharik
-DESCRIPTION:Bridging the gap between ecosystem enablers and businesses dri
- ving sustainable growth. 🌱\n\nhttps://sharik.pages.dev/#/e/bf1f2e9a70ab
-LOCATION:Amman Rotana\, amman
-URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
- ts-bridging-ecosystem-enablers-amp-sme-perspectives/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Breaking Into Tech in the AI Era with Adel Ghabboun
 DTSTART;TZID="UTC+03:00":20261213T130000
 DTEND;TZID="UTC+03:00":20261213T140000
