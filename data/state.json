@@ -36,8 +36,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "6339de2455c6": {
@@ -76,8 +76,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "1b2b9a7d65c6": {
@@ -117,8 +117,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "e731cc8f3333": {
@@ -158,8 +158,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "93b4ac36df47": {
@@ -197,8 +197,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "56750497075e": {
@@ -237,8 +237,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "182270f8b3e3": {
@@ -278,8 +278,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "0e2f91486431": {
@@ -357,8 +357,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "941150e83992": {
@@ -397,8 +397,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "fab6b4c8f257": {
@@ -437,8 +437,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "fa2a61686b68": {
@@ -476,13 +476,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "420cbf84e326": {
    "id": "420cbf84e326",
-   "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
+   "title": "ممر الشركات الناشئة: حيث تلتقي الشركات الناشئة بالفرص - التسجيل العام",
    "description": "Startup Alley, powered by Startup Grind Amman and GJU, connects Jordan’s startups with investors and students. It offers a platform for networking, investment access, and workshops on education, startup development, and investor insights. Participants can pitch ideas, connect with partners, and gain market validation.",
    "start": "2026-10-19T10:00:00+03:00",
    "end": "2026-10-19T18:00:00+03:00",
@@ -519,8 +519,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "067d6a472c54": {
@@ -558,8 +558,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "8d0c6c76e6db": {
@@ -598,8 +598,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "50b27adb0abd": {
@@ -639,8 +639,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "7d13cd101b44": {
@@ -678,8 +678,8 @@
    "confidence": 0.9,
    "method": "ai",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "dcfa90d915a9": {
@@ -717,8 +717,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "86afa21f49da": {
@@ -758,8 +758,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "4d587bc12d02": {
@@ -797,8 +797,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "d4b85f65eed5": {
@@ -837,8 +837,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "437938641ccb": {
@@ -876,13 +876,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "7e90b09c44fc": {
    "id": "7e90b09c44fc",
-   "title": "Founders Day - Amman",
+   "title": "يوم المؤسسين - عمّان",
    "description": "Join Founders Day with Sadu Capital’s Qusai AlSaif, CEO & Ahmad Takatkah, Partner, in partnership with HTU to explore whether Jordanian startups should go global or focus on MENA alliances. Engage in discussions, share experiences, and learn from fellow founders. Network and challenge the norm. Seats are limited, with selected attendees contacted directly.",
    "start": "2026-11-04T18:30:00+03:00",
    "end": "2026-11-04T20:30:00+03:00",
@@ -917,8 +917,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "1c6c7997b863": {
@@ -958,8 +958,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "ae1bb47049f8": {
@@ -997,8 +997,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "57fce4b07b05": {
@@ -1037,8 +1037,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "22e71c26ffb5": {
@@ -1077,8 +1077,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "915d924930e2": {
@@ -1118,8 +1118,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "cee48a5655bf": {
@@ -1160,8 +1160,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "c96924244140": {
@@ -1199,8 +1199,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "bb192e2f541a": {
@@ -1238,8 +1238,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "7ab99c3b4695": {
@@ -1277,8 +1277,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "4cffeb6d836c": {
@@ -1316,8 +1316,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "a65f62778acc": {
@@ -1356,8 +1356,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "d173d67d1b76": {
@@ -1397,13 +1397,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "62a2db23b279": {
    "id": "62a2db23b279",
-   "title": "Powering Original Thinkers | BECO Capital x Startup Grind Amman (hosted by HTU)",
+   "title": "تمكين المفكرين الأصيلين | BECO Capital × Startup Grind Amman (استضافته HTU)",
    "description": "Join BECO Capital and Startup Grind Amman at HTU for an evening with Jordan's startup leaders. Issa Aghabi hosts a chat with Hamdi Tabbaa on Abwaab's growth. Engage with founders and investors. Ideal for anyone in Jordan's startup ecosystem. Limited spots; by approval. Sunday, 6 December 2026, 6:30-8:30 PM, Amman.",
    "start": "2026-12-06T18:30:00+03:00",
    "end": "2026-12-06T20:30:00+03:00",
@@ -1437,8 +1437,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "bf1f2e9a70ab": {
@@ -1478,8 +1478,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "8eeec3632162": {
@@ -1518,8 +1518,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "3fbca1303704": {
@@ -1560,8 +1560,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "befac0765538": {
@@ -1599,8 +1599,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "58256048f950": {
@@ -1638,8 +1638,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "811428638e16": {
@@ -1677,8 +1677,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "48a4fa06fa9d": {
@@ -1718,8 +1718,8 @@
    "confidence": 0.95,
    "method": "ai",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   },
   "3ef266db1f4d": {
@@ -1798,15 +1798,15 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-10T10:38:45.920966+03:00",
-   "last_checked": "2026-12-10T10:38:45.920966+03:00",
+   "last_seen": "2026-12-10T12:47:25.950760+03:00",
+   "last_checked": "2026-12-10T12:47:25.950760+03:00",
    "misses": 0
   }
  },
  "pages": {
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/": {
    "hash": "a2de3071e96c13c7",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "DevFest Amman 2026",
@@ -1831,7 +1831,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/": {
    "hash": "10d292060b1c8fd1",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
@@ -1856,7 +1856,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/": {
    "hash": "71f1957e7c6af926",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
@@ -1881,7 +1881,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman": {
    "hash": "946ee338e5dbaab1",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Build with AI Arabia",
@@ -1906,7 +1906,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/": {
    "hash": "f785ce2b65c3432e",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Data Analysis",
@@ -1931,7 +1931,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/": {
    "hash": "6f9b8930578eb29e",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "GDG on Campus: ZUJ 3rd Anniversary & Tech Career Fair 2026",
@@ -1956,7 +1956,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/": {
    "hash": "f74c6f6c2326491b",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "GDG Jordan Campus Ecosystem Meetup 2026: Annual Leadership Assembly",
@@ -1981,7 +1981,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/": {
    "hash": "9e6e07c87db69442",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "From Code to Career: Anti-Gravity Virtual Tech Summit & Challenge Finale",
@@ -2006,7 +2006,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/": {
    "hash": "1294f4617b4c33b3",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "سد الفجوة بين ممكّنات النظام البيئي ووجهات نظر الشركات الصغيرة والمتوسطة",
@@ -2030,11 +2030,11 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/": {
-   "hash": "ed3e44223749578f",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "hash": "ba721b414c92dbb0",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
-     "title": "Powering Original Thinkers | BECO Capital x Startup Grind Amman (hosted by HTU)",
+     "title": "تمكين المفكرين الأصيلين | BECO Capital × Startup Grind Amman (استضافته HTU)",
      "start": "2026-12-06T18:30:00+03:00",
      "end": "2026-12-06T20:30:00+03:00",
      "all_day": false,
@@ -2042,7 +2042,7 @@
      "venue": null,
      "online": false,
      "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/",
-     "description": "Join BECO Capital and Startup Grind Amman at HTU for an evening with Jordan's startup leaders. Issa Aghabi hosts a chat with Hamdi Tabbaa on Abwaab's growth. Engage with founders and investors. Ideal for anyone in Jordan's startup ecosystem. Limited spots; by approval. Sunday, 6 December 2026, 6:30-8:30 PM, Amman.",
+     "description": "انضموا إلى BECO Capital وStartup Grind Amman في HTU لقضاء أمسية مع رواد الشركات الناشئة في الأردن. يستضيف عيسى الأغابي حوارًا مع حمدي طباع حول نمو Abwaab. تواصلوا مع المؤسسين والمستثمرين. مناسب لكل من يعمل في منظومة الشركات الناشئة في الأردن. الأماكن محدودة؛ الدخول بالموافقة. الأحد، 6 ديسمبر 2026، 6:30-8:30 مساءً، عمّان.",
      "organizer_hint": "Startup Grind",
      "price": "free",
      "image": null,
@@ -2055,11 +2055,11 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/": {
-   "hash": "07be11568f7d85cf",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "hash": "9922bf3e77190416",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
-     "title": "Founders Day - Amman",
+     "title": "يوم المؤسسين - عمّان",
      "start": "2026-11-04T18:30:00+03:00",
      "end": "2026-11-04T20:30:00+03:00",
      "all_day": false,
@@ -2067,7 +2067,7 @@
      "venue": "AlHussein Technical University (Soft Area)",
      "online": false,
      "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/",
-     "description": "Join Founders Day with Sadu Capital’s Qusai AlSaif, CEO & Ahmad Takatkah, Partner, in partnership with HTU to explore whether Jordanian startups should go global or focus on MENA alliances. Engage in discussions, share experiences, and learn from fellow founders. Network and challenge the norm. Seats are limited, with selected attendees contacted directly.",
+     "description": "انضموا إلى Founders Day مع قصي السيف، الرئيس التنفيذي في Sadu Capital، وأحمد تكاتكة، الشريك، بالشراكة مع HTU لاستكشاف ما إذا كان ينبغي للشركات الناشئة الأردنية أن تتجه عالميًا أم تركز على تحالفات منطقة الشرق الأوسط وشمال أفريقيا. شاركوا في النقاشات، وتبادلوا الخبرات، وتعلموا من مؤسسين آخرين. وسّعوا شبكة علاقاتكم وتحدّوا المألوف. المقاعد محدودة، وسيتم التواصل مباشرةً مع الحضور المختارين.",
      "organizer_hint": "Startup Grind",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/blob_WYGmYLz",
@@ -2080,11 +2080,11 @@
    ]
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/": {
-   "hash": "a0e47f3a7c943832",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "hash": "4c3b939b79c8f925",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
-     "title": "Startup Alley: Where Startups Meet Opportunity - General REGISTRATION",
+     "title": "ممر الشركات الناشئة: حيث تلتقي الشركات الناشئة بالفرص - التسجيل العام",
      "start": "2026-10-19T10:00:00+03:00",
      "end": "2026-10-19T18:00:00+03:00",
      "all_day": false,
@@ -2092,7 +2092,7 @@
      "venue": "German Jordanian University",
      "online": false,
      "url": "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/",
-     "description": "Startup Alley, powered by Startup Grind Amman and GJU, connects Jordan’s startups with investors and students. It offers a platform for networking, investment access, and workshops on education, startup development, and investor insights. Participants can pitch ideas, connect with partners, and gain market validation.",
+     "description": "Startup Alley، بدعم من Startup Grind Amman وGJU، يربط الشركات الناشئة في الأردن بالمستثمرين والطلاب. ويوفر منصة للتواصل، والوصول إلى الاستثمار، وورش عمل حول التعليم، وتطوير الشركات الناشئة، ورؤى المستثمرين. يمكن للمشاركين عرض أفكارهم، والتواصل مع الشركاء، والحصول على التحقق من السوق.",
      "organizer_hint": "Startup Grind",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-startupgrind/events/blob_DoyYXeH",
@@ -2181,7 +2181,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/": {
    "hash": "fe34e41e81debb8f",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "GDG Aqaba - devfest 2026",
@@ -2206,7 +2206,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba": {
    "hash": "b1c10b48ebc82ebd",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "From Awareness to Impact: Emotional Intelligence is the Key",
@@ -2231,7 +2231,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba": {
    "hash": "9934423d8d0860bf",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Stand Out & Connect: the Power of Personal Branding",
@@ -2256,7 +2256,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba": {
    "hash": "9c159c9c4a11dee9",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Unlock Your Potential: Practical Tools for Success",
@@ -2281,7 +2281,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/": {
    "hash": "28865bbc7b8e5e63",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Vibe Coding with Antigravity: From Idea to App",
@@ -2306,7 +2306,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/": {
    "hash": "6946ec92e5055fad",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "youtube-summarizer",
@@ -2331,7 +2331,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/": {
    "hash": "bce9b20cc405f95e",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Deewan Session: Next-Generation Content Creation with Omni",
@@ -2356,7 +2356,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/": {
    "hash": "a43ed29729f01a21",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "GDG on Campus Booth Day",
@@ -2381,7 +2381,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/": {
    "hash": "e7612018bea98ee2",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Mastering Research Papers: How to Read Them Effectively",
@@ -2406,7 +2406,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/": {
    "hash": "16e26dc292754e42",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Core Team Onboarding",
@@ -2431,7 +2431,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/": {
    "hash": "baf35c7c56d5b3af",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Build with AI 2026: Booths Day",
@@ -2456,7 +2456,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/": {
    "hash": "f896f715e39dbe69",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Backend Engineering in the AI era workshop",
@@ -2481,7 +2481,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/": {
    "hash": "90501bd602394a88",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "CS116 Study session",
@@ -2506,7 +2506,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/": {
    "hash": "917aa66a30fe8b8f",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "GDGoc Kick-off event",
@@ -2531,7 +2531,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/": {
    "hash": "3b054a674cccd664",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Orientation Day",
@@ -2556,7 +2556,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-build-with-ai/cohost-gdg-on-campus-german-jordanian-university-madaba-jordan": {
    "hash": "c65727f2ca6bf0a2",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Build with AI",
@@ -2581,7 +2581,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/": {
    "hash": "c5bddc15a70ad048",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "What’s in an IT student’s laptop?",
@@ -2606,7 +2606,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/": {
    "hash": "f716b24edeb453f6",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "GDG on Campus Info Session",
@@ -2631,7 +2631,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-uiux-study-jam-1/": {
    "hash": "ca63e5b40540243b",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "UI/UX Study-Jam",
@@ -2656,7 +2656,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/": {
    "hash": "d39cdeed19f551a7",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "LLM Workshop",
@@ -2681,7 +2681,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/": {
    "hash": "15cbda811bf17b76",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Business Systems and Cybersecurity Workshop",
@@ -2706,7 +2706,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/": {
    "hash": "9b0fd3d4dea9ae20",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Reverse Engineering Workshop",
@@ -2731,7 +2731,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/": {
    "hash": "0bfd702b56155adb",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Speak Up: Your Journey to Confident Public Speaking",
@@ -2756,7 +2756,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/": {
    "hash": "c5636a3dd229b00c",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Change Your Mind with Google",
@@ -2781,7 +2781,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/": {
    "hash": "aec50857ac7f1536",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Understanding how cloud works with google cloud",
@@ -2806,7 +2806,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/": {
    "hash": "22b4b53decdbca5e",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Hands-On Workshop: Architecting a Voice-Enabled AI Assistant (Project J.A.R.V.I.S.)",
@@ -2831,7 +2831,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/": {
    "hash": "5c88205acaf5e997",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Feature Engineering and Dataset Quality for ML",
@@ -2856,7 +2856,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/": {
    "hash": "713240a88951eece",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Connecting AI to Real-world Action",
@@ -2881,7 +2881,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/": {
    "hash": "9c834bca64f29155",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Breaking Into Tech in the AI Era with Adel Ghabboun",
@@ -2906,7 +2906,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/": {
    "hash": "7262865bf0386db8",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Internship Panel: Your Passport to Your First Internship",
@@ -2931,7 +2931,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/": {
    "hash": "d371102e26fb2ea2",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -2956,7 +2956,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/": {
    "hash": "6bc28e0c891718a5",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -2981,7 +2981,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/": {
    "hash": "fb54766af73fd41e",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -3006,7 +3006,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/": {
    "hash": "053a9ce173a051fe",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "The Art Of Sound Design",
@@ -3031,7 +3031,7 @@
   },
   "https://www.intaj.net/media-center/events/intaj/reach2027": {
    "hash": "a82a6cd32b583160",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "REACH 2027",
@@ -3068,17 +3068,17 @@
   },
   "https://www.intaj.net/media-center/events/other/leap-2027": {
    "hash": "8a3e4decfeda3c22",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/stepdubai2027": {
    "hash": "67aa401a12b55cfc",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/jitex2027": {
    "hash": "e5c891c4e9599667",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "Jordan Information Technology Exhibition (JITEX)",
@@ -3115,32 +3115,32 @@
   },
   "https://www.intaj.net/media-center/events/other/gitex-global-2026": {
    "hash": "7b0d80e3a02f99cf",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/black-hat-mea": {
    "hash": "5f7f21dce30ed8f0",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/jordan-eu-investment-conference-2026": {
    "hash": "11d91403bd293a99",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/intaj/seamless-saudi-arabia-2026": {
    "hash": "bd2a0241b7169841",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/pg-connect-2026": {
    "hash": "145a34ee3befdeba",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/sofex2026": {
    "hash": "7a01121f3fd65520",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": [
     {
      "title": "SOFEX 2026",
@@ -3176,59 +3176,59 @@
   },
   "https://psut.edu.jo/en/news/psut-cptc-12": {
    "hash": "44b860ad68fbd8fb",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://htu.edu.jo/news/al-hussein-technical-university-and-the-british-council-launch-strategic-collaboration-to-deliver-english-language-training-at-htu": {
    "hash": "73531862fe48df55",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/mwc-doha": {
    "hash": "4f2f7b250fd1368c",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/intaj/ai2026": {
    "hash": "0a100c1b18932a48",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://htu.edu.jo/news/minister-of-labor-patronizes-htu-career-expo-2026-with-the-participation-of-100-companies-from-various-sectors": {
    "hash": "881e3ff563c5f97c",
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-git-amp-github/": {
    "gone": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "raw": []
   }
  },
  "sources": {
   "gdg-amman": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "gdg-amman-meetup": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 0
   },
   "gdg-zaytoonah": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "startup-grind-amman": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "modee-news": {
    "ok": false,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "error": "HTTP error"
   },
   "eventbrite-amman-tech": {
@@ -3243,87 +3243,87 @@
   },
   "gdg-aqaba": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 7
   },
   "gdg-hu": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "gdg-just": {
    "ok": false,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "error": "HTTP 404"
   },
   "gdg-gju": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 5
   },
   "gdg-asu": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "gdg-zu": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "gdg-bau": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 4
   },
   "gdg-psut": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 6
   },
   "ieee-jordan": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 0
   },
   "ieee-yp-jordan": {
-   "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
-   "found": 0
+   "ok": false,
+   "checked": "2026-12-10T12:47:25.950760+03:00",
+   "error": "HTTP error"
   },
   "intaj-events": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 3
   },
   "jea-news": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 0
   },
   "psut-news": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 0
   },
   "htu-news": {
    "ok": true,
-   "checked": "2026-12-10T10:38:45.920966+03:00",
+   "checked": "2026-12-10T12:47:25.950760+03:00",
    "found": 0
   }
  },
  "last_run": {
-  "at": "2026-12-10T10:38:45.920966+03:00",
+  "at": "2026-12-10T12:47:25.950760+03:00",
   "stats": {
-   "sources_ok": 17,
-   "sources_failed": 2,
+   "sources_ok": 16,
+   "sources_failed": 3,
    "pages_fetched": 61,
-   "pages_unchanged": 59,
+   "pages_unchanged": 58,
    "ai_calls": 0,
    "candidates": 49,
    "held": 1,
    "new": 5,
-   "updated": 1
+   "updated": 3
   },
   "held": [
    {
@@ -3334,7 +3334,8 @@
   ],
   "failed_sources": [
    "modee-news",
-   "gdg-just"
+   "gdg-just",
+   "ieee-yp-jordan"
   ]
  }
 }
