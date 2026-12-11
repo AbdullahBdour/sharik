@@ -5,7 +5,8 @@ X-WR-CALNAME:شارك — energy
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:Backend Engineering in the AI era workshop
+SUMMARY:ورشة هندسة الواجهة الخلفية في عصر ال
+ ذكاء الاصطناعي
 DTSTART;TZID="UTC+03:00":20261214T103000
 DTEND;TZID="UTC+03:00":20261214T120000
 UID:3fbca1303704@sharik
@@ -17,6 +18,23 @@ LOCATION:German Jordanian University\, amman
 URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
  ordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-e
  ra-workshop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:حلقة نقاش حول التدريب العملي: جواز س
+ فرك إلى تدريبك العملي الأول
+DTSTART;TZID="UTC+03:00":20261220T140000
+DTEND;TZID="UTC+03:00":20261220T160000
+UID:58256048f950@sharik
+DESCRIPTION:PSUT students looking for internship advice can join the Inter
+ nship Panel on December 20\, 2026. Hear from six fellow students who have 
+ interned at top companies like Amazon and Huawei. Learn their tips and exp
+ eriences\, then ask questions in a live Q&A. Open to all majors\, attendee
+ s earn a community service hour. Free entry with university ID at Friendsh
+ ip Auditorium.\n\nhttps://sharik.pages.dev/#/e/58256048f950
+LOCATION:Princess Sumaya University for Technology\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
+ -sumaya-university-for-technology-amman-jordan-presents-internship-panel-y
+ our-passport-to-your-first-internship/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:المؤتمر الدولي الأول حول استدامة من

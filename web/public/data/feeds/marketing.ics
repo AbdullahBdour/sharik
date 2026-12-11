@@ -5,7 +5,8 @@ X-WR-CALNAME:شارك — marketing
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:Stand Out & Connect: the Power of Personal Branding
+SUMMARY:تميّز وتواصل: قوة بناء العلامة الشخص
+ ية
 DTSTART;TZID="UTC+03:00":20270325T000000
 DTEND;TZID="UTC+03:00":20270325T014500
 UID:b308cb7c4158@sharik

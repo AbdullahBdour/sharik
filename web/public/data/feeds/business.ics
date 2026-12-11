@@ -4,4 +4,21 @@ PRODID:-//Sharik//Jordan events//AR
 X-WR-CALNAME:شارك — business
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
+BEGIN:VEVENT
+SUMMARY:Git وGitHub
+DTSTART;TZID="UTC+03:00":20261214T190000
+DTEND;TZID="UTC+03:00":20261214T210000
+UID:01eef77a8b5c@sharik
+DESCRIPTION:انضم إلى هذه الورشة المناسبة للمب
+ تدئين لإتقان Git وGitHub من الصفر. تعلّم التح
+ كم في الإصدارات، والأوامر الأساسية، وال
+ تعاون في المشاريع بكل سهولة. مثالية للمب
+ تدئين ذوي المهارات الأساسية في استخدام ا
+ لكمبيوتر؛ أحضر حاسوبًا محمولًا وانغمس ف
+ ي إدارة المستودعات وتتبع التغييرات بكل س
+ لاسة.\n\nhttps://sharik.pages.dev/#/e/01eef77a8b5c
+LOCATION:Online
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-zayto
+ onah-university-of-jordan-amman-jordan-presents-git-amp-github-1/
+END:VEVENT
 END:VCALENDAR

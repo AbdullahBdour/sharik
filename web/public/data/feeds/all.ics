@@ -5,7 +5,8 @@ X-WR-CALNAME:شارك — كل الفعاليات
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:Breaking Into Tech in the AI Era with Adel Ghabboun
+SUMMARY:الدخول إلى مجال التقنية في عصر الذكا
+ ء الاصطناعي مع عادل غبون
 DTSTART;TZID="UTC+03:00":20261213T130000
 DTEND;TZID="UTC+03:00":20261213T140000
 UID:8eeec3632162@sharik
@@ -20,7 +21,8 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
  -in-the-ai-era-with-adel-ghabboun/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Backend Engineering in the AI era workshop
+SUMMARY:ورشة هندسة الواجهة الخلفية في عصر ال
+ ذكاء الاصطناعي
 DTSTART;TZID="UTC+03:00":20261214T103000
 DTEND;TZID="UTC+03:00":20261214T120000
 UID:3fbca1303704@sharik
@@ -34,7 +36,24 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
  ra-workshop/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GDG Aqaba - devfest 2026
+SUMMARY:Git وGitHub
+DTSTART;TZID="UTC+03:00":20261214T190000
+DTEND;TZID="UTC+03:00":20261214T210000
+UID:01eef77a8b5c@sharik
+DESCRIPTION:انضم إلى هذه الورشة المناسبة للمب
+ تدئين لإتقان Git وGitHub من الصفر. تعلّم التح
+ كم في الإصدارات، والأوامر الأساسية، وال
+ تعاون في المشاريع بكل سهولة. مثالية للمب
+ تدئين ذوي المهارات الأساسية في استخدام ا
+ لكمبيوتر؛ أحضر حاسوبًا محمولًا وانغمس ف
+ ي إدارة المستودعات وتتبع التغييرات بكل س
+ لاسة.\n\nhttps://sharik.pages.dev/#/e/01eef77a8b5c
+LOCATION:Online
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-zayto
+ onah-university-of-jordan-amman-jordan-presents-git-amp-github-1/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GDG العقبة - devfest 2026
 DTSTART;TZID="UTC+03:00":20261219T120000
 DTEND;TZID="UTC+03:00":20261219T150000
 UID:befac0765538@sharik
@@ -47,7 +66,8 @@ URL:https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg
  -aqaba-devfest-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Internship Panel: Your Passport to Your First Internship
+SUMMARY:حلقة نقاش حول التدريب العملي: جواز س
+ فرك إلى تدريبك العملي الأول
 DTSTART;TZID="UTC+03:00":20261220T140000
 DTEND;TZID="UTC+03:00":20261220T160000
 UID:58256048f950@sharik
@@ -63,7 +83,8 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
  our-passport-to-your-first-internship/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:From Awareness to Impact: Emotional Intelligence is the Key
+SUMMARY:من الوعي إلى التأثير: الذكاء العاطفي
+  هو المفتاح
 DTSTART;TZID="UTC+03:00":20270123T000000
 DTEND;TZID="UTC+03:00":20270123T004500
 UID:811428638e16@sharik
@@ -89,7 +110,8 @@ LOCATION:Landmark Hotel & Conference Center\, amman
 URL:https://www.intaj.net/media-center/events/other/jitex2027
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Stand Out & Connect: the Power of Personal Branding
+SUMMARY:تميّز وتواصل: قوة بناء العلامة الشخص
+ ية
 DTSTART;TZID="UTC+03:00":20270325T000000
 DTEND;TZID="UTC+03:00":20270325T014500
 UID:b308cb7c4158@sharik
