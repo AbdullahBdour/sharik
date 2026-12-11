@@ -6,6 +6,8 @@ Sharik gathers professional events in Jordan into one place: hackathons, confere
 
 Visitors can filter events by city, organizer, government or non-government, free or paid, event type, date and field. They can also subscribe to calendar feeds and an RSS feed.
 
+An admin dashboard at `/#/admin` (password-protected) shows anonymous traffic: visitors per day, countries, devices, traffic sources, busiest hours, which events people open and register for, searches with no results and demand by major. See `backend/README.md`.
+
 ## How it works
 
 - **Website:** React and TypeScript (Vite). The site is Arabic-first.

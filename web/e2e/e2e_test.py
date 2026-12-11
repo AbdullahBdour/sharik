@@ -216,13 +216,13 @@ async def phone_suite(b, base: str) -> None:
 
     check(await page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), "no sideways scrolling on a phone")
     # language
-    await page.click(".topbtn >> nth=0")
+    await page.click(".topbtn:not(.topbtn--ig) >> nth=0")
     await page.wait_for_timeout(200)
     check(await page.evaluate("document.documentElement.dir") == "ltr", "English switches the page to left-to-right")
     await page.reload()
     await page.wait_for_selector(".ev")
     check(await page.evaluate("document.documentElement.lang") == "en", "language is remembered after reload")
-    await page.click(".topbtn >> nth=0")
+    await page.click(".topbtn:not(.topbtn--ig) >> nth=0")
 
     # forms (backend not configured in this build: they must say so, not fail silently)
     for route in ("alerts", "contact", "suggest"):

@@ -6,6 +6,9 @@
  *     They confirm by email (so nobody can subscribe someone else). Every morning sendReminders() emails each
  *     confirmed subscriber the events that start in exactly that many days and match their choices.
  *   - Contact us and "Suggest a source": messages are saved in the sheet and forwarded to the owner's Gmail.
+ *   - Visit counts for the admin dashboard (sharik.pages.dev/#/admin): anonymous rows in the "analytics" sheet —
+ *     what happened, country code, device kind, site language. No IP, name, email or visitor ID is ever stored.
+ *     The dashboard asks for the ADMIN_KEY script property (Project Settings → Script properties).
  *
  * Storage: a private Google Sheet in the owner's Drive (created by setup()). Nothing is public.
  * Cost: free. A personal Google account can send about 100 emails a day from Apps Script; each subscriber gets
@@ -22,6 +25,10 @@ const DAYS = [1, 3, 7];
 const SUBS = ["email", "fields", "cities", "days", "lang", "status", "token", "created", "confirmed", "pending"];
 const MSGS = ["time", "type", "name", "email", "link", "message"];
 const SENT = ["key", "time"];
+const HITS = ["time", "date", "hour", "weekday", "type", "key", "country", "device", "lang"];
+const HIT_TYPES = ["view", "open", "register", "gcal", "ics", "whatsapp", "copy", "source", "major", "filter", "search", "lang", "subscribe", "contact", "suggest", "nores", "social"];
+const EVENT_HITS = ["open", "register", "gcal", "ics", "whatsapp", "copy"];
+const KEEP_DAYS = 400; // older analytics rows are removed every week
 
 // ------------------------------------------------------------------ setup
 
@@ -35,8 +42,11 @@ function setup() {
   table_("subscribers", SUBS);
   table_("messages", MSGS);
   table_("sent", SENT);
+  table_("analytics", HITS);
   ScriptApp.getProjectTriggers().forEach((t) => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger("sendReminders").timeBased().everyDays(1).atHour(9).inTimezone(TZ).create();
+  ScriptApp.newTrigger("trimAnalytics").timeBased().onWeekDay(ScriptApp.WeekDay.FRIDAY).atHour(4).inTimezone(TZ).create();
+  if (!props.getProperty("ADMIN_KEY")) Logger.log("Add a script property ADMIN_KEY (a long password) to open the admin dashboard.");
   Logger.log("Ready. Sheet: " + SpreadsheetApp.openById(props.getProperty("SHEET_ID")).getUrl());
 }
 
@@ -60,6 +70,8 @@ function doPost(e) {
   const p = (e && e.parameter) || {};
   try {
     if (p.website) return json_({ ok: true }); // honeypot field: bots fill it, people never see it
+    if (p.action === "track") return json_(track_(p));
+    if (p.action === "stats") return json_(stats_(p));
     if (!rate_(p)) return json_({ ok: false, error: "rate" });
     if (p.action === "subscribe") return json_(subscribe_(p));
     if (p.action === "contact" || p.action === "suggest") return json_(message_(p));
@@ -140,6 +152,144 @@ function message_(p) {
   if (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) mail.replyTo = email;
   MailApp.sendEmail(mail);
   return { ok: true };
+}
+
+// ------------------------------------------------------------------ analytics (admin dashboard)
+
+/** The website sends a small batch of anonymous hits. Unknown types and odd values are dropped. */
+function track_(p) {
+  let hits;
+  try {
+    hits = JSON.parse(String(p.hits || "[]"));
+  } catch (err) {
+    return { ok: false, error: "hits" };
+  }
+  if (!Array.isArray(hits)) return { ok: false, error: "hits" };
+  hits = hits.slice(0, 40).filter((h) => h && HIT_TYPES.indexOf(h.t) >= 0);
+  if (!hits.length) return { ok: true };
+  // Flood guard: at most 3000 hits a minute overall.
+  const cache = CacheService.getScriptCache();
+  const minute = "t:" + Utilities.formatDate(new Date(), TZ, "yyyyMMddHHmm");
+  const n = Number(cache.get(minute) || 0);
+  if (n + hits.length > 3000) return { ok: false, error: "rate" };
+  cache.put(minute, String(n + hits.length), 120);
+
+  const now = new Date();
+  const date = day_(now);
+  const hour = Number(Utilities.formatDate(now, TZ, "H"));
+  const weekday = Number(Utilities.formatDate(now, TZ, "u")) % 7; // 0 = Sunday
+  const country = /^[A-Z]{2}$/.test(String(p.c)) ? String(p.c) : "XX";
+  const device = ["phone", "tablet", "desktop"].indexOf(p.d) >= 0 ? p.d : "desktop";
+  const lang = p.l === "en" ? "en" : "ar";
+  const rows = hits.map((h) => [now, date, hour, weekday, h.t, cell_(String(h.k == null ? "" : h.k).replace(/[\u0000-\u001f<>]/g, "").slice(0, 60)), country, device, lang]);
+
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(8000)) return { ok: false, error: "busy" };
+  try {
+    const sh = table_("analytics", HITS);
+    sh.getRange(sh.getLastRow() + 1, 1, rows.length, HITS.length).setValues(rows);
+  } finally {
+    lock.releaseLock();
+  }
+  return { ok: true };
+}
+
+/** Admin dashboard numbers. Needs the ADMIN_KEY script property; wrong passwords are slowed down. */
+function stats_(p) {
+  const props = PropertiesService.getScriptProperties();
+  const admin = props.getProperty("ADMIN_KEY") || "";
+  if (admin.length < 12) return { ok: false, error: "no_key" };
+  const cache = CacheService.getScriptCache();
+  const fails = Number(cache.get("adm:fail") || 0);
+  if (fails >= 10) return { ok: false, error: "locked" }; // 10 wrong tries → wait 15 minutes
+  const digest = (s) => Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, String(s), Utilities.Charset.UTF_8));
+  if (digest(p.key || "") !== digest(admin)) {
+    cache.put("adm:fail", String(fails + 1), 900);
+    return { ok: false, error: "key" };
+  }
+
+  const span = [1, 7, 30, 90, 365].indexOf(Number(p.days)) >= 0 ? Number(p.days) : 30;
+  const to = day_(new Date());
+  const from = day_(new Date(Date.now() - (span - 1) * 86400000));
+  const out = {
+    ok: true, from: from, to: to, days: [], totals: {}, visitors: 0, newVisitors: 0, views: 0,
+    countries: {}, devices: {}, langs: {}, refs: {}, hours: new Array(24).fill(0), weekdays: new Array(7).fill(0),
+    events: {}, sources: {}, majors: {}, filters: {}, searches: {}, nores: {}, social: {}, rows: 0,
+  };
+  const byDay = {};
+  for (let i = 0; i < span; i++) {
+    const d = day_(new Date(Date.parse(from + "T12:00:00Z") + i * 86400000));
+    byDay[d] = { date: d, views: 0, visitors: 0, newVisitors: 0 };
+  }
+  const add = (o, k, n) => { if (k !== "" && k != null) o[k] = (o[k] || 0) + (n || 1); };
+
+  const sh = table_("analytics", HITS);
+  const last = sh.getLastRow();
+  const values = last > 1 ? sh.getRange(2, 1, last - 1, HITS.length).getValues() : [];
+  for (let i = values.length - 1; i >= 0; i--) {
+    const r = values[i];
+    const date = r[1] instanceof Date ? day_(r[1]) : String(r[1]);
+    if (date < from) break; // rows are in time order: everything above is older
+    if (date > to) continue;
+    const type = String(r[4]);
+    const key = String(r[5]).replace(/^'/, "");
+    out.rows++;
+    add(out.totals, type);
+    if (type === "view") {
+      const parts = key.split("|");
+      const isNew = parts[0] === "new";
+      const unique = parts[1] === "u";
+      out.views++;
+      out.hours[Number(r[2]) || 0]++;
+      out.weekdays[Number(r[3]) || 0]++;
+      if (byDay[date]) byDay[date].views++;
+      if (parts[2]) add(out.refs, parts[2]);
+      if (unique) {
+        out.visitors++;
+        if (byDay[date]) byDay[date].visitors++;
+        add(out.countries, String(r[6]));
+        add(out.devices, String(r[7]));
+        add(out.langs, String(r[8]));
+      }
+      if (isNew) {
+        out.newVisitors++;
+        if (byDay[date]) byDay[date].newVisitors++;
+      }
+    } else if (EVENT_HITS.indexOf(type) >= 0) {
+      if (!out.events[key]) out.events[key] = {};
+      add(out.events[key], type);
+    } else if (type === "source") add(out.sources, key);
+    else if (type === "major") add(out.majors, key);
+    else if (type === "filter") add(out.filters, key);
+    else if (type === "search") add(out.searches, key);
+    else if (type === "nores") add(out.nores, key);
+    else if (type === "social") add(out.social, key);
+  }
+  out.days = Object.keys(byDay).sort().map((d) => byDay[d]);
+  ["countries", "refs", "sources", "majors", "filters", "searches", "nores"].forEach((k) => (out[k] = top_(out[k], 60)));
+  const ids = Object.keys(out.events).sort((a, b) => (out.events[b].open || 0) - (out.events[a].open || 0)).slice(0, 200);
+  const ev = {};
+  ids.forEach((id) => (ev[id] = out.events[id]));
+  out.events = ev;
+  return out;
+}
+
+function top_(o, n) {
+  const res = {};
+  Object.keys(o).sort((a, b) => o[b] - o[a]).slice(0, n).forEach((k) => (res[k] = o[k]));
+  return res;
+}
+
+/** Weekly: drop analytics rows older than KEEP_DAYS so the sheet stays fast. */
+function trimAnalytics() {
+  const sh = table_("analytics", HITS);
+  const last = sh.getLastRow();
+  if (last < 2) return;
+  const cutoff = day_(new Date(Date.now() - KEEP_DAYS * 86400000));
+  const dates = sh.getRange(2, 2, last - 1, 1).getValues();
+  let n = 0;
+  while (n < dates.length && (dates[n][0] instanceof Date ? day_(dates[n][0]) : String(dates[n][0])) < cutoff) n++;
+  if (n > 0) sh.deleteRows(2, n);
 }
 
 // ------------------------------------------------------------------ daily reminders

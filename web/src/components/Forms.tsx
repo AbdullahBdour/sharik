@@ -1,5 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { send, type SendResult } from "../lib/api";
+import { track } from "../lib/track";
 import { useI18n } from "../lib/i18n";
 import { CITY, CITY_ORDER, FIELD_SHORT } from "../lib/labels";
 import { MAJORS } from "./MajorPicker";
@@ -13,7 +14,9 @@ function useForm(action: "subscribe" | "contact" | "suggest") {
     e.preventDefault();
     const data = Object.fromEntries([...new FormData(e.currentTarget).entries()].map(([k, v]) => [k, String(v)]));
     setState("sending");
-    setState(await send(action, { ...data, ...extra }));
+    const r = await send(action, { ...data, ...extra });
+    if (r === "ok") track(action);
+    setState(r);
   };
   return { state, submit };
 }

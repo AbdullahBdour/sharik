@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Mark from "./components/Mark";
 import { ScrollArea } from "./components/ScrollArea";
 import { EventCard, WeekStrip } from "./components/EventCard";
@@ -7,23 +7,27 @@ import { FilterPanel, panelLabel } from "./components/FilterPanel";
 import { ContactForm, SubscribeForm, SuggestForm } from "./components/Forms";
 import { MAJORS, MajorPicker } from "./components/MajorPicker";
 import { Modal } from "./components/Modal";
+import { IgCard, IgIcon, IgLink } from "./components/Instagram";
 import { applyFilters, countBy, fieldsOf, groupEvents, isNew, readFilters, writeFilters } from "./lib/filter";
 import { daysUntil, relative } from "./lib/format";
 import { useI18n } from "./lib/i18n";
 import { CITY, FIELD_ICON, FIELD_SHORT, TYPE, UNI } from "./lib/labels";
 import { store } from "./lib/prefs";
 import { safeId, safeUrl } from "./lib/safe";
+import { track } from "./lib/track";
 import { EMPTY_FILTERS, PANEL_KEYS, type Filters, type Meta, type SharikEvent } from "./lib/types";
 
 const BASE = import.meta.env.BASE_URL;
-type Route = { name: "home" } | { name: "event"; id: string } | { name: "alerts" | "suggest" | "contact" | "major" | "filters" | "menu" };
+// The admin dashboard loads only when #/admin is opened, so visitors never download it.
+const Admin = lazy(() => import("./admin/Admin"));
+type Route = { name: "home" } | { name: "event"; id: string } | { name: "alerts" | "suggest" | "contact" | "major" | "filters" | "menu" | "admin" };
 
 function readRoute(): Route {
   const h = location.hash.replace(/^#\/?/, "");
   const ev = h.match(/^e\/([^/?#]+)/);
   const id = ev && safeId(ev[1]);
   if (id) return { name: "event", id };
-  if (["alerts", "suggest", "contact", "major", "filters", "menu"].includes(h)) return { name: h as "alerts" };
+  if (["alerts", "suggest", "contact", "major", "filters", "menu", "admin"].includes(h)) return { name: h as "alerts" };
   return { name: "home" };
 }
 
@@ -108,6 +112,7 @@ export default function App() {
 
   const set = useCallback((patch: Partial<Filters>) => setFilters((f) => ({ ...f, ...patch })), []);
   const pickMajor = (f: string) => {
+    track("major", f || "all");
     store.set("major", f || null);
     store.set("welcomed", "1");
     setMajor(f);
@@ -135,6 +140,32 @@ export default function App() {
   const rest = useMemo(() => (week.length ? results.filter((e) => !week.includes(e)) : results), [results, week]);
   const groups = useMemo(() => groupEvents(rest, filters.archive, lang, t), [rest, filters.archive, lang, t]);
   const activePanel = PANEL_KEYS.filter((k) => filters[k]);
+
+  // ---- anonymous usage counts for the admin dashboard (lib/track.ts)
+  const openedId = route.name === "event" ? route.id : "";
+  useEffect(() => {
+    if (openedId) track("open", openedId);
+  }, [openedId]);
+  const lastFilters = useRef(filters);
+  useEffect(() => {
+    const before = lastFilters.current;
+    lastFilters.current = filters;
+    for (const k of PANEL_KEYS) if (filters[k] && filters[k] !== before[k]) track("filter", `${k}=${filters[k]}`);
+    if (filters.field && filters.field !== before.field) track("filter", `field=${filters.field}`);
+  }, [filters]);
+  // Searches and filter choices that found nothing: a to-do list of missing events. Counted once typing settles.
+  const loaded = meta !== null;
+  const empty = loaded && results.length === 0;
+  useEffect(() => {
+    const q = filters.q.trim().toLowerCase();
+    const combo = PANEL_KEYS.filter((k) => filters[k]).map((k) => `${k}=${filters[k]}`).concat(filters.field ? [`field=${filters.field}`] : []).join(",");
+    if (!loaded || (!q && !combo)) return;
+    const id = window.setTimeout(() => {
+      if (q.length >= 2) track("search", q);
+      if (empty) track("nores", q.length >= 2 ? "q:" + q : "f:" + combo);
+    }, 1500);
+    return () => window.clearTimeout(id);
+  }, [filters, loaded, empty]);
   const openEvent = route.name === "event" ? events.find((e) => e.id === route.id) : undefined;
   const panelValue = (k: (typeof PANEL_KEYS)[number]) => {
     const v = String(filters[k]);
@@ -145,6 +176,14 @@ export default function App() {
     if (k === "price" || k === "sector") return t(v as "free");
     return v;
   };
+  if (route.name === "admin") {
+    return (
+      <Suspense fallback={<div className="adm adm--loading" />}>
+        <Admin events={events} onClose={closeModal} />
+      </Suspense>
+    );
+  }
+
   let idx = 0;
 
   const panel = <FilterPanel events={events} filters={filters} set={set} organizations={meta?.organizations ?? []} />;
@@ -155,7 +194,8 @@ export default function App() {
         <div className="wrap top__in">
           <Logo />
           <span className="spacer" />
-          <button className="topbtn" onClick={() => setLang(lang === "ar" ? "en" : "ar")} lang={lang === "ar" ? "en" : "ar"}>{t("langName")}</button>
+          <IgLink spot="header" className="topbtn topbtn--icon topbtn--ig" label={t("igTitle")}><IgIcon /></IgLink>
+          <button className="topbtn" onClick={() => { track("lang", lang === "ar" ? "en" : "ar"); setLang(lang === "ar" ? "en" : "ar"); }} lang={lang === "ar" ? "en" : "ar"}>{t("langName")}</button>
           <button className="topbtn topbtn--icon" onClick={() => go("menu")} aria-label={t("menu")}>
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
           </button>
@@ -236,6 +276,7 @@ export default function App() {
               <button className="btn btn--light" onClick={() => go("alerts")}>{t("alertsCta")}</button>
             </section>
           )}
+          {meta && <IgCard />}
         </main>
       </div>
 
@@ -256,7 +297,7 @@ export default function App() {
                   {meta.sources.map((s) => (
                     <li key={s.id}>
                       <span className={"dot" + (s.ok === false ? " dot--bad" : "")} title={s.ok === false ? t("sourceDown") : ""} />
-                      {safeUrl(s.url) ? <a href={safeUrl(s.url)!} target="_blank" rel="noopener noreferrer">{s.name}</a> : <span>{s.name}</span>}
+                      {safeUrl(s.url) ? <a href={safeUrl(s.url)!} target="_blank" rel="noopener noreferrer" onClick={() => track("source", s.id)}>{s.name}</a> : <span>{s.name}</span>}
                     </li>
                   ))}
                 </ul>
@@ -274,6 +315,7 @@ export default function App() {
             <a href="#/suggest">{t("suggest")}</a>
             <a href="#/contact">{t("contact")}</a>
             <a href="#how">{t("how")}</a>
+            <IgLink spot="footer" className="foot__ig"><IgIcon size={16} /> <bdi dir="ltr">@sharik.jo</bdi></IgLink>
           </nav>
           <p className="muted foot__note">{t("disclaimer")}</p>
         </div>
@@ -304,7 +346,8 @@ export default function App() {
             <a href="#/suggest">{t("suggest")}</a>
             <a href="#/contact">{t("contact")}</a>
             <a href="#how">{t("how")}</a>
-            <button onClick={() => { setLang(lang === "ar" ? "en" : "ar"); closeModal(); }}>{t("langName")}</button>
+            <IgLink spot="menu"><span className="menu__ig"><IgIcon size={18} /> {t("instagram")}</span><small dir="ltr">@sharik.jo</small></IgLink>
+            <button onClick={() => { track("lang", lang === "ar" ? "en" : "ar"); setLang(lang === "ar" ? "en" : "ar"); closeModal(); }}>{t("langName")}</button>
           </nav>
         </Modal>
       )}

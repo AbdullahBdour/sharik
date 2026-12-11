@@ -197,6 +197,20 @@ button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .foot__nav a { text-decoration: none; color: var(--ink-2); }
 .foot__nav a:hover { color: var(--rose); }
 .foot__note { margin: 0; font-size: 12.5px; }
+.foot__ig { display: inline-flex; align-items: center; gap: 6px; }
+
+/* ---------- Instagram ---------- */
+.topbtn--ig { color: var(--ink); text-decoration: none; }
+.topbtn--ig:hover { color: var(--rose); border-color: var(--rose); }
+.menu__ig { display: inline-flex; align-items: center; gap: 8px; }
+.igcard { display: flex; align-items: center; gap: 14px; margin-top: 12px; padding: 16px 18px; border: 1px solid var(--rule); border-radius: 20px; background: linear-gradient(120deg, color-mix(in srgb, var(--rose) 14%, var(--card)), var(--card) 60%); text-decoration: none; transition: border-color .2s, transform .2s; }
+.igcard:hover { border-color: var(--rose); transform: translateY(-1px); }
+.igcard__icon { flex: none; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 15px; background: linear-gradient(135deg, var(--amber), var(--rose-btn) 55%, #8a2f6b); color: #fff; }
+.igcard__text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.igcard__text b { font: 700 16.5px/1.4 var(--ff-d); }
+.igcard__text span { color: var(--muted); font-size: 13.5px; }
+.igcard__handle { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 700; font-size: 13.5px; }
+@media (max-width: 560px) { .igcard { flex-wrap: wrap; row-gap: 10px; } .igcard__text { flex-basis: calc(100% - 64px); } .igcard__handle { margin-inline-start: 64px; } }
 
 /* ---------- sheets / modals ---------- */
 .overlay { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-end; justify-content: center; background: rgba(0, 0, 0, .62); animation: fade .2s both; }
