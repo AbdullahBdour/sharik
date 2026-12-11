@@ -35,18 +35,18 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "64915e1cbd3b": {
    "id": "64915e1cbd3b",
-   "title": "youtube-summarizer",
+   "title": "مُلخِّص يوتيوب",
    "description": "YouTube Summarizer is a web application that generates concise summaries from YouTube videos, helping users quickly understand key concepts and insights without watching the entire video. It leverages the Gemini API and Google Gen AI SDK to efficiently extract and summarize video content.",
    "start": "2026-06-19T19:00:00+03:00",
    "end": "2026-06-19T20:15:00+03:00",
    "all_day": false,
-   "city": "online",
+   "city": "aqaba",
    "venue": null,
    "online": true,
    "organizer": "GDG Aqaba",
@@ -75,8 +75,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "59f96271b1ef": {
@@ -115,13 +115,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "6339de2455c6": {
    "id": "6339de2455c6",
-   "title": "Vibe Coding with Antigravity: From Idea to App",
+   "title": "الترميز الإبداعي مع Antigravity: من الفكرة إلى التطبيق",
    "description": "Explore how Vibe Coding is changing software development by turning ideas and prompts into functional applications in minutes. In this hands-on session, discover how Antigravity helps developers and creators prototype, build, and iterate faster with AI.",
    "start": "2026-06-26T20:00:00+03:00",
    "end": "2026-06-26T21:00:00+03:00",
@@ -155,8 +155,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "d96ca3021f8d": {
@@ -194,13 +194,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "1b2b9a7d65c6": {
    "id": "1b2b9a7d65c6",
-   "title": "Build with AI Arabia",
+   "title": "ابنِ بالذكاء الاصطناعي في العرب",
    "description": "Get ready to shape the future of technology with \"Build with AI Arabia,\" an exclusive collaborative event series brought...",
    "start": "2026-08-01T00:00:00+03:00",
    "end": "2026-10-01T23:30:00+03:00",
@@ -235,8 +235,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "e731cc8f3333": {
@@ -276,8 +276,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "649ac7648b62": {
@@ -315,8 +315,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "93b4ac36df47": {
@@ -354,8 +354,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "56750497075e": {
@@ -394,13 +394,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "182270f8b3e3": {
    "id": "182270f8b3e3",
-   "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
+   "title": "بناء تطبيقات ذكية باستخدام Gemini وGoogle Cloud في مؤتمر JSYP11",
    "description": "JYSP11, Jordan's premier Cloud Computing conference, offers an insightful session with Ahmad Alsharif on building intelligent apps using Gemini and Google Cloud. Ideal for developers, students, and tech enthusiasts eager to integrate generative models and learn cutting-edge deployment strategies. Gain actionable insights and stay ahead in the fast-evolving tech landscape.",
    "start": "2026-09-05T11:00:00+03:00",
    "end": "2026-09-05T18:00:00+03:00",
@@ -435,8 +435,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "0e2f91486431": {
@@ -514,8 +514,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "518f25f9c5ac": {
@@ -553,8 +553,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "863cf2379c3f": {
@@ -592,13 +592,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "941150e83992": {
    "id": "941150e83992",
-   "title": "Core Team Onboarding",
+   "title": "الانضمام إلى الفريق الأساسي",
    "description": "Googling 2026 marks the first Core Team Onboarding & Gathering for GDG on Campus Hashemite University. Designed for GDG on Campus HU and AIPR Club Core Team members, the event introduces teams, outlines yearly plans, and familiarizes members with their roles. Enjoy fun activities and networking as they kick off the new year together.",
    "start": "2026-10-17T11:00:00+03:00",
    "end": "2026-10-17T14:30:00+03:00",
@@ -632,8 +632,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "fab6b4c8f257": {
@@ -672,8 +672,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "fa2a61686b68": {
@@ -711,8 +711,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "420cbf84e326": {
@@ -754,8 +754,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "067d6a472c54": {
@@ -794,13 +794,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "8d0c6c76e6db": {
    "id": "8d0c6c76e6db",
-   "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
+   "title": "انقل الأمن إلى اليسار دون إبطاء: أمان لا يتجاوزه المطورون في OWASP Amman",
    "description": "Attend \"Shift Left Without Slowing Down: Security That Developers Don't Bypass\" at OWASP Amman. Discover effective security measures that integrate seamlessly into development processes. Ideal for developers and security professionals eager to enhance security without hindering workflow. Registration opens soon.",
    "start": "2026-10-24T14:56:38+03:00",
    "end": "2026-10-24T16:11:38+03:00",
@@ -834,8 +834,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "50b27adb0abd": {
@@ -875,8 +875,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "7d13cd101b44": {
@@ -914,8 +914,8 @@
    "confidence": 0.9,
    "method": "ai",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "dcfa90d915a9": {
@@ -953,13 +953,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "86afa21f49da": {
    "id": "86afa21f49da",
-   "title": "Mastering Research Papers: How to Read Them Effectively",
+   "title": "إتقان الأوراق البحثية: كيف تقرأها بفعالية",
    "description": "Join the AIPR Club's interactive training session to enhance your research skills. Learn smart reading strategies, debunk myths, and explore AI-powered tools for effective academic paper analysis. Ideal for those working on graduation projects or exploring new technologies. RSVP to receive the Google Meet link and stay updated via our GDG Sessions WhatsApp group.",
    "start": "2026-10-28T19:00:00+03:00",
    "end": "2026-10-28T20:00:00+03:00",
@@ -994,13 +994,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "4d587bc12d02": {
    "id": "4d587bc12d02",
-   "title": "🚀 Flutter Bootcamp: Learn App Development",
+   "title": "🚀 معسكر Flutter التدريبي: تعلّم تطوير التطبيقات",
    "description": "PSUT students are invited to an exciting Flutter Bootcamp to learn the fundamentals of app development with Flutter and Dart. This workshop series runs on three consecutive Saturdays, starting October 24th. It’s a perfect chance to begin building your own apps. Register now and don't miss this opportunity to learn, build, and grow!",
    "start": "2026-10-31T09:00:00+03:00",
    "end": "2026-11-14T17:00:00+03:00",
@@ -1034,8 +1034,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "d4b85f65eed5": {
@@ -1074,8 +1074,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "437938641ccb": {
@@ -1113,8 +1113,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "7e90b09c44fc": {
@@ -1154,8 +1154,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "1c6c7997b863": {
@@ -1195,8 +1195,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "ae1bb47049f8": {
@@ -1235,13 +1235,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "57fce4b07b05": {
    "id": "57fce4b07b05",
-   "title": "Hands-On Workshop: Architecting a Voice-Enabled AI Assistant (Project J.A.R.V.I.S.)",
+   "title": "ورشة عمل تطبيقية: تصميم مساعد ذكاء اصطناعي مُمكَّن بالصوت (مشروع J.A.R.V.I.S.)",
    "description": "Join the online workshop on November 7, 2026, at 7:30 PM to build your own AI voice assistant using Python, Google AI Studio, and Local LLMs. Learn the full voice pipeline from speech-to-text, to AI integration, to text-to-speech conversion. Perfect for tech enthusiasts eager to dive into voice-enabled AI development.",
    "start": "2026-11-07T19:30:00+03:00",
    "end": "2026-11-07T20:30:00+03:00",
@@ -1257,6 +1257,7 @@
    "event_type": "workshop",
    "fields": [
     "ai",
+    "design",
     "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/",
@@ -1275,8 +1276,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "22e71c26ffb5": {
@@ -1315,13 +1316,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "915d924930e2": {
    "id": "915d924930e2",
-   "title": "Reverse Engineering Workshop",
+   "title": "ورشة الهندسة العكسية",
    "description": "Discover the secrets of software at \"Unveiling Code: Reverse Engineering Workshop\" at GDG on Campus Zarqa University. Explore Static and Dynamic Analysis, learn tools like Ghidra and GDB, and engage in CTF challenges. Ideal for beginners and experts, this event is perfect for those eager to enhance their coding skills and collaborate with fellow tech enthusiasts. Register now!",
    "start": "2026-11-15T23:00:00+03:00",
    "end": "2026-11-19T01:00:00+03:00",
@@ -1356,13 +1357,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "cee48a5655bf": {
    "id": "cee48a5655bf",
-   "title": "Business Systems and Cybersecurity Workshop",
+   "title": "ورشة أنظمة الأعمال والأمن السيبراني",
    "description": "Join an engaging workshop on 'Business Systems in Law: Business Systems in Cybersecurity' at Zarqa University. Explore data flow, ERP and CRM systems, and cybersecurity essentials like phishing and malware. Participate in case study discussions and hands-on hacking practices. Ideal for novices and tech enthusiasts eager to expand skills and network. Sign up now to join our community!",
    "start": "2026-11-17T01:00:00+03:00",
    "end": "2026-11-17T03:00:00+03:00",
@@ -1399,13 +1400,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "c96924244140": {
    "id": "c96924244140",
-   "title": "What’s in an IT student’s laptop?",
+   "title": "ما الذي يوجد في حاسوب طالب تقنية المعلومات المحمول؟",
    "description": "Discover useful tools and apps every IT student should know 💻",
    "start": "2026-11-18T11:00:25+03:00",
    "end": "2026-11-18T12:00:25+03:00",
@@ -1438,8 +1439,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "bb192e2f541a": {
@@ -1477,8 +1478,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "20a9f475f6ab": {
@@ -1517,13 +1518,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "7ab99c3b4695": {
    "id": "7ab99c3b4695",
-   "title": "GDG on Campus Booth Day",
+   "title": "يوم جناح GDG on Campus",
    "description": "New to campus? Come say hi! 💙 Join GDG on Campus Hashemite University at our welcome booth to meet the team, explore our tech community, and enjoy some fun interactive activities!",
    "start": "2026-11-24T09:30:00+03:00",
    "end": "2026-11-24T23:00:00+03:00",
@@ -1556,8 +1557,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "4cffeb6d836c": {
@@ -1595,8 +1596,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "a65f62778acc": {
@@ -1636,13 +1637,13 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "d173d67d1b76": {
    "id": "d173d67d1b76",
-   "title": "DevFest Amman 2026",
+   "title": "ديف فِست عمّان 2026",
    "description": "GDG Amman hosts DevFest 2026 in November, spotlighting AI, Cloud, Mobile, and Web innovations. This conference offers diverse activities, workshops, and networking, focusing on thriving in the Agentic Era. Ideal for developers enhancing workflows with AI, AI builders scaling apps, or enthusiasts exploring AI realities, it's a must-attend for optimizing and innovating with Google's technologies.",
    "start": "2026-11-28T11:00:00+03:00",
    "end": "2026-11-28T19:00:00+03:00",
@@ -1677,8 +1678,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "62a2db23b279": {
@@ -1717,8 +1718,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "bf1f2e9a70ab": {
@@ -1758,8 +1759,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T18:36:18.941301+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "8eeec3632162": {
@@ -1798,8 +1799,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "3fbca1303704": {
@@ -1840,8 +1841,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "01eef77a8b5c": {
@@ -1861,8 +1862,8 @@
    "price": "free",
    "event_type": "workshop",
    "fields": [
-    "tech",
-    "business"
+    "business",
+    "tech"
    ],
    "registration_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-git-amp-github-1/",
    "registration_deadline": null,
@@ -1880,8 +1881,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "befac0765538": {
@@ -1919,8 +1920,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "58256048f950": {
@@ -1959,8 +1960,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "811428638e16": {
@@ -1998,8 +1999,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "48a4fa06fa9d": {
@@ -2039,8 +2040,8 @@
    "confidence": 0.95,
    "method": "ai",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "3ef266db1f4d": {
@@ -2119,8 +2120,8 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-09T19:37:24.931445+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "5b38b7226a16": {
@@ -2160,8 +2161,8 @@
    "confidence": 0.95,
    "method": "ai",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   },
   "c445c8ef4bf0": {
@@ -2199,18 +2200,18 @@
    "confidence": 0.95,
    "method": "structured",
    "first_seen": "2026-12-10T13:08:14.948827+03:00",
-   "last_seen": "2026-12-11T08:53:00.956850+03:00",
-   "last_checked": "2026-12-11T08:53:00.956850+03:00",
+   "last_seen": "2026-12-11T17:57:44.763056+03:00",
+   "last_checked": "2026-12-11T17:57:44.763056+03:00",
    "misses": 0
   }
  },
  "pages": {
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/": {
-   "hash": "a2de3071e96c13c7",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "f4543ec0dedc2098",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "DevFest Amman 2026",
+     "title": "ديف فِست عمّان 2026",
      "start": "2026-11-28T11:00:00+03:00",
      "end": "2026-11-28T19:00:00+03:00",
      "all_day": false,
@@ -2218,7 +2219,7 @@
      "venue": "The Arc",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-devfest-amman-2026/",
-     "description": "GDG Amman hosts DevFest 2026 in November, spotlighting AI, Cloud, Mobile, and Web innovations. This conference offers diverse activities, workshops, and networking, focusing on thriving in the Agentic Era. Ideal for developers enhancing workflows with AI, AI builders scaling apps, or enthusiasts exploring AI realities, it's a must-attend for optimizing and innovating with Google's technologies.",
+     "description": "يستضيف GDG Amman فعالية DevFest 2026 في نوفمبر، مسلّطًا الضوء على ابتكارات الذكاء الاصطناعي والسحابة والجوال والويب. يقدّم هذا المؤتمر أنشطة وورش عمل وفرص تواصل متنوعة، مع التركيز على النجاح في عصر الوكلاء الذكيين. وهو مثالي للمطورين الذين يطوّرون سير العمل باستخدام الذكاء الاصطناعي، أو منشئي حلول الذكاء الاصطناعي الذين يوسّعون نطاق التطبيقات، أو المتحمسين لاستكشاف واقع الذكاء الاصطناعي، ويُعد حدثًا لا بد من حضوره لتحسين الابتكار والاستفادة من تقنيات Google.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -2231,11 +2232,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/": {
-   "hash": "10d292060b1c8fd1",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "2a551c799f656220",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Shift Left Without Slowing Down: Security That Developers Don't Bypass at OWASP Amman",
+     "title": "انقل الأمن إلى اليسار دون إبطاء: أمان لا يتجاوزه المطورون في OWASP Amman",
      "start": "2026-10-24T14:56:38+03:00",
      "end": "2026-10-24T16:11:38+03:00",
      "all_day": false,
@@ -2243,7 +2244,7 @@
      "venue": "Amman",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-shift-left-without-slowing-down-security-that-developers-dont-bypass-at-owasp-amman/",
-     "description": "Attend \"Shift Left Without Slowing Down: Security That Developers Don't Bypass\" at OWASP Amman. Discover effective security measures that integrate seamlessly into development processes. Ideal for developers and security professionals eager to enhance security without hindering workflow. Registration opens soon.",
+     "description": "احضروا \"Shift Left Without Slowing Down: Security That Developers Don't Bypass\" في OWASP Amman. اكتشفوا تدابير أمنية فعّالة تتكامل بسلاسة مع عمليات التطوير. مثالي للمطورين ومحترفي الأمن المتحمسين لتعزيز الأمان دون تعطيل سير العمل. سيفتح التسجيل قريبًا.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -2256,11 +2257,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/": {
-   "hash": "71f1957e7c6af926",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "4512da0e1bfba32c",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Building Intelligent Apps with Gemini and Google Cloud at JSYP11 Congress",
+     "title": "بناء تطبيقات ذكية باستخدام Gemini وGoogle Cloud في مؤتمر JSYP11",
      "start": "2026-09-05T11:00:00+03:00",
      "end": "2026-09-05T18:00:00+03:00",
      "all_day": false,
@@ -2268,7 +2269,7 @@
      "venue": "Royal Cultural Center‎",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-building-intelligent-apps-with-gemini-and-google-cloud-at-jsyp11-congress/",
-     "description": "JYSP11, Jordan's premier Cloud Computing conference, offers an insightful session with Ahmad Alsharif on building intelligent apps using Gemini and Google Cloud. Ideal for developers, students, and tech enthusiasts eager to integrate generative models and learn cutting-edge deployment strategies. Gain actionable insights and stay ahead in the fast-evolving tech landscape.",
+     "description": "JYSP11، المؤتمر الأبرز في الأردن للحوسبة السحابية، يقدّم جلسة ثرية مع أحمد الشريف حول بناء تطبيقات ذكية باستخدام Gemini وGoogle Cloud. مثالي للمطورين والطلاب وعشاق التقنية المتحمسين لدمج النماذج التوليدية وتعلّم أحدث استراتيجيات النشر. احصل على رؤى عملية وابقَ في الصدارة ضمن المشهد التقني سريع التطور.",
      "organizer_hint": "Google Developer Groups",
      "price": null,
      "image": null,
@@ -2281,11 +2282,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman": {
-   "hash": "946ee338e5dbaab1",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "c0cd4c2fbad3aaf4",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Build with AI Arabia",
+     "title": "ابنِ بالذكاء الاصطناعي في العرب",
      "start": "2026-08-01T00:00:00+03:00",
      "end": "2026-10-01T23:30:00+03:00",
      "all_day": false,
@@ -2293,7 +2294,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-amman-presents-build-with-ai-arabia/cohost-gdg-amman",
-     "description": "Get ready to shape the future of technology with \"Build with AI Arabia,\" an exclusive collaborative event series brought...",
+     "description": "استعد لتشكيل مستقبل التكنولوجيا مع \"Build with AI Arabia\"، سلسلة فعاليات تعاونية حصرية مقدَّمة...",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -2307,7 +2308,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-data-analysis/": {
    "hash": "f785ce2b65c3432e",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Data Analysis",
@@ -2332,7 +2333,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-on-campus-zuj-3rd-anniversary-amp-tech-career-fair-2026/": {
    "hash": "94ea2b111f3f1f75",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "GDG on Campus: ZUJ 3rd Anniversary & Tech Career Fair 2026",
@@ -2357,7 +2358,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-gdg-jordan-campus-ecosystem-meetup-2026-annual-leadership-assembly/": {
    "hash": "c75d3f8b9c8de52c",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "GDG Jordan Campus Ecosystem Meetup 2026: Annual Leadership Assembly",
@@ -2382,7 +2383,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-from-code-to-career-anti-gravity-virtual-tech-summit-amp-challenge-finale-1/": {
    "hash": "8f48483a5f63dd36",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "From Code to Career: Anti-Gravity Virtual Tech Summit & Challenge Finale",
@@ -2407,7 +2408,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-bridging-ecosystem-enablers-amp-sme-perspectives/": {
    "hash": "1294f4617b4c33b3",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "سد الفجوة بين ممكّنات النظام البيئي ووجهات نظر الشركات الصغيرة والمتوسطة",
@@ -2432,7 +2433,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-powering-original-thinkers-beco-capital-x-startup-grind-amman-hosted-by-htu/": {
    "hash": "ba721b414c92dbb0",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "تمكين المفكرين الأصيلين | BECO Capital × Startup Grind Amman (استضافته HTU)",
@@ -2457,7 +2458,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-founders-day-amman/": {
    "hash": "9922bf3e77190416",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "يوم المؤسسين - عمّان",
@@ -2482,7 +2483,7 @@
   },
   "https://www.startupgrind.com/events/details/startup-grind-amman-presents-startup-alley-where-startups-meet-opportunity-general-registration/": {
    "hash": "4c3b939b79c8f925",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "ممر الشركات الناشئة: حيث تلتقي الشركات الناشئة بالفرص - التسجيل العام",
@@ -2582,7 +2583,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg-aqaba-devfest-2026/": {
    "hash": "1dcc1d97c3d678ae",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "GDG العقبة - devfest 2026",
@@ -2606,8 +2607,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-from-awareness-to-impact-emotional-intelligence-is-the-key/cohost-gdg-aqaba": {
-   "hash": "1778bbfff55d1a34",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "6ee35b31d08ade64",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "من الوعي إلى التأثير: الذكاء العاطفي هو المفتاح",
@@ -2632,7 +2633,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-stand-out-amp-connect-the-power-of-personal-branding/cohost-gdg-aqaba": {
    "hash": "35a88ed1b222dca0",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "تميّز وتواصل: قوة بناء العلامة الشخصية",
@@ -2657,7 +2658,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-university-of-science-technology-khartoum-sudan-presents-unlock-your-potential-practical-tools-for-success/cohost-gdg-aqaba": {
    "hash": "d361a88f2fb88521",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "أطلق العنان لإمكاناتك: أدوات عملية للنجاح",
@@ -2681,11 +2682,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/": {
-   "hash": "28865bbc7b8e5e63",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "7be99358c687a087",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Vibe Coding with Antigravity: From Idea to App",
+     "title": "الترميز الإبداعي مع Antigravity: من الفكرة إلى التطبيق",
      "start": "2026-06-26T20:00:00+03:00",
      "end": "2026-06-26T21:00:00+03:00",
      "all_day": false,
@@ -2693,7 +2694,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-vibe-coding-with-antigravity-from-idea-to-app/",
-     "description": "Explore how Vibe Coding is changing software development by turning ideas and prompts into functional applications in minutes. In this hands-on session, discover how Antigravity helps developers and creators prototype, build, and iterate faster with AI.",
+     "description": "استكشف كيف يغيّر Vibe Coding تطوير البرمجيات من خلال تحويل الأفكار والطلبات إلى تطبيقات عملية في دقائق. في هذه الجلسة العملية، تعرّف على كيف تساعد Antigravity المطورين وصنّاع المحتوى على إعداد النماذج الأولية والبناء والتكرار بشكل أسرع باستخدام الذكاء الاصطناعي.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_4yjGrFm.png",
@@ -2706,11 +2707,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/": {
-   "hash": "6946ec92e5055fad",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "93def8c8acb76180",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "youtube-summarizer",
+     "title": "مُلخِّص يوتيوب",
      "start": "2026-06-19T19:00:00+03:00",
      "end": "2026-06-19T20:15:00+03:00",
      "all_day": false,
@@ -2718,7 +2719,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-youtube-summarizer/",
-     "description": "YouTube Summarizer is a web application that generates concise summaries from YouTube videos, helping users quickly understand key concepts and insights without watching the entire video. It leverages the Gemini API and Google Gen AI SDK to efficiently extract and summarize video content.",
+     "description": "YouTube Summarizer هو تطبيق ويب يُنشئ ملخصات موجزة من مقاطع فيديو YouTube، مما يساعد المستخدمين على فهم المفاهيم والأفكار الرئيسية بسرعة دون مشاهدة الفيديو بالكامل. وهو يستفيد من Gemini API وGoogle Gen AI SDK لاستخراج محتوى الفيديو وتلخيصه بكفاءة.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_rSYZzP4.png",
@@ -2731,11 +2732,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/": {
-   "hash": "bce9b20cc405f95e",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "143a138f540218e0",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Deewan Session: Next-Generation Content Creation with Omni",
+     "title": "جلسة ديوان: إنشاء المحتوى من الجيل القادم مع أومني",
      "start": "2026-05-31T19:00:00+03:00",
      "end": "2026-05-31T20:00:00+03:00",
      "all_day": false,
@@ -2743,7 +2744,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-aqaba-presents-deewan-session-next-generation-content-creation-with-omni/",
-     "description": "Next-Generation Content Creation with Omni explores how AI-powered tools can generate creative, engaging, and personalized content across multiple formats such as text, images, and media.",
+     "description": "يستكشف إنشاء المحتوى من الجيل التالي مع Omni كيف يمكن للأدوات المدعومة بالذكاء الاصطناعي أن تُنتج محتوى إبداعيًا وجذابًا وشخصيًا عبر صيغ متعددة مثل النصوص والصور والوسائط.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_kcz8ofkcz8ofkcz8_QaKxLmS.png",
@@ -2756,11 +2757,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/": {
-   "hash": "a43ed29729f01a21",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "47291b0a39dcbf76",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "GDG on Campus Booth Day",
+     "title": "يوم جناح GDG on Campus",
      "start": "2026-11-24T09:30:00+03:00",
      "end": "2026-11-24T23:00:00+03:00",
      "all_day": false,
@@ -2768,7 +2769,7 @@
      "venue": "The Hashemite University",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-gdg-on-campus-booth-day/",
-     "description": "New to campus? Come say hi! 💙 Join GDG on Campus Hashemite University at our welcome booth to meet the team, explore our tech community, and enjoy some fun interactive activities!",
+     "description": "جديد في الحرم الجامعي؟ تعال وقل مرحبًا! 💙 انضم إلى GDG on Campus Hashemite University في جناح الترحيب الخاص بنا للتعرف على الفريق، واستكشاف مجتمعنا التقني، والاستمتاع ببعض الأنشطة التفاعلية الممتعة!",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -2781,11 +2782,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/": {
-   "hash": "e7612018bea98ee2",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "929f7ee86053cf96",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Mastering Research Papers: How to Read Them Effectively",
+     "title": "إتقان الأوراق البحثية: كيف تقرأها بفعالية",
      "start": "2026-10-28T19:00:00+03:00",
      "end": "2026-10-28T20:00:00+03:00",
      "all_day": false,
@@ -2793,7 +2794,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-mastering-research-papers-how-to-read-them-effectively/",
-     "description": "Join the AIPR Club's interactive training session to enhance your research skills. Learn smart reading strategies, debunk myths, and explore AI-powered tools for effective academic paper analysis. Ideal for those working on graduation projects or exploring new technologies. RSVP to receive the Google Meet link and stay updated via our GDG Sessions WhatsApp group.",
+     "description": "انضم إلى جلسة التدريب التفاعلية لنادي AIPR لتعزيز مهاراتك البحثية. تعرّف على استراتيجيات قراءة ذكية، وبدّد الخرافات، واستكشف الأدوات المدعومة بالذكاء الاصطناعي لتحليل الأوراق الأكاديمية بفعالية. مناسبة لمن يعملون على مشاريع التخرج أو يستكشفون التقنيات الجديدة. أكّد حضورك لتصلك رابط Google Meet ولتبقى على اطلاع عبر مجموعة واتساب GDG Sessions الخاصة بنا.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -2806,11 +2807,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/": {
-   "hash": "16e26dc292754e42",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "ce4561a70e08fbf8",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Core Team Onboarding",
+     "title": "الانضمام إلى الفريق الأساسي",
      "start": "2026-10-17T11:00:00+03:00",
      "end": "2026-10-17T14:30:00+03:00",
      "all_day": false,
@@ -2818,7 +2819,7 @@
      "venue": "Amman",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-core-team-onboarding/",
-     "description": "Googling 2026 marks the first Core Team Onboarding & Gathering for GDG on Campus Hashemite University. Designed for GDG on Campus HU and AIPR Club Core Team members, the event introduces teams, outlines yearly plans, and familiarizes members with their roles. Enjoy fun activities and networking as they kick off the new year together.",
+     "description": "يمثّل Googling 2026 أول فعالية تعريف وتجمّع لفريق العمل الأساسي لـ GDG on Campus Hashemite University. صُممت هذه الفعالية لأعضاء فريق العمل الأساسي في GDG on Campus HU وAIPR Club، وتهدف إلى التعريف بالفرق، واستعراض الخطط السنوية، وتعريف الأعضاء بأدوارهم. استمتعوا بأنشطة ممتعة وببناء العلاقات مع انطلاقة العام الجديد معًا.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -2831,11 +2832,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/": {
-   "hash": "baf35c7c56d5b3af",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "8bbbab51cc6a0573",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Build with AI 2026: Booths Day",
+     "title": "ابنِ باستخدام الذكاء الاصطناعي 2026: يوم الأجنحة",
      "start": "2026-05-12T10:30:00+03:00",
      "end": "2026-05-12T14:30:00+03:00",
      "all_day": false,
@@ -2843,7 +2844,7 @@
      "venue": "The Hashemite University",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-build-with-ai-2026-booths-day/",
-     "description": "Join us for the \"Build with AI 2026: Booths Day\" at the College of IT! Dive into a vibrant day filled with exploration a...",
+     "description": "انضموا إلينا في \"Build with AI 2026: Booths Day\" في كلية تقنية المعلومات! انغمسوا في يوم حيوي مليء بالاكتشاف و...",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_BlGKeFi",
@@ -2856,8 +2857,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-era-workshop/": {
-   "hash": "a71b73bd07368c0b",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "864619a46e0fb353",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "ورشة هندسة الواجهة الخلفية في عصر الذكاء الاصطناعي",
@@ -2882,7 +2883,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-cs116-study-session/": {
    "hash": "90501bd602394a88",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "CS116 Study session",
@@ -2907,7 +2908,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-gdgoc-kick-off-event/": {
    "hash": "917aa66a30fe8b8f",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "GDGoc Kick-off event",
@@ -2932,7 +2933,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-german-jordanian-university-madaba-jordan-presents-orientation-day-1/": {
    "hash": "3b054a674cccd664",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Orientation Day",
@@ -2957,7 +2958,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-build-with-ai/cohost-gdg-on-campus-german-jordanian-university-madaba-jordan": {
    "hash": "17d4e38f9d793cf6",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Build with AI",
@@ -2981,11 +2982,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/": {
-   "hash": "c5bddc15a70ad048",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "726e2e704a6484e2",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "What’s in an IT student’s laptop?",
+     "title": "ما الذي يوجد في حاسوب طالب تقنية المعلومات المحمول؟",
      "start": "2026-11-18T11:00:25+03:00",
      "end": "2026-11-18T12:00:25+03:00",
      "all_day": false,
@@ -2993,7 +2994,7 @@
      "venue": "Applied Science Private University",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-whats-in-an-it-students-laptop/",
-     "description": "Discover useful tools and apps every IT student should know 💻",
+     "description": "اكتشف أدوات وتطبيقات مفيدة يجب أن يعرفها كل طالب في مجال تقنية المعلومات 💻",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_r4pEK08",
@@ -3007,7 +3008,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-gdg-on-campus-info-session-1/": {
    "hash": "f716b24edeb453f6",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "GDG on Campus Info Session",
@@ -3032,7 +3033,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-uiux-study-jam-1/": {
    "hash": "ca63e5b40540243b",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "UI/UX Study-Jam",
@@ -3056,11 +3057,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/": {
-   "hash": "d39cdeed19f551a7",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "bbcc5167901a66f9",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "LLM Workshop",
+     "title": "ورشة عمل LLM",
      "start": "2026-04-23T20:30:00+03:00",
      "end": "2026-04-23T21:30:00+03:00",
      "all_day": false,
@@ -3068,7 +3069,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-applied-science-private-university-amman-jordan-presents-llm-workshop/",
-     "description": "Curious about Artificial Intelligence and its applications? Join us for an introductory session tailored for those new t...",
+     "description": "هل أنت مهتم بالذكاء الاصطناعي وتطبيقاته؟ انضم إلينا في جلسة تعريفية مخصصة للمبتدئين الذين ي...",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_2dmXDVA",
@@ -3081,11 +3082,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/": {
-   "hash": "15cbda811bf17b76",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "b4bb5365907189d3",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Business Systems and Cybersecurity Workshop",
+     "title": "ورشة أنظمة الأعمال والأمن السيبراني",
      "start": "2026-11-17T01:00:00+03:00",
      "end": "2026-11-17T03:00:00+03:00",
      "all_day": false,
@@ -3093,7 +3094,7 @@
      "venue": "Zarqa University",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-business-systems-and-cybersecurity-workshop/",
-     "description": "Join an engaging workshop on 'Business Systems in Law: Business Systems in Cybersecurity' at Zarqa University. Explore data flow, ERP and CRM systems, and cybersecurity essentials like phishing and malware. Participate in case study discussions and hands-on hacking practices. Ideal for novices and tech enthusiasts eager to expand skills and network. Sign up now to join our community!",
+     "description": "انضم إلى ورشة عمل شيّقة بعنوان «أنظمة الأعمال في القانون: أنظمة الأعمال في الأمن السيبراني» في جامعة الزرقاء. استكشف تدفق البيانات، وأنظمة ERP وCRM، وأساسيات الأمن السيبراني مثل التصيّد والبرمجيات الخبيثة. شارك في مناقشات دراسات الحالة وممارسات الاختراق العملية. مثالية للمبتدئين وعشاق التقنية المتحمسين لتوسيع مهاراتهم وبناء العلاقات. سجّل الآن للانضمام إلى مجتمعنا!",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -3106,11 +3107,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/": {
-   "hash": "9b0fd3d4dea9ae20",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "048b5bf8ebae8168",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Reverse Engineering Workshop",
+     "title": "ورشة الهندسة العكسية",
      "start": "2026-11-15T23:00:00+03:00",
      "end": "2026-11-19T01:00:00+03:00",
      "all_day": false,
@@ -3118,7 +3119,7 @@
      "venue": "Zarqa University",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-reverse-engineering-workshop/",
-     "description": "Discover the secrets of software at \"Unveiling Code: Reverse Engineering Workshop\" at GDG on Campus Zarqa University. Explore Static and Dynamic Analysis, learn tools like Ghidra and GDB, and engage in CTF challenges. Ideal for beginners and experts, this event is perfect for those eager to enhance their coding skills and collaborate with fellow tech enthusiasts. Register now!",
+     "description": "اكتشف أسرار البرمجيات في \"Unveiling Code: Reverse Engineering Workshop\" في GDG on Campus Zarqa University. استكشف التحليل الثابت والتحليل الديناميكي، وتعرّف على أدوات مثل Ghidra وGDB، وشارك في تحديات CTF. هذا الحدث مثالي للمبتدئين والخبراء على حد سواء، وهو مناسب لمن يتطلعون إلى تطوير مهاراتهم في البرمجة والتعاون مع زملائهم من المهتمين بالتقنية. سجّل الآن!",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": null,
@@ -3132,7 +3133,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-speak-up-your-journey-to-confident-public-speaking/": {
    "hash": "0bfd702b56155adb",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Speak Up: Your Journey to Confident Public Speaking",
@@ -3157,7 +3158,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-zarqa-university-zarqa-jordan-presents-change-your-mind-with-google/": {
    "hash": "c5636a3dd229b00c",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Change Your Mind with Google",
@@ -3182,7 +3183,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-understanding-how-cloud-works-with-google-cloud/": {
    "hash": "aec50857ac7f1536",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Understanding how cloud works with google cloud",
@@ -3206,11 +3207,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/": {
-   "hash": "22b4b53decdbca5e",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "b3fb7f936876d386",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "Hands-On Workshop: Architecting a Voice-Enabled AI Assistant (Project J.A.R.V.I.S.)",
+     "title": "ورشة عمل تطبيقية: تصميم مساعد ذكاء اصطناعي مُمكَّن بالصوت (مشروع J.A.R.V.I.S.)",
      "start": "2026-11-07T19:30:00+03:00",
      "end": "2026-11-07T20:30:00+03:00",
      "all_day": false,
@@ -3218,7 +3219,7 @@
      "venue": null,
      "online": true,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-hands-on-workshop-architecting-a-voice-enabled-ai-assistant-project-jarvis/",
-     "description": "Join the online workshop on November 7, 2026, at 7:30 PM to build your own AI voice assistant using Python, Google AI Studio, and Local LLMs. Learn the full voice pipeline from speech-to-text, to AI integration, to text-to-speech conversion. Perfect for tech enthusiasts eager to dive into voice-enabled AI development.",
+     "description": "انضم إلى الورشة عبر الإنترنت يوم 7 نوفمبر 2026، الساعة 7:30 مساءً، لبناء مساعدك الصوتي بالذكاء الاصطناعي باستخدام Python وGoogle AI Studio وLocal LLMs. تعلّم خط أنابيب الصوت الكامل من تحويل الكلام إلى نص، إلى دمج الذكاء الاصطناعي، وصولًا إلى تحويل النص إلى كلام. مناسبة تمامًا لعشاق التقنية المتحمسين للانغماس في تطوير الذكاء الاصطناعي الممكّن بالصوت.",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_v31Ydz4",
@@ -3232,7 +3233,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-feature-engineering-and-dataset-quality-for-ml/": {
    "hash": "5c88205acaf5e997",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Feature Engineering and Dataset Quality for ML",
@@ -3257,7 +3258,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa-applied-university-salt-jordan-presents-connecting-ai-to-real-world-action/": {
    "hash": "713240a88951eece",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Connecting AI to Real-world Action",
@@ -3282,7 +3283,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/": {
    "hash": "95410ded75736fcd",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "الدخول إلى مجال التقنية في عصر الذكاء الاصطناعي مع عادل غبون",
@@ -3307,7 +3308,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/": {
    "hash": "923435fd7a51b7dc",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "حلقة نقاش حول التدريب العملي: جواز سفرك إلى تدريبك العملي الأول",
@@ -3332,7 +3333,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-11-07/": {
    "hash": "d371102e26fb2ea2",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -3356,11 +3357,11 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/": {
-   "hash": "6bc28e0c891718a5",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "5a4e00de58e4f663",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
-     "title": "🚀 Flutter Bootcamp: Learn App Development",
+     "title": "🚀 معسكر Flutter التدريبي: تعلّم تطوير التطبيقات",
      "start": "2026-10-31T09:00:00+03:00",
      "end": "2026-11-14T17:00:00+03:00",
      "all_day": false,
@@ -3368,7 +3369,7 @@
      "venue": "Princess Sumaya University for Technology",
      "online": false,
      "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-31/",
-     "description": "PSUT students are invited to an exciting Flutter Bootcamp to learn the fundamentals of app development with Flutter and Dart. This workshop series runs on three consecutive Saturdays, starting October 24th. It’s a perfect chance to begin building your own apps. Register now and don't miss this opportunity to learn, build, and grow!",
+     "description": "طلاب PSUT مدعوون إلى معسكر Flutter التدريبي المثير لتعلّم أساسيات تطوير التطبيقات باستخدام Flutter وDart. تمتد سلسلة ورش العمل هذه على ثلاث سبتات متتالية، بدءًا من 24 أكتوبر. إنها فرصة مثالية للبدء في بناء تطبيقاتك الخاصة. سجّل الآن ولا تفوّت هذه الفرصة للتعلّم والبناء والنمو!",
      "organizer_hint": "Google Developer Groups",
      "price": "free",
      "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,q_auto:good/v1/gcs/platform-data-goog/events/blob_74gZjx4",
@@ -3382,7 +3383,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-flutter-bootcamp-learn-app-development-2026-10-24/": {
    "hash": "fb54766af73fd41e",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "🚀 Flutter Bootcamp: Learn App Development",
@@ -3407,7 +3408,7 @@
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-the-art-of-sound-design/": {
    "hash": "053a9ce173a051fe",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "The Art Of Sound Design",
@@ -3432,7 +3433,7 @@
   },
   "https://www.intaj.net/media-center/events/intaj/reach2027": {
    "hash": "a82a6cd32b583160",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "REACH 2027",
@@ -3469,17 +3470,17 @@
   },
   "https://www.intaj.net/media-center/events/other/leap-2027": {
    "hash": "8a3e4decfeda3c22",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/stepdubai2027": {
    "hash": "67aa401a12b55cfc",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/jitex2027": {
    "hash": "e5c891c4e9599667",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Jordan Information Technology Exhibition (JITEX)",
@@ -3516,32 +3517,32 @@
   },
   "https://www.intaj.net/media-center/events/other/gitex-global-2026": {
    "hash": "7b0d80e3a02f99cf",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/black-hat-mea": {
    "hash": "5f7f21dce30ed8f0",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/jordan-eu-investment-conference-2026": {
    "hash": "11d91403bd293a99",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/intaj/seamless-saudi-arabia-2026": {
    "hash": "bd2a0241b7169841",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/pg-connect-2026": {
    "hash": "145a34ee3befdeba",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/sofex2026": {
    "hash": "7a01121f3fd65520",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "SOFEX 2026",
@@ -3577,27 +3578,27 @@
   },
   "https://psut.edu.jo/en/news/psut-cptc-12": {
    "hash": "44b860ad68fbd8fb",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://htu.edu.jo/news/al-hussein-technical-university-and-the-british-council-launch-strategic-collaboration-to-deliver-english-language-training-at-htu": {
    "hash": "73531862fe48df55",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/other/mwc-doha": {
    "hash": "4f2f7b250fd1368c",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://www.intaj.net/media-center/events/intaj/ai2026": {
    "hash": "0a100c1b18932a48",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://htu.edu.jo/news/minister-of-labor-patronizes-htu-career-expo-2026-with-the-participation-of-100-companies-from-various-sectors": {
    "hash": "881e3ff563c5f97c",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-git-amp-github/": {
@@ -3607,12 +3608,12 @@
   },
   "https://jpa.org.jo/news/dwrat-mrkz-nqabt-alsyadlt-lltdryb-walttwyr-122022": {
    "gone": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": []
   },
   "https://jpa.org.jo/news/almwtmr-aldwly-alhady-shr-llkhdmat-altbyt-alalmwtmr-aldwly-alhady-shr-llkhdmat-altbyt-almlkyt-mlkyt": {
    "hash": "4b31a2a60a206e17",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "المؤتمر الدولي الحادي عشر للخدمات الطبية الملكية والمعرض الصحي الأردني",
@@ -3648,8 +3649,8 @@
    ]
   },
   "https://gdg.community.dev/events/details/google-gdg-on-campus-al-zaytoonah-university-of-jordan-amman-jordan-presents-git-amp-github-1/": {
-   "hash": "af619e509497bb15",
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "hash": "5e9db49436d7f7f4",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "raw": [
     {
      "title": "Git وGitHub",
@@ -3676,27 +3677,27 @@
  "sources": {
   "gdg-amman": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 4
   },
   "gdg-amman-meetup": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "gdg-zaytoonah": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 5
   },
   "startup-grind-amman": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 4
   },
   "modee-news": {
    "ok": false,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "error": "HTTP error"
   },
   "eventbrite-amman-tech": {
@@ -3711,107 +3712,107 @@
   },
   "gdg-aqaba": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 7
   },
   "gdg-hu": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 4
   },
   "gdg-just": {
    "ok": false,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "error": "HTTP 404"
   },
   "gdg-gju": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 5
   },
   "gdg-asu": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 4
   },
   "gdg-zu": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 4
   },
   "gdg-bau": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 4
   },
   "gdg-psut": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 6
   },
   "ieee-jordan": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "ieee-yp-jordan": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "intaj-events": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 3
   },
   "jea-news": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "psut-news": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "htu-news": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "yarmouk-events": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 104
   },
   "amman-ai-web-meetup": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 0
   },
   "jpa-news": {
    "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
+   "checked": "2026-12-11T17:57:44.763056+03:00",
    "found": 1
   },
   "hu-news": {
-   "ok": true,
-   "checked": "2026-12-11T08:53:00.956850+03:00",
-   "found": 0
+   "ok": false,
+   "checked": "2026-12-11T17:57:44.763056+03:00",
+   "error": "HTTP error"
   }
  },
  "last_run": {
-  "at": "2026-12-11T08:53:00.956850+03:00",
+  "at": "2026-12-11T17:57:44.763056+03:00",
   "stats": {
-   "sources_ok": 21,
-   "sources_failed": 2,
+   "sources_ok": 20,
+   "sources_failed": 3,
    "pages_fetched": 63,
-   "pages_unchanged": 51,
+   "pages_unchanged": 43,
    "ai_calls": 0,
    "candidates": 155,
    "held": 59,
-   "new": 42,
-   "updated": 9
+   "new": 41,
+   "updated": 16
   },
   "held": [
    {
@@ -4112,7 +4113,8 @@
   ],
   "failed_sources": [
    "modee-news",
-   "gdg-just"
+   "gdg-just",
+   "hu-news"
   ]
  }
 }
