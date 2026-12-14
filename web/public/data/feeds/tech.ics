@@ -5,22 +5,6 @@ X-WR-CALNAME:شارك — tech
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:الدخول إلى مجال التقنية في عصر الذكا
- ء الاصطناعي مع عادل غبون
-DTSTART;TZID="UTC+03:00":20261213T130000
-DTEND;TZID="UTC+03:00":20261213T140000
-UID:8eeec3632162@sharik
-DESCRIPTION:Join GDG PSUT as Adel Ghabboun discusses landing a first tech 
- role in the AI era. Discover key skills and market demands. Open to PSUT s
- tudents with ID. Includes Q&A and community service hour. Register on PSUT
-  portal. Free entry at Friendship Auditorium\, December 13\, 2026.\n\nhttp
- s://sharik.pages.dev/#/e/8eeec3632162
-LOCATION:Princess Sumaya University for Technology\, amman
-URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
- -sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech
- -in-the-ai-era-with-adel-ghabboun/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ورشة هندسة الواجهة الخلفية في عصر ال
  ذكاء الاصطناعي
 DTSTART;TZID="UTC+03:00":20261214T103000
