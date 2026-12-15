@@ -5,38 +5,6 @@ X-WR-CALNAME:شارك — tech
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:ورشة هندسة الواجهة الخلفية في عصر ال
- ذكاء الاصطناعي
-DTSTART;TZID="UTC+03:00":20261214T103000
-DTEND;TZID="UTC+03:00":20261214T120000
-UID:3fbca1303704@sharik
-DESCRIPTION:Join ENG. Sohaib M. Alqasem to explore the integration of back
- end systems\, covering APIs\, databases\, Docker\, and production environm
- ents. Perfect for developers seeking to deepen their understanding beyond 
- AI-assisted coding.\n\nhttps://sharik.pages.dev/#/e/3fbca1303704
-LOCATION:German Jordanian University\, amman
-URL:https://gdg.community.dev/events/details/google-gdg-on-campus-german-j
- ordanian-university-madaba-jordan-presents-backend-engineering-in-the-ai-e
- ra-workshop/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Git وGitHub
-DTSTART;TZID="UTC+03:00":20261214T190000
-DTEND;TZID="UTC+03:00":20261214T210000
-UID:01eef77a8b5c@sharik
-DESCRIPTION:انضم إلى هذه الورشة المناسبة للمب
- تدئين لإتقان Git وGitHub من الصفر. تعلّم التح
- كم في الإصدارات، والأوامر الأساسية، وال
- تعاون في المشاريع بكل سهولة. مثالية للمب
- تدئين ذوي المهارات الأساسية في استخدام ا
- لكمبيوتر؛ أحضر حاسوبًا محمولًا وانغمس ف
- ي إدارة المستودعات وتتبع التغييرات بكل س
- لاسة.\n\nhttps://sharik.pages.dev/#/e/01eef77a8b5c
-LOCATION:Online
-URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-zayto
- onah-university-of-jordan-amman-jordan-presents-git-amp-github-1/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:GDG العقبة - devfest 2026
 DTSTART;TZID="UTC+03:00":20261219T120000
 DTEND;TZID="UTC+03:00":20261219T150000
@@ -65,6 +33,19 @@ LOCATION:Princess Sumaya University for Technology\, amman
 URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
  -sumaya-university-for-technology-amman-jordan-presents-internship-panel-y
  our-passport-to-your-first-internship/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ساعة البرمجة – النسخة الثامنة
+DTSTART;TZID="UTC+03:00":20261221T120000
+DTEND;TZID="UTC+03:00":20261221T130000
+UID:7cbbcd0691c6@sharik
+DESCRIPTION:اختبر مهاراتك في البرمجة! انضم إلى
+  مسابقة برمجة ممتعة، وتعاون مع طلاب من مس
+ تويات أكاديمية مختلفة، وحل تحديات البرم
+ جة معًا.\n\nhttps://sharik.pages.dev/#/e/7cbbcd0691c6
+LOCATION:Applied Science Private University\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-applied-
+ science-private-university-amman-jordan-presents-hour-of-code-8th-edition/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:من الوعي إلى التأثير: الذكاء العاطفي
