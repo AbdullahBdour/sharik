@@ -4,4 +4,19 @@ PRODID:-//Sharik//Jordan events//AR
 X-WR-CALNAME:شارك — business
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
+BEGIN:VEVENT
+SUMMARY:احتفالية نهاية السنة: احتفل وتواصل
+DTSTART;TZID="UTC+03:00":20261220T190000
+DTEND;TZID="UTC+03:00":20261220T223000
+UID:b7e7e9e84f75@sharik
+DESCRIPTION:Location - Astrolabe Downtown Amman Join Startup Grind Amman f
+ or a festive end-of-year celebration at Astrolabe\, honoring the founders
+ \, investors\, and partners who made 2026 successful. Connect with the vib
+ rant community that built this year's remarkable events\, workshops\, and 
+ collaborations. Celebrate with us and close the year with the people who b
+ rought innovation to life.\n\nhttps://sharik.pages.dev/#/e/b7e7e9e84f75
+LOCATION:Astrolabe Coffee\, amman
+URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
+ ts-end-of-year-bash-celebrate-amp-connect/
+END:VEVENT
 END:VCALENDAR

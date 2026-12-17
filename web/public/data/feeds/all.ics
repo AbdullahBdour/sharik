@@ -35,6 +35,21 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-princess
  our-passport-to-your-first-internship/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:احتفالية نهاية السنة: احتفل وتواصل
+DTSTART;TZID="UTC+03:00":20261220T190000
+DTEND;TZID="UTC+03:00":20261220T223000
+UID:b7e7e9e84f75@sharik
+DESCRIPTION:Location - Astrolabe Downtown Amman Join Startup Grind Amman f
+ or a festive end-of-year celebration at Astrolabe\, honoring the founders
+ \, investors\, and partners who made 2026 successful. Connect with the vib
+ rant community that built this year's remarkable events\, workshops\, and 
+ collaborations. Celebrate with us and close the year with the people who b
+ rought innovation to life.\n\nhttps://sharik.pages.dev/#/e/b7e7e9e84f75
+LOCATION:Astrolabe Coffee\, amman
+URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
+ ts-end-of-year-bash-celebrate-amp-connect/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ساعة البرمجة – النسخة الثامنة
 DTSTART;TZID="UTC+03:00":20261221T120000
 DTEND;TZID="UTC+03:00":20261221T130000
