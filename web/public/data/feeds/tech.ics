@@ -18,6 +18,19 @@ URL:https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg
  -aqaba-devfest-2026/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:جلسة تعريفية 2026
+DTSTART;TZID="UTC+03:00":20261220T113000
+DTEND;TZID="UTC+03:00":20261220T130000
+UID:ec99dc5f4ebd@sharik
+DESCRIPTION:انضموا إلينا في جلسة معلومات GDG on Ca
+ mpus 2026، وهو حدث خاص يهدف إلى تقديم مجتمعنا
+  النابض بالحياة في Hash...\n\nhttps://sharik.pages.dev/#/e/
+ ec99dc5f4ebd
+LOCATION:zarqa
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-hashemit
+ e-university-zarqa-jordan-presents-info-session-2026/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:حلقة نقاش حول التدريب العملي: جواز س
  فرك إلى تدريبك العملي الأول
 DTSTART;TZID="UTC+03:00":20261220T140000
