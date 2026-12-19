@@ -5,19 +5,6 @@ X-WR-CALNAME:شارك — tech
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:GDG العقبة - devfest 2026
-DTSTART;TZID="UTC+03:00":20261219T120000
-DTEND;TZID="UTC+03:00":20261219T150000
-UID:befac0765538@sharik
-DESCRIPTION:Join GDG Aqaba DevFest 2026 to explore the latest technologies
- \, discover new ideas\, and connect with developers and tech enthusiasts. 
- Learn\, share\, and grow with our community!\n\nhttps://sharik.pages.dev/#
- /e/befac0765538
-LOCATION:Al-Hammamat Al-Tunisiyah Street\, aqaba
-URL:https://gdg.community.dev/events/details/google-gdg-aqaba-presents-gdg
- -aqaba-devfest-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:جلسة تعريفية 2026
 DTSTART;TZID="UTC+03:00":20261220T113000
 DTEND;TZID="UTC+03:00":20261220T130000
