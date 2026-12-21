@@ -5,19 +5,6 @@ X-WR-CALNAME:شارك — كل الفعاليات
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:ساعة البرمجة – النسخة الثامنة
-DTSTART;TZID="UTC+03:00":20261221T120000
-DTEND;TZID="UTC+03:00":20261221T130000
-UID:7cbbcd0691c6@sharik
-DESCRIPTION:اختبر مهاراتك في البرمجة! انضم إلى
-  مسابقة برمجة ممتعة، وتعاون مع طلاب من مس
- تويات أكاديمية مختلفة، وحل تحديات البرم
- جة معًا.\n\nhttps://sharik.pages.dev/#/e/7cbbcd0691c6
-LOCATION:Applied Science Private University\, amman
-URL:https://gdg.community.dev/events/details/google-gdg-on-campus-applied-
- science-private-university-amman-jordan-presents-hour-of-code-8th-edition/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:من الوعي إلى التأثير: الذكاء العاطفي
   هو المفتاح
 DTSTART;TZID="UTC+03:00":20270123T000000
