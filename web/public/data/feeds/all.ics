@@ -20,18 +20,6 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-sudan-un
  mpact-emotional-intelligence-is-the-key/cohost-gdg-aqaba
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Jordan Information Technology Exhibition (JITEX)
-DTSTART;TZID="UTC+03:00":20270125T150000
-DTEND;TZID="UTC+03:00":20270125T210000
-UID:48a4fa06fa9d@sharik
-DESCRIPTION:معرض متخصص لدعم قطاع التكنولوجيا 
- في الأردن وجمع المطورين والمهنيين مع مقد
- مي الخدمات والشركات التقنية.\n\nhttps://sharik.pag
- es.dev/#/e/48a4fa06fa9d
-LOCATION:Landmark Hotel & Conference Center\, amman
-URL:https://www.intaj.net/media-center/events/other/jitex2027
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:تميّز وتواصل: قوة بناء العلامة الشخص
  ية
 DTSTART;TZID="UTC+03:00":20270325T000000
@@ -73,5 +61,17 @@ UID:c445c8ef4bf0@sharik
 DESCRIPTION:https://sharik.pages.dev/#/e/c445c8ef4bf0
 LOCATION:irbid
 URL:https://www.yu.edu.jo/icswefe2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jordan Information Technology Exhibition (JITEX)
+DTSTART;TZID="UTC+03:00":20270530T110000
+DTEND;TZID="UTC+03:00":20270530T200000
+UID:48a4fa06fa9d@sharik
+DESCRIPTION:معرض متخصص لدعم قطاع التكنولوجيا 
+ في الأردن وجمع المطورين والمهنيين مع مقد
+ مي الخدمات والشركات التقنية.\n\nhttps://sharik.pag
+ es.dev/#/e/48a4fa06fa9d
+LOCATION:Landmark Hotel & Conference Center\, amman
+URL:https://www.intaj.net/media-center/events/other/jitex2027
 END:VEVENT
 END:VCALENDAR
