@@ -5,6 +5,27 @@ X-WR-CALNAME:شارك — tech
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
+SUMMARY:ما وراء الحدود: منح إيراسموس+، التنق
+ ل العالمي والعلاقات الدولية
+DTSTART;TZID="UTC+03:00":20261229T110000
+DTEND;TZID="UTC+03:00":20261229T143000
+UID:e7c3072d0012@sharik
+DESCRIPTION:اكتشف كيف تتواصل مجتمعات التقنية 
+ عالميًا في جلسة GDG Erasmus+ يوم 29 ديسمبر. استم
+ ع إلى أعضاء خاضوا تجارب تبادل في بولندا و
+ لاتفيا والبرتغال وهم يناقشون المنح الدر
+ اسية والحياة الجامعية وتأثير ذلك على الم
+ سار المهني الدولي. استمتع بقصص صريحة ونص
+ ائح عملية وجلسة أسئلة وأجوبة مباشرة. مثا
+ لية لمن يهتمون بالتعليم العالمي وبناء عل
+ اقات في مجال التقنية.\n\nhttps://sharik.pages.dev/#/e/e7c
+ 3072d0012
+LOCATION:AlBalqa Applied University\, salt
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa
+ -applied-university-salt-jordan-presents-beyond-borders-erasmus-scholarshi
+ ps-global-mobility-amp-international-relations/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:من الوعي إلى التأثير: الذكاء العاطفي
   هو المفتاح
 DTSTART;TZID="UTC+03:00":20270123T000000
