@@ -26,6 +26,19 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-balqa
  ps-global-mobility-amp-international-relations/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ورشة عمل Git وGithub
+DTSTART;TZID="UTC+03:00":20261229T120000
+DTEND;TZID="UTC+03:00":20261229T140000
+UID:8a031b2e758a@sharik
+DESCRIPTION:تعلّم أساسيات Git، وافهم التحكم في 
+ الإصدارات، وطوّر المهارات اللازمة لورش 
+ العمل القادمة الخاصة بـ GitHub والمصادر الم
+ فتوحة.\n\nhttps://sharik.pages.dev/#/e/8a031b2e758a
+LOCATION:Applied Science Private University\, amman
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-applied-
+ science-private-university-amman-jordan-presents-git-amp-github-workshop/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:الاختراق الأخلاقي
 DTSTART;TZID="UTC+03:00":20270107T180000
 DTEND;TZID="UTC+03:00":20270109T200000
