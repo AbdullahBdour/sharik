@@ -4,4 +4,22 @@ PRODID:-//Sharik//Jordan events//AR
 X-WR-CALNAME:شارك — cyber
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
+BEGIN:VEVENT
+SUMMARY:الاختراق الأخلاقي
+DTSTART;TZID="UTC+03:00":20270107T180000
+DTEND;TZID="UTC+03:00":20270109T200000
+UID:2b0b4313b151@sharik
+DESCRIPTION:انضم إلى Google Developer Group في جامعة الز
+ يتونة لجلسة افتراضية حول القرصنة الأخلا
+ قية. تركز هذه الورشة العملية على بناء مها
+ رات الأمن السيبراني، وتغطي أساسيات Linux، 
+ وفحص الشبكات، واستخدام Metasploit، وأمن Wi‑Fi،
+  وإخفاء البيانات، والهندسة الاجتماعية. و
+ هي مثالية لمن يبحثون عن وعي عملي ودفاعي ف
+ ي الأمن السيبراني.\n\nhttps://sharik.pages.dev/#/e/2b0b4313
+ b151
+LOCATION:Online
+URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-zayto
+ onah-university-of-jordan-amman-jordan-presents-ethical-hacking/
+END:VEVENT
 END:VCALENDAR
