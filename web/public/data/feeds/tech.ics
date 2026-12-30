@@ -5,19 +5,6 @@ X-WR-CALNAME:شارك — tech
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:ورشة عمل المصدر المفتوح
-DTSTART;TZID="UTC+03:00":20261230T100000
-DTEND;TZID="UTC+03:00":20261230T120000
-UID:186b748a1ce9@sharik
-DESCRIPTION:اكتشف المصادر المفتوحة وتعلّم كيف
-  تساهم في مشاريع واقعية، وتتعاون مع المط
- ورين، وتُحدث أثرًا! 🚀\n\nhttps://sharik.pages.dev/#/e/1
- 86b748a1ce9
-LOCATION:Applied Science Private University\, amman
-URL:https://gdg.community.dev/events/details/google-gdg-on-campus-applied-
- science-private-university-amman-jordan-presents-open-source-workshop/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:الاختراق الأخلاقي
 DTSTART;TZID="UTC+03:00":20270107T180000
 DTEND;TZID="UTC+03:00":20270109T200000
