@@ -23,6 +23,18 @@ URL:https://gdg.community.dev/events/details/google-gdg-on-campus-al-zayto
  onah-university-of-jordan-amman-jordan-presents-ethical-hacking/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Build Enterprise-Grade with AI\, on Orchstate
+DTSTART;TZID="UTC+03:00":20270116T150029
+DTEND;TZID="UTC+03:00":20270116T180029
+UID:996c738e1606@sharik
+DESCRIPTION:A three-hour session where 20 companies start building enterpr
+ ise software with AI agents. Selected companies only. Apply with your PRD 
+ by 7 January.\n\nhttps://sharik.pages.dev/#/e/996c738e1606
+LOCATION:Dana Hall\, VBC Abdoun\, amman
+URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
+ ts-build-enterprise-grade-with-ai-on-orchstate/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:من الوعي إلى التأثير: الذكاء العاطفي
   هو المفتاح
 DTSTART;TZID="UTC+03:00":20270123T000000

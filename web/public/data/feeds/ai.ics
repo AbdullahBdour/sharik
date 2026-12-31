@@ -5,6 +5,18 @@ X-WR-CALNAME:شارك — ai
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
+SUMMARY:Build Enterprise-Grade with AI\, on Orchstate
+DTSTART;TZID="UTC+03:00":20270116T150029
+DTEND;TZID="UTC+03:00":20270116T180029
+UID:996c738e1606@sharik
+DESCRIPTION:A three-hour session where 20 companies start building enterpr
+ ise software with AI agents. Selected companies only. Apply with your PRD 
+ by 7 January.\n\nhttps://sharik.pages.dev/#/e/996c738e1606
+LOCATION:Dana Hall\, VBC Abdoun\, amman
+URL:https://www.startupgrind.com/events/details/startup-grind-amman-presen
+ ts-build-enterprise-grade-with-ai-on-orchstate/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jordan Information Technology Exhibition (JITEX)
 DTSTART;TZID="UTC+03:00":20270530T110000
 DTEND;TZID="UTC+03:00":20270530T200000
