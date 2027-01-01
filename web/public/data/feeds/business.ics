@@ -5,7 +5,8 @@ X-WR-CALNAME:شارك — business
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:Asia/Amman
 BEGIN:VEVENT
-SUMMARY:Build Enterprise-Grade with AI\, on Orchstate
+SUMMARY:ابنِ بمستوى المؤسسات باستخدام الذكا
+ ء الاصطناعي، على Orchstate
 DTSTART;TZID="UTC+03:00":20270116T150029
 DTEND;TZID="UTC+03:00":20270116T180029
 UID:996c738e1606@sharik
